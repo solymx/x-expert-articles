@@ -9,12 +9,8 @@
 
   function basisHtml(post) {
     const basis = post.stanceBasis || {};
-    const quote = basis.quote || post.stanceQuote || "";
     const sourceUrl = basis.sourceUrl || post.stanceSourceUrl || post.sourceUrl || "";
-    if (!quote && !sourceUrl) {
-      return "<p>尚未提供判斷立場的依據。</p>";
-    }
-    const quoteHtml = quote ? "<blockquote>" + Site.escapeHtml(quote) + "</blockquote>" : "";
+    const quoteHtml = Site.renderQuoteBlock(post);
     const linkHtml = sourceUrl
       ? '<p><a href="' + Site.escapeHtml(sourceUrl) + '" rel="noopener noreferrer" target="_blank">依據來源連結</a></p>'
       : "";
@@ -75,6 +71,12 @@
             : "") +
           "<div><dt>收錄時間</dt><dd>" + Site.escapeHtml(Site.formatTaipei(post.collectedAt)) + "</dd></div>" +
         "</dl>";
+
+      detail.addEventListener("click", function (event) {
+        const chip = event.target.closest("[data-ticker-filter]");
+        if (!chip) return;
+        window.location.href = "index.html?ticker=" + encodeURIComponent(chip.getAttribute("data-ticker-filter") || "");
+      });
     })
     .catch(function (error) {
       Site.showBanner(banner, { experts: [], posts: [] }, "<strong>資料讀取失敗</strong><p>" + Site.escapeHtml(error.message) + "</p>");
