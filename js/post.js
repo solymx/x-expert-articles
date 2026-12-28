@@ -44,16 +44,24 @@
       }
 
       const handle = Site.normalizeHandle(post.xHandle);
+      const expert = Site.findExpert(catalog, post);
       document.title = (post.expertName || "單篇整理") + "｜X 專家文章整理";
       detail.innerHTML =
         '<div class="detail-head">' +
           "<div>" +
             "<h2>" + Site.escapeHtml(post.expertName || "未命名專家") + "</h2>" +
-            '<p class="meta"><span>@' + Site.escapeHtml(handle || "未提供帳號") + "</span></p>" +
+            '<p class="meta"><span>@' + Site.escapeHtml(handle || "未提供帳號") + "</span>" +
+            Site.renderGradeBadge(expert, { showNote: true }) +
+            "</p>" +
           "</div>" +
           Site.renderStance(post.stance) +
         "</div>" +
         '<dl class="detail-grid">' +
+          "<div><dt>專家等級</dt><dd>" +
+            (expert
+              ? Site.renderGradeBadge(expert, { showNote: true })
+              : "未提供") +
+          "</dd></div>" +
           "<div><dt>貼文 ID</dt><dd>" + Site.escapeHtml(post.id || "未提供") + "</dd></div>" +
           "<div><dt>發布時間</dt><dd class=\"meta\">" + Site.publishedTimeHtml(post) + "</dd></div>" +
           "<div><dt>原文連結</dt><dd>" +

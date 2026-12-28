@@ -23,6 +23,11 @@
     "中性或未表態": "neutral"
   };
 
+  const GRADE_LABELS = {
+    A: "A 級：身分經第三方查證",
+    B: "B 級觀察：匿名或本人自述"
+  };
+
   function escapeHtml(value) {
     return String(value ?? "")
       .replace(/&/g, "&amp;")
@@ -235,8 +240,8 @@
     const translation = quoteZh(post);
     let translationHtml = "";
     if (status === "alreadyChinese") {
-      translationHtml = '<p class="quote-note">原文已是中文</p>';
-    } else if (status === "unavailable" || (!translation && status !== "alreadyChinese")) {
+      translationHtml = "";
+    } else if (status === "unavailable" || !translation) {
       translationHtml = '<p class="quote-note">翻譯無法提供</p>';
     } else {
       translationHtml =
@@ -310,7 +315,9 @@
         handle: handle,
         profileUrl: expert.profileUrl || (handle ? "https://x.com/" + handle : ""),
         longformUrl: expert.longformUrl || "",
-        longformNote: expert.longformNote || ""
+        longformNote: expert.longformNote || "",
+        grade: gradeKey(expert.grade),
+        gradeNote: String(expert.gradeNote || "").trim()
       });
     });
     return experts;
@@ -414,6 +421,63 @@
     }
   }
 
+  function gradeKey(grade) {
+    const value = String(grade || "").trim().toUpperCase();
+    return value === "A" || value === "B" ? value : "";
+  }
+
+  function gradeLabel(grade) {
+    return GRADE_LABELS[gradeKey(grade)] || "";
+  }
+
+  function expertLookup(catalog) {
+    const byHandle = new Map();
+    const byName = new Map();
+    uniqueExperts(catalog).forEach(function (expert) {
+      if (expert.handle) byHandle.set(expert.handle.toLowerCase(), expert);
+      if (expert.name) byName.set(expert.name, expert);
+    });
+    return { byHandle: byHandle, byName: byName };
+  }
+
+  function findExpert(catalogOrLookup, postOrHandle, expertName) {
+    const lookup = catalogOrLookup && catalogOrLookup.byHandle
+      ? catalogOrLookup
+      : expertLookup(catalogOrLookup || { experts: [] });
+    let handle = "";
+    let name = expertName || "";
+    if (postOrHandle && typeof postOrHandle === "object") {
+      handle = normalizeHandle(postOrHandle.xHandle || postOrHandle.handle);
+      name = postOrHandle.expertName || postOrHandle.name || name;
+    } else {
+      handle = normalizeHandle(postOrHandle);
+    }
+    if (handle && lookup.byHandle.has(handle.toLowerCase())) {
+      return lookup.byHandle.get(handle.toLowerCase());
+    }
+    if (name && lookup.byName.has(name)) {
+      return lookup.byName.get(name);
+    }
+    return null;
+  }
+
+  function renderGradeBadge(expert, options) {
+    const grade = gradeKey(expert && expert.grade);
+    const label = gradeLabel(grade);
+    if (!label) return "";
+    const note = String((expert && expert.gradeNote) || "").trim();
+    const title = note ? ' title="' + escapeHtml(note) + '"' : "";
+    const showNote = options && options.showNote && note;
+    return (
+      '<span class="grade-wrap">' +
+        '<span class="grade grade-' + grade.toLowerCase() + '"' + title + ">" +
+          escapeHtml(label) +
+        "</span>" +
+        (showNote ? '<span class="grade-note">' + escapeHtml(note) + "</span>" : "") +
+      "</span>"
+    );
+  }
+
   function renderStance(stance) {
     return '<span class="' + stanceClass(stance) + '">' + escapeHtml(stanceLabel(stance)) + "</span>";
   }
@@ -504,6 +568,11 @@
     uniqueExperts: uniqueExperts,
     uniqueTickers: uniqueTickers,
     fillSelect: fillSelect,
+    gradeKey: gradeKey,
+    gradeLabel: gradeLabel,
+    expertLookup: expertLookup,
+    findExpert: findExpert,
+    renderGradeBadge: renderGradeBadge,
     renderStance: renderStance,
     renderTickers: renderTickers,
     publicOnlyLabel: publicOnlyLabel,
