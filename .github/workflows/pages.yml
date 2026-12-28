@@ -1,0 +1,62 @@
+# GitHub Pages 部署設定。
+#
+# 重要：
+# - 這個儲存庫目前是私人的，公開與否尚未決定。
+# - GitHub Pages 網站會公開在網際網路上，即使來源儲存庫仍是私人。
+# - 因此此工作流程不會在 push 或 pull request 時自動執行。
+# - 在公開範圍決定前，請勿手動執行，也請勿在儲存庫設定中啟用 Pages。
+#
+# 若之後確定要發布：
+# 1. 由擁有者決定儲存庫與網站的公開方式。
+# 2. 到 Settings → Pages，將來源設為 GitHub Actions。
+# 3. 再手動執行此工作流程，或改為在 main 更新時部署。
+
+name: GitHub Pages
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: 確認目前允許公開發布
+        run: |
+          echo "此工作流程會把網站部署到 GitHub Pages。"
+          echo "GitHub Pages 網站會公開在網際網路上，即使儲存庫是私人。"
+          if [ "${{ github.event.repository.private }}" = "true" ]; then
+            echo "儲存庫仍為私人，公開與否尚未決定。已停止部署，避免網站內容公開。"
+            exit 1
+          fi
+
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Setup Pages
+        uses: actions/configure-pages@v5
+
+      - name: Assemble static site
+        run: |
+          mkdir -p _site
+          cp -R index.html experts.html post.html 404.html favicon.svg css js data .nojekyll _site/
+
+      - name: Upload static site
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: _site
+
+      - name: Deploy to GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v4

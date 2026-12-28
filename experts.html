@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="zh-Hant-TW">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>依專家瀏覽｜X 專家文章整理</title>
+  <meta name="description" content="依專家瀏覽已收錄的 X 文章與貼文。不構成投資建議。">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">跳到主要內容</a>
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <div>
+        <p class="eyebrow">靜態整理站</p>
+        <h1>依專家瀏覽</h1>
+        <p class="lede">以下為已交付的專家名單。可從這裡開啟 X 帳號，或進入各專家的收錄項目。文章資料尚未提供時，會顯示尚無已收錄文章。</p>
+      </div>
+      <nav class="site-nav" aria-label="主要頁面">
+        <a href="index.html">整理一覽</a>
+        <a href="experts.html" aria-current="page">依專家瀏覽</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main" class="wrap">
+    <section class="notice" id="status-banner" hidden></section>
+    <section aria-labelledby="expert-heading">
+      <div class="list-head">
+        <h2 id="expert-heading">專家名單</h2>
+        <p id="expert-count" class="muted"></p>
+      </div>
+      <div id="expert-list" class="expert-list" aria-live="polite"></div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <p>不構成投資建議</p>
+    </div>
+  </footer>
+
+  <script src="js/site.js"></script>
+  <script src="js/experts.js"></script>
+</body>
+</html>
