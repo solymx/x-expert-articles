@@ -2,14 +2,19 @@
   const form = document.getElementById("filters");
   const expertSelect = document.getElementById("filter-expert");
   const tickerSelect = document.getElementById("filter-ticker");
+  const tickerSearch = document.getElementById("filter-ticker-search");
+  const keywordInput = document.getElementById("filter-keyword");
   const stanceSelect = document.getElementById("filter-stance");
   const dateFromInput = document.getElementById("filter-date-from");
   const dateToInput = document.getElementById("filter-date-to");
+  const sortSelect = document.getElementById("filter-sort");
   const list = document.getElementById("post-list");
   const count = document.getElementById("result-count");
   const banner = document.getElementById("status-banner");
+  const stanceSummary = document.getElementById("stance-summary");
 
   let catalog = { experts: [], posts: [] };
+  let tickerOptions = [];
 
   function currentFilters() {
     return {
@@ -17,7 +22,9 @@
       dateFrom: dateFromInput.value,
       dateTo: dateToInput.value,
       stance: stanceSelect.value,
-      ticker: tickerSelect.value
+      ticker: tickerSelect.value,
+      keyword: (keywordInput.value || "").trim().toLowerCase(),
+      sort: sortSelect.value || "newest"
     };
   }
 
@@ -27,11 +34,29 @@
     const ticker = Site.queryParam("ticker");
     const dateFrom = Site.queryParam("dateFrom");
     const dateTo = Site.queryParam("dateTo");
+    const keyword = Site.queryParam("q");
+    const sort = Site.queryParam("sort");
     if (expert) expertSelect.value = expert;
     if (stance) stanceSelect.value = stance;
-    if (ticker) tickerSelect.value = ticker;
+    if (ticker) tickerSelect.value = Site.resolveTickerFilterValue(catalog.posts, ticker);
     if (dateFrom) dateFromInput.value = dateFrom;
     if (dateTo) dateToInput.value = dateTo;
+    if (keyword) keywordInput.value = keyword;
+    if (sort) sortSelect.value = sort;
+  }
+
+  function syncQuery(filters) {
+    const params = new URLSearchParams();
+    if (filters.expert) params.set("expert", filters.expert);
+    if (filters.stance) params.set("stance", filters.stance);
+    if (filters.ticker) params.set("ticker", filters.ticker);
+    if (filters.dateFrom) params.set("dateFrom", filters.dateFrom);
+    if (filters.dateTo) params.set("dateTo", filters.dateTo);
+    if (filters.keyword) params.set("q", filters.keyword);
+    if (filters.sort && filters.sort !== "newest") params.set("sort", filters.sort);
+    const query = params.toString();
+    const next = window.location.pathname + (query ? "?" + query : "");
+    window.history.replaceState(null, "", next);
   }
 
   function matches(post, filters) {
@@ -42,15 +67,22 @@
     if (filters.stance && Site.stanceKey(post.stance) !== filters.stance) {
       return false;
     }
-    if (filters.ticker) {
-      const hit = Site.postTickers(post).some(function (ticker) {
-        return Site.tickerKey(ticker) === filters.ticker || Site.tickerLabel(ticker) === filters.ticker;
-      });
-      if (!hit) return false;
+    if (filters.ticker && !Site.tickerFilterMatches(post, filters.ticker)) {
+      return false;
     }
     const day = Site.taipeiDateKey(post.publishedAt);
     if (filters.dateFrom && (!day || day < filters.dateFrom)) return false;
     if (filters.dateTo && (!day || day > filters.dateTo)) return false;
+    if (filters.keyword) {
+      const haystack = [
+        post.expertName,
+        post.xHandle,
+        post.summary,
+        Site.quoteSearchText(post),
+        Site.postTickers(post).map(Site.tickerLabel).join(" ")
+      ].join(" ").toLowerCase();
+      if (haystack.indexOf(filters.keyword) === -1) return false;
+    }
     return true;
   }
 
@@ -60,6 +92,20 @@
       "<h3>" + Site.escapeHtml(messageTitle) + "</h3>" +
       "<p>" + Site.escapeHtml(messageBody) + "</p>" +
       "</div>";
+  }
+
+  function renderStanceSummary(posts) {
+    if (!stanceSummary) return;
+    const counts = { bullish: 0, bearish: 0, neutral: 0 };
+    posts.forEach(function (post) {
+      const key = Site.stanceKey(post.stance) || "neutral";
+      counts[key] = (counts[key] || 0) + 1;
+    });
+    stanceSummary.innerHTML =
+      '<button type="button" class="stance-filter" data-stance="">全部 ' + posts.length + "</button>" +
+      '<button type="button" class="stance-filter stance stance-bullish" data-stance="bullish">偏多 ' + counts.bullish + "</button>" +
+      '<button type="button" class="stance-filter stance stance-bearish" data-stance="bearish">偏空 ' + counts.bearish + "</button>" +
+      '<button type="button" class="stance-filter stance stance-neutral" data-stance="neutral">中性／未表態 ' + counts.neutral + "</button>";
   }
 
   function renderPosts(posts) {
@@ -77,7 +123,7 @@
 
     if (!posts.length) {
       count.textContent = "0 篇符合目前篩選";
-      renderEmpty("沒有符合的項目", "請調整專家、日期、立場或台股標的後再試一次。");
+      renderEmpty("沒有符合的項目", "請調整專家、日期、立場、標的或關鍵字後再試一次。");
       return;
     }
 
@@ -102,6 +148,7 @@
           "</header>" +
           '<div class="chips">' + Site.renderTickers(post) + "</div>" +
           '<p class="summary">' + Site.escapeHtml(post.summary || "尚未提供重點摘要") + "</p>" +
+          Site.renderQuoteBlock(post, { compact: true }) +
           '<p class="muted">' + Site.escapeHtml(Site.publicOnlyLabel(post.publicOnly)) + "</p>" +
           '<div class="card-links">' +
             '<a href="' + detailUrl + '">查看整理</a>' +
@@ -112,15 +159,40 @@
     }).join("");
   }
 
+  function refreshTickerOptions() {
+    const query = (tickerSearch.value || "").trim().toLowerCase();
+    const items = tickerOptions.filter(function (ticker) {
+      if (!query) return true;
+      if (ticker.label.toLowerCase().indexOf(query) !== -1) return true;
+      return ticker.aliases.some(function (alias) { return alias.indexOf(query) !== -1; });
+    });
+    const current = tickerSelect.value;
+    const visible = items.slice();
+    if (current && !visible.some(function (ticker) { return ticker.key === current; })) {
+      const selected = tickerOptions.find(function (ticker) { return ticker.key === current; });
+      if (selected) visible.unshift(selected);
+    }
+    Site.fillSelect(
+      tickerSelect,
+      visible.map(function (ticker) {
+        return { value: ticker.key, label: ticker.label };
+      }),
+      catalog.posts.length ? "全部標的" : "尚無標的"
+    );
+  }
+
   function refresh() {
     const filters = currentFilters();
     const posts = catalog.posts
       .filter(function (post) { return matches(post, filters); })
       .slice()
       .sort(function (a, b) {
-        return String(b.publishedAt || "").localeCompare(String(a.publishedAt || ""));
+        const cmp = String(a.publishedAt || "").localeCompare(String(b.publishedAt || ""));
+        return filters.sort === "oldest" ? cmp : -cmp;
       });
+    renderStanceSummary(posts);
     renderPosts(posts);
+    syncQuery(filters);
   }
 
   function populateFilters() {
@@ -134,13 +206,28 @@
       }),
       catalog.experts.length || catalog.posts.length ? "全部專家" : "尚無專家"
     );
-    Site.fillSelect(
-      tickerSelect,
-      Site.uniqueTickers(catalog.posts).map(function (ticker) {
-        return { value: ticker.key, label: ticker.label };
-      }),
-      catalog.posts.length ? "全部標的" : "尚無標的"
-    );
+    tickerOptions = Site.uniqueTickers(catalog.posts);
+    refreshTickerOptions();
+  }
+
+  function shiftDate(days) {
+    const dates = catalog.posts
+      .map(function (post) { return Site.taipeiDateKey(post.publishedAt); })
+      .filter(Boolean)
+      .sort();
+    if (!dates.length) return;
+    const end = dates[dates.length - 1];
+    const endDate = new Date(end + "T00:00:00+08:00");
+    const startDate = new Date(endDate.getTime() - (days - 1) * 24 * 60 * 60 * 1000);
+    const start = new Intl.DateTimeFormat("en-CA", {
+      timeZone: "Asia/Taipei",
+      year: "numeric",
+      month: "2-digit",
+      day: "2-digit"
+    }).format(startDate);
+    dateFromInput.value = start;
+    dateToInput.value = end;
+    refresh();
   }
 
   form.addEventListener("submit", function (event) {
@@ -149,11 +236,50 @@
   });
 
   form.addEventListener("reset", function () {
-    window.setTimeout(refresh, 0);
+    window.setTimeout(function () {
+      tickerSearch.value = "";
+      refreshTickerOptions();
+      refresh();
+    }, 0);
   });
 
   ["change", "input"].forEach(function (eventName) {
-    form.addEventListener(eventName, refresh);
+    form.addEventListener(eventName, function (event) {
+      if (event.target === tickerSearch) {
+        refreshTickerOptions();
+        return;
+      }
+      refresh();
+    });
+  });
+
+  document.querySelectorAll("[data-date-preset]").forEach(function (button) {
+    button.addEventListener("click", function () {
+      const preset = button.getAttribute("data-date-preset");
+      if (preset === "all") {
+        dateFromInput.value = "";
+        dateToInput.value = "";
+        refresh();
+        return;
+      }
+      shiftDate(Number(preset));
+    });
+  });
+
+  if (stanceSummary) {
+    stanceSummary.addEventListener("click", function (event) {
+      const button = event.target.closest("[data-stance]");
+      if (!button) return;
+      stanceSelect.value = button.getAttribute("data-stance") || "";
+      refresh();
+    });
+  }
+
+  list.addEventListener("click", function (event) {
+    const chip = event.target.closest("[data-ticker-filter]");
+    if (!chip) return;
+    tickerSelect.value = chip.getAttribute("data-ticker-filter") || "";
+    refresh();
   });
 
   Site.loadCatalog()

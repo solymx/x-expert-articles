@@ -110,6 +110,56 @@
     return "<span>" + escapeHtml(formatTaipei(post && post.publishedAt)) + "</span>";
   }
 
+  const COMPANY_ALIASES = {
+    "google": "google",
+    "alphabet／google": "google",
+    "alphabet/google": "google",
+    "台積電": "tsmc",
+    "台積電（提及 tsmc japan）": "tsmc",
+    "台積電（提及熊本廠）": "tsmc",
+    "世芯-ky": "alchip",
+    "世芯-ky（alchip）": "alchip",
+    "瑞昱": "realtek",
+    "瑞昱 realtek": "realtek",
+    "microsoft": "microsoft",
+    "microsoft（azure）": "microsoft",
+    "cxmt": "cxmt",
+    "長鑫存儲 cxmt": "cxmt",
+    "lattice": "lattice",
+    "lattice semiconductor": "lattice",
+    "lattice（作者提及為另一關注的 pqc 公司）": "lattice",
+    "tokyo electron": "tokyo-electron",
+    "東京威力科創 tokyo electron": "tokyo-electron",
+    "qualcomm": "qualcomm",
+    "高通 qualcomm": "qualcomm",
+    "micron": "micron",
+    "美光 micron": "micron",
+    "samsung electronics": "samsung",
+    "三星電子 samsung electronics": "samsung",
+    "huawei": "huawei",
+    "華為 huawei": "huawei",
+    "力積電 powerchip": "powerchip",
+    "日月光": "ase",
+    "日月光投控": "ase"
+  };
+
+  const COMPANY_DISPLAY_NAMES = {
+    google: "Google",
+    tsmc: "台積電",
+    alchip: "世芯-KY",
+    realtek: "瑞昱",
+    microsoft: "Microsoft",
+    cxmt: "CXMT",
+    lattice: "Lattice",
+    "tokyo-electron": "Tokyo Electron",
+    qualcomm: "Qualcomm",
+    micron: "美光 Micron",
+    samsung: "三星電子 Samsung Electronics",
+    huawei: "華為 Huawei",
+    powerchip: "力積電 Powerchip",
+    ase: "日月光投控"
+  };
+
   function tickerKey(ticker) {
     if (!ticker) return "";
     if (typeof ticker === "string") return ticker.trim();
@@ -127,6 +177,79 @@
 
   function postTickers(post) {
     return Array.isArray(post.tickers) ? post.tickers : [];
+  }
+
+  function normalizeCompanyName(name) {
+    return String(name || "").trim().toLowerCase().replace(/\s+/g, " ");
+  }
+
+  function companyGroupKey(ticker) {
+    if (!ticker) return "";
+    if (typeof ticker === "string") {
+      const raw = ticker.trim();
+      if (!raw) return "";
+      const alias = COMPANY_ALIASES[normalizeCompanyName(raw)];
+      return alias ? "co:" + alias : "raw:" + raw.toLowerCase();
+    }
+    const name = String(ticker.name || "").trim();
+    const code = String(ticker.code || "").trim();
+    const alias = COMPANY_ALIASES[normalizeCompanyName(name)];
+    if (alias) return "co:" + alias;
+    if (name) return "co:" + normalizeCompanyName(name);
+    if (code) return "code:" + code.toLowerCase();
+    return "";
+  }
+
+  function quoteText(post) {
+    const basis = (post && post.stanceBasis) || {};
+    return String(basis.quote || post.stanceQuote || "").trim();
+  }
+
+  function quoteLooksChinese(quote) {
+    return /[\u4e00-\u9fff]/.test(String(quote || ""));
+  }
+
+  function quoteZhStatus(post) {
+    const basis = (post && post.stanceBasis) || {};
+    if (basis.quoteZhStatus) return basis.quoteZhStatus;
+    if (quoteLooksChinese(quoteText(post))) return "alreadyChinese";
+    if (basis.quoteZh) return "translated";
+    return "";
+  }
+
+  function quoteZh(post) {
+    return String(((post && post.stanceBasis) || {}).quoteZh || "").trim();
+  }
+
+  function quoteSearchText(post) {
+    return [quoteText(post), quoteZh(post)].filter(Boolean).join(" ");
+  }
+
+  function renderQuoteBlock(post, options) {
+    const compact = options && options.compact;
+    const quote = quoteText(post);
+    if (!quote) {
+      return compact ? "" : "<p>尚未提供判斷立場的依據。</p>";
+    }
+    const status = quoteZhStatus(post);
+    const translation = quoteZh(post);
+    let translationHtml = "";
+    if (status === "alreadyChinese") {
+      translationHtml = '<p class="quote-note">原文已是中文</p>';
+    } else if (status === "unavailable" || (!translation && status !== "alreadyChinese")) {
+      translationHtml = '<p class="quote-note">翻譯無法提供</p>';
+    } else {
+      translationHtml =
+        '<p class="quote-label">中文翻譯</p>' +
+        '<p class="quote-zh">' + escapeHtml(translation) + "</p>";
+    }
+    return (
+      '<div class="quote-block' + (compact ? " quote-block-compact" : "") + '">' +
+        '<p class="quote-label">原文短引</p>' +
+        "<blockquote>" + escapeHtml(quote) + "</blockquote>" +
+        translationHtml +
+      "</div>"
+    );
   }
 
   async function loadJson(path) {
@@ -194,21 +317,83 @@
   }
 
   function uniqueTickers(posts) {
-    const map = new Map();
+    const groups = new Map();
     posts.forEach(function (post) {
       postTickers(post).forEach(function (ticker) {
-        const key = tickerKey(ticker);
-        if (!key || map.has(key)) return;
-        map.set(key, tickerLabel(ticker));
+        const key = companyGroupKey(ticker);
+        if (!key) return;
+        if (!groups.has(key)) {
+          groups.set(key, {
+            key: key,
+            names: new Map(),
+            codes: new Set(),
+            aliases: new Set()
+          });
+        }
+        const group = groups.get(key);
+        const name = String((ticker && ticker.name) || "").trim();
+        const code = String((ticker && ticker.code) || "").trim();
+        if (name) group.names.set(name, (group.names.get(name) || 0) + 1);
+        if (code) group.codes.add(code);
+        if (name) group.aliases.add(name.toLowerCase());
+        if (code) group.aliases.add(code.toLowerCase());
+        const label = tickerLabel(ticker);
+        if (label) group.aliases.add(label.toLowerCase());
       });
     });
-    return Array.from(map.entries())
-      .map(function (entry) {
-        return { key: entry[0], label: entry[1] };
+
+    return Array.from(groups.values())
+      .map(function (group) {
+        const aliasId = group.key.indexOf("co:") === 0 ? group.key.slice(3) : "";
+        let displayName = COMPANY_DISPLAY_NAMES[aliasId] || "";
+        if (!displayName) {
+          displayName = Array.from(group.names.entries())
+            .sort(function (a, b) {
+              if (b[1] !== a[1]) return b[1] - a[1];
+              return a[0].localeCompare(b[0], "zh-Hant");
+            })
+            .map(function (entry) { return entry[0]; })[0] || group.key;
+        }
+        const codes = Array.from(group.codes).sort(function (a, b) {
+          return a.localeCompare(b, "en");
+        });
+        const label = codes.length ? displayName + "（" + codes.join("／") + "）" : displayName;
+        return {
+          key: group.key,
+          label: label,
+          aliases: Array.from(group.aliases)
+        };
       })
       .sort(function (a, b) {
         return a.label.localeCompare(b.label, "zh-Hant");
       });
+  }
+
+  function tickerFilterMatches(post, filterValue) {
+    const wanted = String(filterValue || "").trim();
+    if (!wanted) return true;
+    const wantedLower = wanted.toLowerCase();
+    return postTickers(post).some(function (ticker) {
+      if (companyGroupKey(ticker) === wanted) return true;
+      if (tickerKey(ticker) === wanted) return true;
+      if (tickerLabel(ticker) === wanted) return true;
+      const code = String((ticker && ticker.code) || "").trim();
+      const name = String((ticker && ticker.name) || "").trim();
+      return code.toLowerCase() === wantedLower || name.toLowerCase() === wantedLower;
+    });
+  }
+
+  function resolveTickerFilterValue(posts, rawValue) {
+    const wanted = String(rawValue || "").trim();
+    if (!wanted) return "";
+    const groups = uniqueTickers(posts);
+    const exact = groups.find(function (group) { return group.key === wanted; });
+    if (exact) return exact.key;
+    const wantedLower = wanted.toLowerCase();
+    const matched = groups.find(function (group) {
+      return group.aliases.some(function (alias) { return alias === wantedLower; });
+    });
+    return matched ? matched.key : wanted;
   }
 
   function fillSelect(select, items, placeholder) {
@@ -239,7 +424,11 @@
       return '<span class="muted">未標示台股標的</span>';
     }
     return tickers.map(function (ticker) {
-      return '<span class="chip">' + escapeHtml(tickerLabel(ticker)) + "</span>";
+      const groupKey = companyGroupKey(ticker);
+      const filterAttr = groupKey
+        ? ' data-ticker-filter="' + escapeHtml(groupKey) + '" role="button" tabindex="0"'
+        : "";
+      return '<span class="chip chip-filter"' + filterAttr + ">" + escapeHtml(tickerLabel(ticker)) + "</span>";
     }).join("");
   }
 
@@ -301,6 +490,14 @@
     tickerKey: tickerKey,
     tickerLabel: tickerLabel,
     postTickers: postTickers,
+    companyGroupKey: companyGroupKey,
+    quoteText: quoteText,
+    quoteZh: quoteZh,
+    quoteZhStatus: quoteZhStatus,
+    quoteSearchText: quoteSearchText,
+    renderQuoteBlock: renderQuoteBlock,
+    tickerFilterMatches: tickerFilterMatches,
+    resolveTickerFilterValue: resolveTickerFilterValue,
     loadCatalog: loadCatalog,
     catalogIsUndelivered: catalogIsUndelivered,
     showBanner: showBanner,
