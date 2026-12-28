@@ -562,6 +562,7 @@
     renderQuoteBlock: renderQuoteBlock,
     tickerFilterMatches: tickerFilterMatches,
     resolveTickerFilterValue: resolveTickerFilterValue,
+    loadJson: loadJson,
     loadCatalog: loadCatalog,
     catalogIsUndelivered: catalogIsUndelivered,
     showBanner: showBanner,

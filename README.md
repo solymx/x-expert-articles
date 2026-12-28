@@ -23,7 +23,8 @@
 
 | 檔案 | 用途 |
 | --- | --- |
-| `index.html` | 整理一覽。可依專家、等級、日期、立場、相關標的與關鍵字組合篩選。同一公司若收錄代號不同，會合併成同一個標的選項。卡片會顯示專家等級、原文短引；非中文短引另顯示中文翻譯。 |
+| `index.html` | 整理一覽。頁首上方先列出川普 Truth Social 的市場相關貼文（最新 5 則），再提供專家文章篩選。可依專家、等級、日期、立場、相關標的與關鍵字組合篩選。同一公司若收錄代號不同，會合併成同一個標的選項。卡片會顯示專家等級、原文短引；非中文短引另顯示中文翻譯。 |
+| `trump.html` | 川普 Truth Social 全部收錄貼文。可依市場相關、立場、類型、日期與關鍵字篩選，並顯示目前結果的立場則數。 |
 | `experts.html` | 依專家瀏覽。列出已交付的專家、A／B 等級、分級說明與帳號連結。 |
 | `post.html?id=貼文ID` | 單篇整理，含專家等級、立場判斷依據的原文短引與中文翻譯。長文的 `id` 是網址，連結會先做網址編碼。 |
 | `404.html` | 找不到頁面時的說明。 |
@@ -82,6 +83,12 @@ python3 -m http.server 8000
 - `bullish`：偏多
 - `bearish`：偏空
 - `neutral`：中性／未表態。原文沒有明確方向，或無法判斷時使用。
+
+### `data/trump-posts.json`
+
+Donald Trump（`@realDonaldTrump`）在 Truth Social 的已查證公開貼文。與專家文章分開存放，不要寫進 `data/posts.json`。目前共 82 則，時間範圍 2026-12-22 至 2026-12-29（台北時間），依發布時間由新到舊排列。
+
+每一筆至少包含：`id`、`author`、`handle`、`platform`、`publishedAt`（台北時間 `+08:00`）、`sourceUrl`、`kind`（`original`／`quote`／`retruth`）、`marketRelated`、`summary`、`tickers`、`stance`、`stanceBasis`、`stanceReason`、`publicOnly`、`collectedAt`。若摘要或短引來自第三方封存的圖片說明或影片逐字稿，會另有 `note`。首頁只顯示 `marketRelated` 為 true 的項目；完整列表見 `trump.html`。只整理公開內容的摘要與短引，不要加入原文全文或全文翻譯。
 
 ## 如何新增一篇，並避免重複收錄
 

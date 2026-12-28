@@ -50,7 +50,7 @@ jobs:
       - name: Assemble static site
         run: |
           mkdir -p _site
-          cp -R index.html experts.html post.html 404.html favicon.svg css js data .nojekyll _site/
+          cp -R index.html experts.html trump.html post.html 404.html favicon.svg css js data .nojekyll _site/
 
       - name: Upload static site
         uses: actions/upload-pages-artifact@v3
