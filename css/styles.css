@@ -270,6 +270,10 @@ main {
   font-size: 0.94rem;
 }
 
+.time-note {
+  flex-basis: 100%;
+}
+
 .stance {
   display: inline-flex;
   align-items: center;

@@ -81,6 +81,35 @@
     return formatted + "（台北時間）";
   }
 
+  function formatTaipeiDate(iso) {
+    const date = parseTaipeiDate(iso);
+    if (!date) return "日期未提供";
+    const formatted = new Intl.DateTimeFormat("zh-TW", {
+      timeZone: "Asia/Taipei",
+      year: "numeric",
+      month: "2-digit",
+      day: "2-digit"
+    }).format(date);
+    return formatted + "（台北時間）";
+  }
+
+  function publishedTimeText(post) {
+    if (post && post.timeNote) {
+      return formatTaipeiDate(post.publishedAt) + " " + post.timeNote;
+    }
+    return formatTaipei(post && post.publishedAt);
+  }
+
+  function publishedTimeHtml(post) {
+    if (post && post.timeNote) {
+      return (
+        "<span>" + escapeHtml(formatTaipeiDate(post.publishedAt)) + "</span>" +
+        '<span class="time-note">' + escapeHtml(post.timeNote) + "</span>"
+      );
+    }
+    return "<span>" + escapeHtml(formatTaipei(post && post.publishedAt)) + "</span>";
+  }
+
   function tickerKey(ticker) {
     if (!ticker) return "";
     if (typeof ticker === "string") return ticker.trim();
@@ -222,7 +251,41 @@
   }
 
   function queryParam(name) {
-    return new URLSearchParams(window.location.search).get(name) || "";
+    const search = window.location.search || "";
+    const params = new URLSearchParams(search.startsWith("?") ? search.slice(1) : search);
+    const value = params.get(name);
+    if (value) return value;
+    const raw = search.startsWith("?") ? search.slice(1) : search;
+    const parts = raw.split("&");
+    for (let i = 0; i < parts.length; i += 1) {
+      const part = parts[i];
+      const eq = part.indexOf("=");
+      const key = eq === -1 ? part : part.slice(0, eq);
+      if (decodeURIComponent(key.replace(/\+/g, " ")) !== name) continue;
+      const encoded = eq === -1 ? "" : part.slice(eq + 1);
+      try {
+        return decodeURIComponent(encoded.replace(/\+/g, " "));
+      } catch (error) {
+        return encoded;
+      }
+    }
+    return "";
+  }
+
+  function findPostById(posts, id) {
+    const wanted = String(id || "");
+    if (!wanted) return null;
+    const candidates = [wanted];
+    try {
+      const decoded = decodeURIComponent(wanted);
+      if (decoded !== wanted) candidates.push(decoded);
+    } catch (error) {
+      // keep the raw id
+    }
+    return posts.find(function (item) {
+      const itemId = String(item.id || "");
+      return candidates.indexOf(itemId) !== -1;
+    }) || null;
   }
 
   global.Site = {
@@ -231,6 +294,9 @@
     stanceKey: stanceKey,
     stanceLabel: stanceLabel,
     formatTaipei: formatTaipei,
+    formatTaipeiDate: formatTaipeiDate,
+    publishedTimeText: publishedTimeText,
+    publishedTimeHtml: publishedTimeHtml,
     taipeiDateKey: taipeiDateKey,
     tickerKey: tickerKey,
     tickerLabel: tickerLabel,
@@ -244,6 +310,7 @@
     renderStance: renderStance,
     renderTickers: renderTickers,
     publicOnlyLabel: publicOnlyLabel,
-    queryParam: queryParam
+    queryParam: queryParam,
+    findPostById: findPostById
   };
 })(window);

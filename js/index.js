@@ -95,7 +95,7 @@
               "<h3>" + Site.escapeHtml(post.expertName || "未命名專家") + "</h3>" +
               '<p class="meta">' +
                 "<span>@" + Site.escapeHtml(handle || "未提供帳號") + "</span>" +
-                "<span>" + Site.escapeHtml(Site.formatTaipei(post.publishedAt)) + "</span>" +
+                Site.publishedTimeHtml(post) +
               "</p>" +
             "</div>" +
             Site.renderStance(post.stance) +

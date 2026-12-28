@@ -40,9 +40,7 @@
         return;
       }
 
-      const post = catalog.posts.find(function (item) {
-        return String(item.id) === String(postId);
-      });
+      const post = Site.findPostById(catalog.posts, postId);
 
       if (!post) {
         renderMissing("找不到這篇整理", "資料檔中沒有這個貼文 ID。");
@@ -55,13 +53,13 @@
         '<div class="detail-head">' +
           "<div>" +
             "<h2>" + Site.escapeHtml(post.expertName || "未命名專家") + "</h2>" +
-            '<p class="meta"><span>@' + Site.escapeHtml(handle || "未提供帳號") + "</span>" +
-            "<span>" + Site.escapeHtml(Site.formatTaipei(post.publishedAt)) + "</span></p>" +
+            '<p class="meta"><span>@' + Site.escapeHtml(handle || "未提供帳號") + "</span></p>" +
           "</div>" +
           Site.renderStance(post.stance) +
         "</div>" +
         '<dl class="detail-grid">' +
           "<div><dt>貼文 ID</dt><dd>" + Site.escapeHtml(post.id || "未提供") + "</dd></div>" +
+          "<div><dt>發布時間</dt><dd class=\"meta\">" + Site.publishedTimeHtml(post) + "</dd></div>" +
           "<div><dt>原文連結</dt><dd>" +
             (post.sourceUrl
               ? '<a href="' + Site.escapeHtml(post.sourceUrl) + '" rel="noopener noreferrer" target="_blank">' + Site.escapeHtml(post.sourceUrl) + "</a>"
@@ -72,6 +70,9 @@
           "<div><dt>立場</dt><dd>" + Site.renderStance(post.stance) + "</dd></div>" +
           "<div><dt>判斷立場的依據</dt><dd>" + basisHtml(post) + "</dd></div>" +
           "<div><dt>公開範圍</dt><dd>" + Site.escapeHtml(Site.publicOnlyLabel(post.publicOnly)) + "</dd></div>" +
+          (post.paywallNote
+            ? "<div><dt>付費牆說明</dt><dd>" + Site.escapeHtml(post.paywallNote) + "</dd></div>"
+            : "") +
           "<div><dt>收錄時間</dt><dd>" + Site.escapeHtml(Site.formatTaipei(post.collectedAt)) + "</dd></div>" +
         "</dl>";
     })
