@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="zh-Hant-TW">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>川普 Truth Social｜X 專家文章整理</title>
+  <meta name="description" content="整理 Donald Trump 在 Truth Social 的公開貼文摘要與短引，標示對台股可能方向。不構成投資建議。">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">跳到主要內容</a>
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <div>
+        <p class="eyebrow">靜態整理站</p>
+        <h1>川普 Truth Social</h1>
+        <p class="lede">整理 Donald Trump（@realDonaldTrump）在 Truth Social 的公開貼文。時間一律以台北時間顯示。每則並列摘要、立場、原文短引與中文翻譯。</p>
+      </div>
+      <nav class="site-nav" aria-label="主要頁面">
+        <a class="nav-trump" href="trump.html" aria-current="page">川普 Truth Social</a>
+        <a href="index.html">整理一覽</a>
+        <a href="experts.html">依專家瀏覽</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main" class="wrap">
+    <section class="notice trump-explain" aria-labelledby="trump-explain-heading">
+      <h2 id="trump-explain-heading">閱讀說明</h2>
+      <p>立場是依貼文內容對台股可能方向的判斷，不明確就標中性／未表態。</p>
+      <p>只整理公開內容的摘要與短引，完整內容請看原文連結。</p>
+    </section>
+
+    <section class="notice" id="status-banner" hidden></section>
+
+    <section class="panel" aria-labelledby="trump-filter-heading">
+      <div class="panel-head">
+        <h2 id="trump-filter-heading">篩選</h2>
+        <p>可同時依市場相關、立場、類型、日期與關鍵字組合篩選。</p>
+      </div>
+      <form id="trump-filters" class="filters" novalidate>
+        <label>
+          範圍
+          <select id="trump-filter-market" name="market">
+            <option value="">全部</option>
+            <option value="related">市場相關</option>
+          </select>
+        </label>
+        <label>
+          立場
+          <select id="trump-filter-stance" name="stance">
+            <option value="">全部立場</option>
+            <option value="bullish">偏多</option>
+            <option value="bearish">偏空</option>
+            <option value="neutral">中性／未表態</option>
+          </select>
+        </label>
+        <label>
+          類型
+          <select id="trump-filter-kind" name="kind">
+            <option value="">全部類型</option>
+            <option value="original">原文</option>
+            <option value="quote">引用</option>
+            <option value="retruth">轉發</option>
+          </select>
+        </label>
+        <label>
+          起始日期（台北）
+          <input id="trump-filter-date-from" name="dateFrom" type="date">
+        </label>
+        <label>
+          結束日期（台北）
+          <input id="trump-filter-date-to" name="dateTo" type="date">
+        </label>
+        <label>
+          關鍵字
+          <input id="trump-filter-keyword" name="keyword" type="search" placeholder="摘要、短引、翻譯或說明" autocomplete="off">
+        </label>
+        <label>
+          排序
+          <select id="trump-filter-sort" name="sort">
+            <option value="newest">由新到舊</option>
+            <option value="oldest">由舊到新</option>
+          </select>
+        </label>
+        <div class="filter-actions">
+          <button type="submit" class="btn primary">套用篩選</button>
+          <button type="reset" class="btn">清除篩選</button>
+        </div>
+      </form>
+    </section>
+
+    <section aria-labelledby="trump-list-heading">
+      <div class="list-head">
+        <h2 id="trump-list-heading">收錄貼文</h2>
+        <p id="trump-result-count" class="muted"></p>
+      </div>
+      <div id="trump-stance-summary" class="stance-summary" aria-label="目前結果的立場則數"></div>
+      <div id="trump-list" class="post-list" aria-live="polite"></div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <p>不構成投資建議</p>
+    </div>
+  </footer>
+
+  <script src="js/site.js"></script>
+  <script src="js/trump.js"></script>
+</body>
+</html>

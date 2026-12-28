@@ -18,6 +18,7 @@
         <p class="lede">彙整股票專家在 X 發布的文章與貼文，標示偏多、偏空或中性／未表態，供閱讀台股資訊時對照。時間一律以台北時間顯示。每則並列立場依據的原文短引與中文翻譯。</p>
       </div>
       <nav class="site-nav" aria-label="主要頁面">
+        <a class="nav-trump" href="trump.html">川普 Truth Social</a>
         <a href="index.html" aria-current="page">整理一覽</a>
         <a href="experts.html">依專家瀏覽</a>
       </nav>
@@ -26,6 +27,20 @@
 
   <main id="main" class="wrap">
     <section class="notice" id="status-banner" hidden></section>
+
+    <section class="panel trump-home" aria-labelledby="trump-home-heading">
+      <div class="trump-home-head">
+        <div>
+          <p class="trump-kicker">最優先來源</p>
+          <h2 id="trump-home-heading">川普 Truth Social</h2>
+          <p>市場相關貼文，依台北時間由新到舊。每則顯示摘要、立場、判斷說明、原文短引與中文翻譯。完整內容請看 Truth Social 原文。</p>
+          <p id="trump-home-count" class="muted"></p>
+        </div>
+        <a class="btn primary trump-home-link" href="trump.html">查看全部</a>
+      </div>
+      <section class="notice" id="trump-home-banner" hidden></section>
+      <div id="trump-home-list" class="post-list" aria-live="polite"></div>
+    </section>
 
     <section class="panel" aria-labelledby="filter-heading">
       <div class="panel-head">
@@ -112,6 +127,7 @@
   </footer>
 
   <script src="js/site.js"></script>
+  <script src="js/trump.js"></script>
   <script src="js/index.js"></script>
 </body>
 </html>
