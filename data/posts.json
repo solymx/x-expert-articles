@@ -4840,11 +4840,11 @@
         "name": "Applied Materials"
       },
       {
-        "code": "",
+        "code": "LAM",
         "name": "Lam Research"
       },
       {
-        "code": "",
+        "code": "TEL",
         "name": "Tokyo Electron"
       },
       {
@@ -6400,7 +6400,7 @@
     "xHandle": "SKundojjala",
     "publishedAt": "2026-12-22T23:41:00+08:00",
     "sourceUrl": "https://x.com/SKundojjala/status/2135400308465598676",
-    "summary": "KLA 截至 2026 年第三季的採購承諾年增 3.5 倍至 88.7 億美元，並較前一波循環高峰增加 2.3 倍，部分來自零組件（含 DRAM）漲價與為 2027 年做準備；KLA 從訂料到出貨需 60 週，並給供應商 8 季能見度且不取消訂單。",
+    "summary": "KLA 截至 2026 年第三季的採購承諾年增 3.5 倍至 88.7 億美元，較前一波循環高峰增加 2.3 倍，且三季內增加兩倍，部分來自零組件（含 DRAM）漲價與為 2027 年做準備；KLA 從訂料到出貨需 60 週，並給供應商 8 季能見度且不取消訂單。",
     "tickers": [
       {
         "code": "",
