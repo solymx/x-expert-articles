@@ -4,87 +4,113 @@
     "handle": "pequityresearch",
     "profileUrl": "https://x.com/pequityresearch",
     "longformUrl": "https://pequityresearch.substack.com/",
-    "longformNote": "長文：https://pequityresearch.substack.com/"
+    "longformNote": "長文：https://pequityresearch.substack.com/",
+    "grade": "B",
+    "gradeNote": "匿名或本人自述，觀察中：匿名全職投資人，曾受財報狗專訪；有付費 Discord 導流，原創研究深度有限。"
   },
   {
     "name": "Sravan Kundojjala",
     "handle": "SKundojjala",
     "profileUrl": "https://x.com/SKundojjala",
     "longformUrl": "https://newsletter.semianalysis.com/",
-    "longformNote": "長文：https://newsletter.semianalysis.com/"
+    "longformNote": "長文：https://newsletter.semianalysis.com/",
+    "grade": "A",
+    "gradeNote": "身分經第三方查證：SemiAnalysis 官網列其為分析師及 Foundry Model Lead，並曾接受財報狗專訪。"
   },
   {
     "name": "Dan Nystedt",
     "handle": "dnystedt",
     "profileUrl": "https://x.com/dnystedt",
-    "longformNote": "未找到定期長文"
+    "longformNote": "未找到定期長文",
+    "grade": "A",
+    "gradeNote": "身分經第三方查證：前 Computerworld、InfoWorld 科技記者，後為駐台北金融分析師；近期貼文多為新聞摘要，定位為新聞快訊來源。"
   },
   {
     "name": "Tim Culpan",
     "handle": "tculpan",
     "profileUrl": "https://x.com/tculpan",
     "longformUrl": "https://www.culpium.com/",
-    "longformNote": "長文：https://www.culpium.com/"
-  },
-  {
-    "name": "Jukan",
-    "handle": "jukan05",
-    "profileUrl": "https://x.com/jukan05",
-    "longformNote": "長文歸屬無法確認"
+    "longformNote": "長文：https://www.culpium.com/",
+    "grade": "A",
+    "gradeNote": "身分經第三方查證：Bloomberg 作者頁顯示其為前 Bloomberg 專欄作家與台北科技特派員；屬資深產業記者，非證券分析師。"
   },
   {
     "name": "Dylan Patel",
     "handle": "dylan522p",
     "profileUrl": "https://x.com/dylan522p",
-    "longformNote": "長文：SemiAnalysis 電子報"
+    "longformNote": "長文：SemiAnalysis 電子報",
+    "grade": "A",
+    "gradeNote": "身分經第三方查證：SemiAnalysis 官網列其為創辦人、執行長與首席分析師；另提供企業顧問服務，需留意潛在商業利益。"
   },
   {
     "name": "Fabricated Knowledge",
     "handle": "fabknowledge",
     "profileUrl": "https://x.com/fabknowledge",
     "longformUrl": "https://www.fabricatedknowledge.com/",
-    "longformNote": "長文：https://www.fabricatedknowledge.com/"
+    "longformNote": "長文：https://www.fabricatedknowledge.com/",
+    "grade": "A",
+    "gradeNote": "身分經第三方查證：SemiAnalysis 官網及官方 X 組織認證確認其為 SemiAnalysis 總裁 Doug O'Laughlin。"
   },
   {
     "name": "Damnang",
     "handle": "damnang2",
     "profileUrl": "https://x.com/damnang2",
     "longformUrl": "https://damnang2.substack.com/",
-    "longformNote": "長文：https://damnang2.substack.com/"
-  },
-  {
-    "name": "Photon Capital",
-    "handle": "PhotonCap",
-    "profileUrl": "https://x.com/PhotonCap",
-    "longformUrl": "https://photoncap.substack.com/",
-    "longformNote": "長文：https://photoncap.substack.com/"
+    "longformNote": "長文：https://damnang2.substack.com/",
+    "grade": "B",
+    "gradeNote": "匿名或本人自述，觀察中：自稱矽谷半導體工程師，無第三方背書；技術長文具一定深度，但頻繁推銷付費訂閱。"
   },
   {
     "name": "🌿 lithos",
     "handle": "lithos_graphein",
     "profileUrl": "https://x.com/lithos_graphein",
     "longformUrl": "https://lithowar.com/articles",
-    "longformNote": "長文：https://lithowar.com/articles"
-  },
-  {
-    "name": "Irrational Analysis",
-    "handle": "insane_analyst",
-    "profileUrl": "https://x.com/insane_analyst",
-    "longformUrl": "https://irrationalanalysis.substack.com/",
-    "longformNote": "長文：https://irrationalanalysis.substack.com/"
-  },
-  {
-    "name": "LIWEI_TW Capital",
-    "handle": "LIWEI_TWCapital",
-    "profileUrl": "https://x.com/LIWEI_TWCapital",
-    "longformUrl": "https://liweitwcapital.substack.com/",
-    "longformNote": "長文：https://liweitwcapital.substack.com/"
+    "longformNote": "長文：https://lithowar.com/articles",
+    "grade": "B",
+    "gradeNote": "匿名或本人自述，觀察中：匿名帳號，自稱有 30 年半導體微影經驗；獲 SemiAnalysis 列為作者。"
   },
   {
     "name": "SemiVision 🇹🇼",
     "handle": "semivision_tw",
     "profileUrl": "https://x.com/semivision_tw",
     "longformUrl": "https://tspasemiconductor.substack.com/",
-    "longformNote": "長文：https://tspasemiconductor.substack.com/"
+    "longformNote": "長文：https://tspasemiconductor.substack.com/",
+    "grade": "B",
+    "gradeNote": "觀察中：創辦人身分可經第三方查證，但其他團隊成員背景僅有本人自述；X 貼文閒聊多，建議主要參考長文。"
+  },
+  {
+    "name": "Leonard",
+    "handle": "Leoskie_L",
+    "profileUrl": "https://x.com/Leoskie_L",
+    "longformUrl": "https://leoskie.substack.com/",
+    "longformNote": "長文：https://leoskie.substack.com/",
+    "grade": "B",
+    "gradeNote": "匿名或本人自述，觀察中：查無專業職歷與第三方背書；研究多附資料來源，並有公開檢討誤判的紀錄。"
+  },
+  {
+    "name": "パウロ",
+    "handle": "paurooteri",
+    "profileUrl": "https://x.com/paurooteri",
+    "longformUrl": "https://note.com/paul1211",
+    "longformNote": "長文：https://note.com/paul1211",
+    "grade": "B",
+    "gradeNote": "匿名或本人自述，觀察中：匿名日文帳號，利用日本官方出口統計與企業財報分析；頻繁推廣付費 note。"
+  },
+  {
+    "name": "Vikram Sekar",
+    "handle": "vikramskr",
+    "profileUrl": "https://x.com/vikramskr",
+    "longformUrl": "https://www.viksnewsletter.com/",
+    "longformNote": "長文：https://www.viksnewsletter.com/",
+    "grade": "A",
+    "gradeNote": "身分經第三方查證：曾任 Qualcomm 元件建模資深主任工程師，有 IEEE 論文與專利；內容與台股供應鏈的關聯較間接。"
+  },
+  {
+    "name": "Stephen Nellis",
+    "handle": "StephenNellis",
+    "profileUrl": "https://x.com/StephenNellis",
+    "longformNote": "公開長文較少",
+    "grade": "A",
+    "gradeNote": "身分經第三方查證：前路透社資深半導體與科技記者，2026 年 11 月加入 Creative Strategies 擔任資深分析師。"
   }
 ]

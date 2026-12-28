@@ -15,7 +15,7 @@
       <div>
         <p class="eyebrow">靜態整理站</p>
         <h1>依專家瀏覽</h1>
-        <p class="lede">以下為已交付的專家名單。可從這裡開啟 X 帳號，或進入各專家的收錄項目。文章資料尚未提供時，會顯示尚無已收錄文章。</p>
+        <p class="lede">以下為已交付的專家名單。每位專家標示 A 級或 B 級。可從這裡開啟 X 帳號，或進入各專家的收錄項目。文章資料尚未提供時，會顯示尚無已收錄文章。</p>
       </div>
       <nav class="site-nav" aria-label="主要頁面">
         <a href="index.html">整理一覽</a>
@@ -26,6 +26,16 @@
 
   <main id="main" class="wrap">
     <section class="notice" id="status-banner" hidden></section>
+    <section class="panel" aria-labelledby="grade-heading">
+      <div class="panel-head">
+        <h2 id="grade-heading">專家分級說明</h2>
+        <p>分級只說明帳號身分的查證狀態，不代表內容正確，也不構成投資建議。</p>
+      </div>
+      <ul class="grade-help">
+        <li><span class="grade grade-a">A 級：身分經第三方查證</span> 公開資料可核對該帳號對應的真實身分或任職機構。</li>
+        <li><span class="grade grade-b">B 級觀察：匿名或本人自述</span> 帳號匿名，或身分主要來自本人自述，目前列為觀察。</li>
+      </ul>
+    </section>
     <section aria-labelledby="expert-heading">
       <div class="list-head">
         <h2 id="expert-heading">專家名單</h2>

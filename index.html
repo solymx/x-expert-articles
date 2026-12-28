@@ -30,13 +30,21 @@
     <section class="panel" aria-labelledby="filter-heading">
       <div class="panel-head">
         <h2 id="filter-heading">篩選</h2>
-        <p>可同時依專家、日期、立場、相關標的與關鍵字組合篩選。同一公司若收錄代號不同，會合併成同一個標的選項。</p>
+        <p>可同時依專家、等級、日期、立場、相關標的與關鍵字組合篩選。同一公司若收錄代號不同，會合併成同一個標的選項。</p>
       </div>
       <form id="filters" class="filters" novalidate>
         <label>
           專家
           <select id="filter-expert" name="expert">
             <option value="">全部專家</option>
+          </select>
+        </label>
+        <label>
+          等級
+          <select id="filter-grade" name="grade">
+            <option value="">全部</option>
+            <option value="A">A 級</option>
+            <option value="B">B 級</option>
           </select>
         </label>
         <label>

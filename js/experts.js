@@ -40,7 +40,11 @@
           '<article class="expert-card">' +
             "<h3>" + Site.escapeHtml(expert.name) + "</h3>" +
             '<p class="meta"><span>@' + Site.escapeHtml(expert.handle || "未提供帳號") + "</span>" +
+            Site.renderGradeBadge(expert) +
             "<span>" + collectedLabel + "</span></p>" +
+            (expert.gradeNote
+              ? '<p class="grade-note">' + Site.escapeHtml(expert.gradeNote) + "</p>"
+              : "") +
             (expert.longformNote && !expert.longformUrl
               ? '<p class="muted">' + Site.escapeHtml(expert.longformNote) + "</p>"
               : "") +

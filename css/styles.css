@@ -270,6 +270,15 @@ main {
   font-size: 0.94rem;
 }
 
+.meta .grade-wrap {
+  color: var(--ink);
+}
+
+.detail-grid .grade-note {
+  display: block;
+  margin-top: 0.35rem;
+}
+
 .time-note {
   flex-basis: 100%;
 }
@@ -306,6 +315,52 @@ main {
 .stance-neutral {
   color: var(--neutral);
   background: var(--neutral-bg);
+}
+
+.grade-wrap {
+  display: inline-flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.4rem 0.65rem;
+}
+
+.grade {
+  display: inline-flex;
+  align-items: center;
+  border-radius: 999px;
+  padding: 0.12rem 0.65rem;
+  font-weight: 700;
+  font-size: 0.86rem;
+  white-space: nowrap;
+}
+
+.grade-a {
+  color: #0f4c5c;
+  background: #d7eef1;
+}
+
+.grade-b {
+  color: #7a4b12;
+  background: #f8ead3;
+}
+
+.grade-note {
+  margin: 0.35rem 0 0.55rem;
+  color: var(--muted);
+  font-size: 0.94rem;
+}
+
+.grade-help {
+  margin: 0.85rem 0 0;
+  padding-left: 1.2rem;
+}
+
+.grade-help li + li {
+  margin-top: 0.55rem;
+}
+
+.grade-help .grade {
+  margin-right: 0.35rem;
 }
 
 .chip {

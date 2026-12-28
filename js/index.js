@@ -1,6 +1,7 @@
 (function () {
   const form = document.getElementById("filters");
   const expertSelect = document.getElementById("filter-expert");
+  const gradeSelect = document.getElementById("filter-grade");
   const tickerSelect = document.getElementById("filter-ticker");
   const tickerSearch = document.getElementById("filter-ticker-search");
   const keywordInput = document.getElementById("filter-keyword");
@@ -15,10 +16,12 @@
 
   let catalog = { experts: [], posts: [] };
   let tickerOptions = [];
+  let expertsByKey = { byHandle: new Map(), byName: new Map() };
 
   function currentFilters() {
     return {
       expert: expertSelect.value,
+      grade: gradeSelect ? gradeSelect.value : "",
       dateFrom: dateFromInput.value,
       dateTo: dateToInput.value,
       stance: stanceSelect.value,
@@ -30,6 +33,7 @@
 
   function applyQueryDefaults() {
     const expert = Site.queryParam("expert");
+    const grade = Site.queryParam("grade");
     const stance = Site.queryParam("stance");
     const ticker = Site.queryParam("ticker");
     const dateFrom = Site.queryParam("dateFrom");
@@ -37,6 +41,7 @@
     const keyword = Site.queryParam("q");
     const sort = Site.queryParam("sort");
     if (expert) expertSelect.value = expert;
+    if (grade && gradeSelect) gradeSelect.value = grade;
     if (stance) stanceSelect.value = stance;
     if (ticker) tickerSelect.value = Site.resolveTickerFilterValue(catalog.posts, ticker);
     if (dateFrom) dateFromInput.value = dateFrom;
@@ -48,6 +53,7 @@
   function syncQuery(filters) {
     const params = new URLSearchParams();
     if (filters.expert) params.set("expert", filters.expert);
+    if (filters.grade) params.set("grade", filters.grade);
     if (filters.stance) params.set("stance", filters.stance);
     if (filters.ticker) params.set("ticker", filters.ticker);
     if (filters.dateFrom) params.set("dateFrom", filters.dateFrom);
@@ -59,12 +65,23 @@
     window.history.replaceState(null, "", next);
   }
 
-  function matches(post, filters) {
+  function postExpert(post) {
+    return Site.findExpert(expertsByKey, post);
+  }
+
+  function matches(post, filters, options) {
+    const ignoreStance = options && options.ignoreStance;
     const handle = Site.normalizeHandle(post.xHandle);
     if (filters.expert && handle !== filters.expert && post.expertName !== filters.expert) {
       return false;
     }
-    if (filters.stance && Site.stanceKey(post.stance) !== filters.stance) {
+    if (filters.grade) {
+      const expert = postExpert(post);
+      if (!expert || Site.gradeKey(expert.grade) !== filters.grade) {
+        return false;
+      }
+    }
+    if (!ignoreStance && filters.stance && Site.stanceKey(post.stance) !== filters.stance) {
       return false;
     }
     if (filters.ticker && !Site.tickerFilterMatches(post, filters.ticker)) {
@@ -123,13 +140,14 @@
 
     if (!posts.length) {
       count.textContent = "0 篇符合目前篩選";
-      renderEmpty("沒有符合的項目", "請調整專家、日期、立場、標的或關鍵字後再試一次。");
+      renderEmpty("沒有符合的項目", "請調整專家、等級、日期、立場、標的或關鍵字後再試一次。");
       return;
     }
 
     count.textContent = posts.length + " 篇";
     list.innerHTML = posts.map(function (post) {
       const handle = Site.normalizeHandle(post.xHandle);
+      const expert = postExpert(post);
       const detailUrl = "post.html?id=" + encodeURIComponent(post.id || "");
       const source = post.sourceUrl
         ? '<a href="' + Site.escapeHtml(post.sourceUrl) + '" rel="noopener noreferrer" target="_blank">原文連結</a>'
@@ -141,6 +159,7 @@
               "<h3>" + Site.escapeHtml(post.expertName || "未命名專家") + "</h3>" +
               '<p class="meta">' +
                 "<span>@" + Site.escapeHtml(handle || "未提供帳號") + "</span>" +
+                Site.renderGradeBadge(expert) +
                 Site.publishedTimeHtml(post) +
               "</p>" +
             "</div>" +
@@ -183,14 +202,17 @@
 
   function refresh() {
     const filters = currentFilters();
-    const posts = catalog.posts
+    const scoped = catalog.posts.filter(function (post) {
+      return matches(post, filters, { ignoreStance: true });
+    });
+    const posts = scoped
       .filter(function (post) { return matches(post, filters); })
       .slice()
       .sort(function (a, b) {
         const cmp = String(a.publishedAt || "").localeCompare(String(b.publishedAt || ""));
         return filters.sort === "oldest" ? cmp : -cmp;
       });
-    renderStanceSummary(posts);
+    renderStanceSummary(scoped);
     renderPosts(posts);
     syncQuery(filters);
   }
@@ -285,6 +307,7 @@
   Site.loadCatalog()
     .then(function (data) {
       catalog = data;
+      expertsByKey = Site.expertLookup(catalog);
       Site.showBanner(banner, catalog);
       populateFilters();
       applyQueryDefaults();
