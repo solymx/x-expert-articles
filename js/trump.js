@@ -14,7 +14,6 @@
   const banner = document.getElementById("status-banner");
   const stanceSummary = document.getElementById("trump-stance-summary");
 
-  const marketSelect = document.getElementById("trump-filter-market");
   const stanceSelect = document.getElementById("trump-filter-stance");
   const kindSelect = document.getElementById("trump-filter-kind");
   const dateFromInput = document.getElementById("trump-filter-date-from");
@@ -75,7 +74,7 @@
       : "";
     const marketChip = isMarketRelated(post)
       ? '<span class="chip chip-market">市場相關</span>'
-      : '<span class="chip">非市場相關</span>';
+      : "";
     return (
       '<article class="post-card trump-card">' +
         "<header>" +
@@ -146,7 +145,6 @@
 
   function currentFilters() {
     return {
-      market: marketSelect ? marketSelect.value : "",
       stance: stanceSelect ? stanceSelect.value : "",
       kind: kindSelect ? kindSelect.value : "",
       dateFrom: dateFromInput ? dateFromInput.value : "",
@@ -158,14 +156,12 @@
 
   function applyQueryDefaults() {
     if (!form) return;
-    const market = Site.queryParam("market");
     const stance = Site.queryParam("stance");
     const kind = Site.queryParam("kind");
     const dateFrom = Site.queryParam("dateFrom");
     const dateTo = Site.queryParam("dateTo");
     const keyword = Site.queryParam("q");
     const sort = Site.queryParam("sort");
-    if (market && marketSelect) marketSelect.value = market;
     if (stance && stanceSelect) stanceSelect.value = stance;
     if (kind && kindSelect) kindSelect.value = kind;
     if (dateFrom && dateFromInput) dateFromInput.value = dateFrom;
@@ -177,7 +173,6 @@
   function syncQuery(filters) {
     if (!form) return;
     const params = new URLSearchParams();
-    if (filters.market) params.set("market", filters.market);
     if (filters.stance) params.set("stance", filters.stance);
     if (filters.kind) params.set("kind", filters.kind);
     if (filters.dateFrom) params.set("dateFrom", filters.dateFrom);
@@ -190,7 +185,6 @@
   }
 
   function matches(post, filters) {
-    if (filters.market === "related" && !isMarketRelated(post)) return false;
     if (filters.stance && Site.stanceKey(post.stance) !== filters.stance) return false;
     if (filters.kind && kindKey(post.kind) !== filters.kind) return false;
     const day = Site.taipeiDateKey(post.publishedAt);
@@ -235,7 +229,7 @@
     }
     if (!items.length) {
       if (count) count.textContent = "0 則符合目前篩選";
-      renderEmpty(list, "沒有符合的項目", "請調整市場相關、立場、類型、日期或關鍵字後再試一次。");
+      renderEmpty(list, "沒有符合的項目", "請調整立場、類型、日期或關鍵字後再試一次。");
       return;
     }
     if (count) count.textContent = items.length + " 則";

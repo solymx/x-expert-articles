@@ -15,7 +15,7 @@
       <div>
         <p class="eyebrow">靜態整理站</p>
         <h1>川普 Truth Social</h1>
-        <p class="lede">整理 Donald Trump（@realDonaldTrump）在 Truth Social 的公開貼文。時間一律以台北時間顯示。每則並列摘要、立場、原文短引與中文翻譯。</p>
+        <p class="lede">整理 Donald Trump（@realDonaldTrump）在 Truth Social 與市場相關的公開貼文。時間一律以台北時間顯示。每則並列摘要、立場、原文短引與中文翻譯。</p>
       </div>
       <nav class="site-nav" aria-label="主要頁面">
         <a class="nav-trump" href="trump.html" aria-current="page">川普 Truth Social</a>
@@ -30,6 +30,7 @@
       <h2 id="trump-explain-heading">閱讀說明</h2>
       <p>立場是依貼文內容對台股可能方向的判斷，不明確就標中性／未表態。</p>
       <p>只整理公開內容的摘要與短引，完整內容請看原文連結。</p>
+      <p>只收錄與市場相關的發文，包括戰爭與地緣政治、貿易與關稅、聯準會與利率、經濟與產業、稱讚或批評特定公司，以及虛擬貨幣；與市場無關的貼文不收錄。</p>
     </section>
 
     <section class="notice" id="status-banner" hidden></section>
@@ -37,16 +38,9 @@
     <section class="panel" aria-labelledby="trump-filter-heading">
       <div class="panel-head">
         <h2 id="trump-filter-heading">篩選</h2>
-        <p>可同時依市場相關、立場、類型、日期與關鍵字組合篩選。</p>
+        <p>可同時依立場、類型、日期與關鍵字組合篩選。</p>
       </div>
       <form id="trump-filters" class="filters" novalidate>
-        <label>
-          範圍
-          <select id="trump-filter-market" name="market">
-            <option value="">全部</option>
-            <option value="related">市場相關</option>
-          </select>
-        </label>
         <label>
           立場
           <select id="trump-filter-stance" name="stance">
