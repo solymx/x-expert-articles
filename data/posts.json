@@ -1,5 +1,590 @@
 [
   {
+    "id": "2137705155583746094",
+    "expertName": "P Equity Research 📰",
+    "xHandle": "pequityresearch",
+    "publishedAt": "2026-12-29T08:20:00+08:00",
+    "sourceUrl": "https://x.com/pequityresearch/status/2137705155583746094",
+    "summary": "作者轉述 Wedbush 分析師 Matt Bryson 在 CNBC 的訪談：新的晶片出口法並未大幅改變晶片商面臨的情勢。Bryson 的基本情境是 AI 需求維持強勁，半導體業者在明年下半年可處於良好狀態；若 AI 需求轉弱且美國無法彌補中國需求的流失，記憶體尤其可能進入下行週期。",
+    "tickers": [
+      {
+        "code": "MU",
+        "name": "美光 Micron"
+      },
+      {
+        "code": "",
+        "name": "DRAM"
+      },
+      {
+        "code": "",
+        "name": "EWY"
+      },
+      {
+        "code": "SPCX",
+        "name": "SpaceX"
+      },
+      {
+        "code": "SKHY",
+        "name": "SK hynix"
+      },
+      {
+        "code": "SNDK",
+        "name": "SanDisk"
+      }
+    ],
+    "stance": "neutral",
+    "stanceBasis": {
+      "quote": "if the AI demand starts to falter",
+      "sourceUrl": "https://x.com/pequityresearch/status/2137705155583746094",
+      "quoteZh": "如果 AI 需求開始轉弱",
+      "quoteZhStatus": "translated"
+    },
+    "publicOnly": "公開可見內容",
+    "collectedAt": "2026-12-29T08:30:10+08:00",
+    "sourceType": "X 貼文"
+  },
+  {
+    "id": "2137702168623038485",
+    "expertName": "SemiVision 🇹🇼",
+    "xHandle": "semivision_tw",
+    "publishedAt": "2026-12-29T08:08:00+08:00",
+    "sourceUrl": "https://x.com/semivision_tw/status/2137702168623038485",
+    "summary": "作者轉述經濟部攜手 20 家台廠組成矽光子國家隊的消息。經濟部長龔明鑫 12 月 28 日提出兩項目標：2029 年技術領先國際並完成 12.8 Tbps 光電模組，以及 2031 年台灣矽光子全球市占率達五成，並邁向兆元產業。",
+    "tickers": [],
+    "stance": "neutral",
+    "stanceBasis": {
+      "quote": "2031年台灣矽光子在全球市占率達五成",
+      "sourceUrl": "https://x.com/semivision_tw/status/2137702168623038485",
+      "quoteZh": "2031年台灣矽光子在全球市占率達五成",
+      "quoteZhStatus": "alreadyChinese"
+    },
+    "publicOnly": "公開可見內容",
+    "collectedAt": "2026-12-29T08:30:10+08:00",
+    "sourceType": "X 貼文"
+  },
+  {
+    "id": "2137701919871410489",
+    "expertName": "Damnang",
+    "xHandle": "damnang2",
+    "publishedAt": "2026-12-29T08:07:00+08:00",
+    "sourceUrl": "https://x.com/damnang2/status/2137701919871410489",
+    "summary": "作者引用自己先前的 ASIC 技術文章，表示有大型投資機構的人員主動聯繫，稱該文章很有幫助。他說自己原本只是想解釋技術面，自寫下該文後持續討論博通（AVGO），現在看到這麼多人看好博通，不免有些自豪。",
+    "tickers": [
+      {
+        "code": "AVGO",
+        "name": "Broadcom"
+      }
+    ],
+    "stance": "neutral",
+    "stanceBasis": {
+      "quote": "seeing so many people bullish on it now",
+      "sourceUrl": "https://x.com/damnang2/status/2137701919871410489",
+      "quoteZh": "現在看到這麼多人看好它",
+      "quoteZhStatus": "translated"
+    },
+    "publicOnly": "公開可見內容",
+    "collectedAt": "2026-12-29T08:30:10+08:00",
+    "sourceType": "X 貼文"
+  },
+  {
+    "id": "2137694910845251933",
+    "expertName": "🌿 lithos",
+    "xHandle": "lithos_graphein",
+    "publishedAt": "2026-12-29T07:39:00+08:00",
+    "sourceUrl": "https://x.com/lithos_graphein/status/2137694910845251933",
+    "summary": "作者區分化學氣相沉積（CVD）鑽石的兩種用途：用於 AI 晶片散熱的多晶鑽石銅均熱片，容許晶界與較寬鬆的規格，因此低成本量產確實有幫助；但寶石及高壓高溫（HPHT）磨料的過剩產能，無法直接轉用於實際的半導體晶圓，後者需要大尺寸、低缺陷的單晶晶圓與更嚴格的製程要求。",
+    "tickers": [],
+    "stance": "neutral",
+    "stanceBasis": {
+      "quote": "oversupplied gem and HPHT grit capacity does not translate",
+      "sourceUrl": "https://x.com/lithos_graphein/status/2137694910845251933",
+      "quoteZh": "過剩的寶石及高壓高溫磨料產能無法直接轉換",
+      "quoteZhStatus": "translated"
+    },
+    "publicOnly": "公開可見內容",
+    "collectedAt": "2026-12-29T08:30:10+08:00",
+    "sourceType": "X 貼文"
+  },
+  {
+    "id": "2137692454103212079",
+    "expertName": "パウロ",
+    "xHandle": "paurooteri",
+    "publishedAt": "2026-12-29T07:29:00+08:00",
+    "sourceUrl": "https://x.com/paurooteri/status/2137692454103212079",
+    "summary": "作者指出，在 AI 與高速通訊需求背後，印刷電路板材料大幅漲價且缺貨：標準 FR-4 銅箔基板年增超過 350%，7628 電子級玻纖布從年初每公尺 4.7 元漲至 15.7 元，上漲 234%。FR-4 交期從約 3 天延長至 12 至 16 週。作者認為上游瓶頸加劇，高階產品吸走產能、一般產品大幅漲價，並預期明年仍延續兩極化的 K 型市場。",
+    "tickers": [],
+    "stance": "neutral",
+    "stanceBasis": {
+      "quote": "来年もK型市場が継続ですね",
+      "sourceUrl": "https://x.com/paurooteri/status/2137692454103212079",
+      "quoteZh": "明年也會延續 K 型市場吧",
+      "quoteZhStatus": "translated"
+    },
+    "publicOnly": "公開可見內容",
+    "collectedAt": "2026-12-29T08:30:10+08:00",
+    "sourceType": "X 貼文"
+  },
+  {
+    "id": "2137690055711850800",
+    "expertName": "P Equity Research 📰",
+    "xHandle": "pequityresearch",
+    "publishedAt": "2026-12-29T07:20:00+08:00",
+    "sourceUrl": "https://x.com/pequityresearch/status/2137690055711850800",
+    "summary": "作者轉述 NVIDIA 預訓練研究員 George Grigorev 的說法：NVIDIA 正開發一款旗艦 Nemotron 模型，預計明年較晚推出，總參數約 2 兆、啟用參數 1,000 億。他也提到，團隊著重提升推論速度與吞吐量，例如在 Vera Rubin 上的表現，並透過剪枝與量化提供適合 DGX Spark 本地使用的較小模型。",
+    "tickers": [
+      {
+        "code": "NVDA",
+        "name": "NVIDIA"
+      }
+    ],
+    "stance": "neutral",
+    "stanceBasis": {
+      "quote": "focused more on the inference speed",
+      "sourceUrl": "https://x.com/pequityresearch/status/2137690055711850800",
+      "quoteZh": "更加著重推論速度",
+      "quoteZhStatus": "translated"
+    },
+    "publicOnly": "公開可見內容",
+    "collectedAt": "2026-12-29T08:30:10+08:00",
+    "sourceType": "X 貼文"
+  },
+  {
+    "id": "2137674956322550205",
+    "expertName": "P Equity Research 📰",
+    "xHandle": "pequityresearch",
+    "publishedAt": "2026-12-29T06:20:00+08:00",
+    "sourceUrl": "https://x.com/pequityresearch/status/2137674956322550205",
+    "summary": "作者轉述野村（Nomura）對大型語言模型用於資安的看法。野村認為，轉換到次世代後量子密碼（PQC）標準，可能帶動全球系統大規模更新密碼硬體與軟體驗證系統；所引估計稱 PQC 轉換市場將從 2025 年估計的 12 億美元成長至 2035 年估計的 220 億美元。野村也預期政府與企業增加資安升級預算，加快未來幾年的年度經常性收入成長。",
+    "tickers": [
+      {
+        "code": "ANT",
+        "name": "Anthropic"
+      }
+    ],
+    "stance": "neutral",
+    "stanceBasis": {
+      "quote": "could drive widespread system updates to new cryptographic hardware",
+      "sourceUrl": "https://x.com/pequityresearch/status/2137674956322550205",
+      "quoteZh": "可能帶動大規模系統更新，改用新的密碼硬體",
+      "quoteZhStatus": "translated"
+    },
+    "publicOnly": "公開可見內容",
+    "collectedAt": "2026-12-29T08:30:10+08:00",
+    "sourceType": "X 貼文"
+  },
+  {
+    "id": "2137659856588869713",
+    "expertName": "P Equity Research 📰",
+    "xHandle": "pequityresearch",
+    "publishedAt": "2026-12-29T05:20:00+08:00",
+    "sourceUrl": "https://x.com/pequityresearch/status/2137659856588869713",
+    "summary": "據報台積電已確定 2027 年先進製程漲價 5% 至 10%。原文引述產業人士指出，AI 與高效能運算需求強勁，使包含 A16 在內的 2 奈米製程家族嚴重缺貨，連最大客戶 NVIDIA 也無法取得足夠產能，原文稱台積電因此必須更改下一代 Feynman 平台的設計。隨著 Meta 也加入搶產能，據報等待時間已延至 2028 年之後。",
+    "tickers": [
+      {
+        "code": "2330",
+        "name": "台積電"
+      },
+      {
+        "code": "",
+        "name": "NVIDIA"
+      },
+      {
+        "code": "",
+        "name": "Meta"
+      }
+    ],
+    "stance": "neutral",
+    "stanceBasis": {
+      "quote": "a price hike of 5-10% for their advanced-node for 2027",
+      "sourceUrl": "https://x.com/pequityresearch/status/2137659856588869713",
+      "quoteZh": "2027 年先進製程漲價 5% 至 10%",
+      "quoteZhStatus": "translated"
+    },
+    "publicOnly": "公開可見內容",
+    "collectedAt": "2026-12-29T08:30:10+08:00",
+    "sourceType": "X 貼文"
+  },
+  {
+    "id": "2137644757514097073",
+    "expertName": "P Equity Research 📰",
+    "xHandle": "pequityresearch",
+    "publishedAt": "2026-12-29T04:20:00+08:00",
+    "sourceUrl": "https://x.com/pequityresearch/status/2137644757514097073",
+    "summary": "作者轉述 iM 證券分析師的看法：資料中心投資延後，DRAM 短缺預期將緩解，因此將三星電子 2028 年營業利益預估從 750 兆韓元下修至 599 兆韓元。分析師仍認為獲利預估明顯高於目前股價所反映的市場預期，並預期長期合約增加會限制實際跌價幅度；預估明年 HBM 營收達 114 兆韓元，超過今年的四倍。",
+    "tickers": [
+      {
+        "code": "",
+        "name": "三星電子 Samsung Electronics"
+      },
+      {
+        "code": "MU",
+        "name": "美光 Micron"
+      },
+      {
+        "code": "",
+        "name": "DRAM"
+      },
+      {
+        "code": "",
+        "name": "EWY"
+      },
+      {
+        "code": "SKHY",
+        "name": "SK hynix"
+      }
+    ],
+    "stance": "neutral",
+    "stanceBasis": {
+      "quote": "we have lowered our profit forecast",
+      "sourceUrl": "https://x.com/pequityresearch/status/2137644757514097073",
+      "quoteZh": "我們已下修獲利預估",
+      "quoteZhStatus": "translated"
+    },
+    "publicOnly": "公開可見內容",
+    "collectedAt": "2026-12-29T08:30:10+08:00",
+    "sourceType": "X 貼文"
+  },
+  {
+    "id": "2137629657734529528",
+    "expertName": "P Equity Research 📰",
+    "xHandle": "pequityresearch",
+    "publishedAt": "2026-12-29T03:20:00+08:00",
+    "sourceUrl": "https://x.com/pequityresearch/status/2137629657734529528",
+    "summary": "作者轉述《上海證券報》：部分光模組廠商已漲價，800G 產品上漲 10%，1.6T 產品上漲 25% 至 30%，多家廠商確認 800G 漲價。原文預期 2027 年中國國內需求加速成長，800G 價格將持續上升。漲價原因包括上游材料，尤其是高速數位訊號處理器（DSP）短缺，以及下游需求增加。",
+    "tickers": [
+      {
+        "code": "AAOI",
+        "name": "Applied Optoelectronics"
+      },
+      {
+        "code": "LITE",
+        "name": "Lumentum"
+      },
+      {
+        "code": "COHR",
+        "name": "Coherent"
+      },
+      {
+        "code": "MXL",
+        "name": "MaxLinear"
+      },
+      {
+        "code": "AVGO",
+        "name": "Broadcom"
+      },
+      {
+        "code": "MRVL",
+        "name": "Marvell"
+      }
+    ],
+    "stance": "neutral",
+    "stanceBasis": {
+      "quote": "shortage of upstream materials",
+      "sourceUrl": "https://x.com/pequityresearch/status/2137629657734529528",
+      "quoteZh": "上游材料短缺",
+      "quoteZhStatus": "translated"
+    },
+    "publicOnly": "公開可見內容",
+    "collectedAt": "2026-12-29T08:30:10+08:00",
+    "sourceType": "X 貼文"
+  },
+  {
+    "id": "2137616068306743733",
+    "expertName": "パウロ",
+    "xHandle": "paurooteri",
+    "publishedAt": "2026-12-29T02:26:00+08:00",
+    "sourceUrl": "https://x.com/paurooteri/status/2137616068306743733",
+    "summary": "作者回顧味之素（Ajinomoto）如何從味精生產延伸至樹脂材料，並於 1999 年推出 ABF 增層膜，改變晶片載板的製造方式。作者稱味之素掌握這項關鍵 AI 晶片材料超過 95% 的全球市場，並認為 ABF 對 NVIDIA Blackwell 等大型 AI GPU 不可或缺，是 AI 時代的重要戰略關卡。",
+    "tickers": [
+      {
+        "code": "",
+        "name": "Ajinomoto"
+      },
+      {
+        "code": "",
+        "name": "NVIDIA"
+      }
+    ],
+    "stance": "neutral",
+    "stanceBasis": {
+      "quote": "the ultimate strategic chokepoint of the AI era",
+      "sourceUrl": "https://x.com/paurooteri/status/2137616068306743733",
+      "quoteZh": "AI 時代最終極的戰略關卡",
+      "quoteZhStatus": "translated"
+    },
+    "publicOnly": "公開可見內容",
+    "collectedAt": "2026-12-29T08:30:10+08:00",
+    "sourceType": "X 貼文"
+  },
+  {
+    "id": "2137614559250657535",
+    "expertName": "P Equity Research 📰",
+    "xHandle": "pequityresearch",
+    "publishedAt": "2026-12-29T02:20:00+08:00",
+    "sourceUrl": "https://x.com/pequityresearch/status/2137614559250657535",
+    "summary": "作者轉述 Truist 分析師 Youssef Squali 的訪談：他預估 Google 的 TPU 銷售額在 2027 年成長至 10 倍，從約 100 億至 110 億美元增至約 1,200 億至 1,300 億美元。Truist 將 Google 明年的預估上修超過 200 億美元，主要來自對外部客戶銷售 TPU，最大客戶 Anthropic 已簽下未來三到四年、價值 2,000 億美元的交易。他也預期 Google 搜尋成長在 2027 年上半年放緩後，下半年重新加速。",
+    "tickers": [
+      {
+        "code": "GOOGL",
+        "name": "Google"
+      },
+      {
+        "code": "AVGO",
+        "name": "Broadcom"
+      },
+      {
+        "code": "",
+        "name": "Anthropic"
+      }
+    ],
+    "stance": "neutral",
+    "stanceBasis": {
+      "quote": "we actually went out and raised our numbers for Google by over $20 billion",
+      "sourceUrl": "https://x.com/pequityresearch/status/2137614559250657535",
+      "quoteZh": "我們實際上將 Google 的預估上修了超過 200 億美元",
+      "quoteZhStatus": "translated"
+    },
+    "publicOnly": "公開可見內容",
+    "collectedAt": "2026-12-29T08:30:10+08:00",
+    "sourceType": "X 貼文"
+  },
+  {
+    "id": "2137598676432199941",
+    "expertName": "P Equity Research 📰",
+    "xHandle": "pequityresearch",
+    "publishedAt": "2026-12-29T01:16:00+08:00",
+    "sourceUrl": "https://x.com/pequityresearch/status/2137598676432199941",
+    "summary": "作者整理專家對資安 AI 模型的看法：目前開源與閉源模型各占資安工作負載約一半，未來三年中階閉源與開源模型預計處理 80% 的工作量。作者轉述指出，依用量計費的 AI 閘道與模型路由較能隨 token 用量成長，而以席次計費的產品關聯較弱；目前資安 AI 支出多來自預算重新分配。原文提醒專家提供的資訊不一定全部正確。",
+    "tickers": [
+      {
+        "code": "ANT",
+        "name": "Anthropic"
+      },
+      {
+        "code": "GOOGL",
+        "name": "Google"
+      },
+      {
+        "code": "MSFT",
+        "name": "Microsoft"
+      },
+      {
+        "code": "AMZN",
+        "name": "Amazon"
+      },
+      {
+        "code": "NVDA",
+        "name": "NVIDIA"
+      }
+    ],
+    "stance": "neutral",
+    "stanceBasis": {
+      "quote": "Revenue growth will favour usage‑metered products",
+      "sourceUrl": "https://x.com/pequityresearch/status/2137598676432199941",
+      "quoteZh": "營收成長將有利於依用量計費的產品",
+      "quoteZhStatus": "translated"
+    },
+    "publicOnly": "公開可見內容",
+    "collectedAt": "2026-12-29T08:30:10+08:00",
+    "sourceType": "X 貼文"
+  },
+  {
+    "id": "2137596985297256889",
+    "expertName": "🌿 lithos",
+    "xHandle": "lithos_graphein",
+    "publishedAt": "2026-12-29T01:10:00+08:00",
+    "sourceUrl": "https://x.com/lithos_graphein/status/2137596985297256889",
+    "summary": "作者回覆他人所稱中芯國際目前每月可生產 25,000 片 7 奈米晶圓的說法，指出中芯國際被列入實體清單，多年來無法購買浸潤式曝光設備，因此這項產能已達上限。",
+    "tickers": [
+      {
+        "code": "",
+        "name": "中芯國際 SMIC"
+      }
+    ],
+    "stance": "bearish",
+    "stanceBasis": {
+      "quote": "That 25k/mo is capped.",
+      "sourceUrl": "https://x.com/lithos_graphein/status/2137596985297256889",
+      "quoteZh": "每月 25,000 片的產能已達上限。",
+      "quoteZhStatus": "translated"
+    },
+    "publicOnly": "公開可見內容",
+    "collectedAt": "2026-12-29T08:30:10+08:00",
+    "sourceType": "X 貼文"
+  },
+  {
+    "id": "2137593684506071540",
+    "expertName": "P Equity Research 📰",
+    "xHandle": "pequityresearch",
+    "publishedAt": "2026-12-29T00:57:00+08:00",
+    "sourceUrl": "https://x.com/pequityresearch/status/2137593684506071540",
+    "summary": "作者預測 2027 年很可能是新興雲端業者（neocloud）出現併購的一年，但不認為 CoreWeave 會是被收購的對象。被引用貼文轉述 The Information，指 CoreWeave 可能成為大型雲端業者（如微軟）或私募股權公司的收購目標。",
+    "tickers": [
+      {
+        "code": "",
+        "name": "CoreWeave"
+      },
+      {
+        "code": "",
+        "name": "Microsoft"
+      }
+    ],
+    "stance": "neutral",
+    "stanceBasis": {
+      "quote": "year of neocloud acquisitions",
+      "sourceUrl": "https://x.com/pequityresearch/status/2137593684506071540",
+      "quoteZh": "新興雲端業者併購的一年",
+      "quoteZhStatus": "translated"
+    },
+    "publicOnly": "公開可見內容",
+    "collectedAt": "2026-12-29T08:30:10+08:00",
+    "sourceType": "X 貼文"
+  },
+  {
+    "id": "2137592453683097668",
+    "expertName": "🌿 lithos",
+    "xHandle": "lithos_graphein",
+    "publishedAt": "2026-12-29T00:52:00+08:00",
+    "sourceUrl": "https://x.com/lithos_graphein/status/2137592453683097668",
+    "summary": "作者認為長鑫存儲（CXMT）從美國國防部 1260H 清單移除，並不改變其目前可購買的設備，因為它從未被列入美國商務部實體清單。他指出 CXMT 仍可購買並一直囤積 ASML NXT:1980Di，但該機台已有十多年歷史；作者認為中國在晶片競賽中仍落後西方十年，外界無須因此恐慌。",
+    "tickers": [
+      {
+        "code": "",
+        "name": "CXMT"
+      },
+      {
+        "code": "",
+        "name": "ASML"
+      }
+    ],
+    "stance": "neutral",
+    "stanceBasis": {
+      "quote": "Western fabs, and ultimately Western AI labs, hold a full decade advantage.",
+      "sourceUrl": "https://x.com/lithos_graphein/status/2137592453683097668",
+      "quoteZh": "西方晶圓廠，以及最終的西方 AI 實驗室，擁有整整十年的優勢。",
+      "quoteZhStatus": "translated"
+    },
+    "publicOnly": "公開可見內容",
+    "collectedAt": "2026-12-29T08:30:10+08:00",
+    "sourceType": "X 貼文"
+  },
+  {
+    "id": "2137585447769416036",
+    "expertName": "🌿 lithos",
+    "xHandle": "lithos_graphein",
+    "publishedAt": "2026-12-29T00:24:00+08:00",
+    "sourceUrl": "https://x.com/lithos_graphein/status/2137585447769416036",
+    "summary": "作者認為華為沒有可行途徑製造 14A 等級的金屬與導孔圖形。由於使用 ASML NXT:1980Di，華為被卡在約台積電 N6／N7 的水準，套刻精度限制使其只能製造大致為 7 奈米等級、良率不佳的晶片。作者認為華為唯一實際的選擇是堆疊這些 7 奈米晶粒，並提醒外界不要因一份華為專利而恐慌。",
+    "tickers": [
+      {
+        "code": "",
+        "name": "華為 Huawei"
+      },
+      {
+        "code": "",
+        "name": "ASML"
+      },
+      {
+        "code": "2330",
+        "name": "台積電"
+      }
+    ],
+    "stance": "bearish",
+    "stanceBasis": {
+      "quote": "Huawei is stuck making what is essentially a 7nm-class chip with poor yields.",
+      "sourceUrl": "https://x.com/lithos_graphein/status/2137585447769416036",
+      "quoteZh": "華為只能繼續製造本質上屬於 7 奈米等級、良率不佳的晶片。",
+      "quoteZhStatus": "translated"
+    },
+    "publicOnly": "公開可見內容",
+    "collectedAt": "2026-12-29T08:30:10+08:00",
+    "sourceType": "X 貼文"
+  },
+  {
+    "id": "2137579337843167595",
+    "expertName": "P Equity Research 📰",
+    "xHandle": "pequityresearch",
+    "publishedAt": "2026-12-29T00:00:00+08:00",
+    "sourceUrl": "https://x.com/pequityresearch/status/2137579337843167595",
+    "summary": "作者轉述 Bernstein 估計：NVIDIA Rubin Ultra 平台採用共同封裝光學（CPO），將光學引擎直接與晶片整合後，每八個機櫃組成的叢集，其光學硬體價值約為 540 萬美元；相較之下，僅在橫向擴充網路使用可插拔模組時約為 100 萬美元。",
+    "tickers": [
+      {
+        "code": "NVDA",
+        "name": "NVIDIA"
+      },
+      {
+        "code": "MRVL",
+        "name": "Marvell"
+      },
+      {
+        "code": "AVGO",
+        "name": "Broadcom"
+      },
+      {
+        "code": "LITE",
+        "name": "Lumentum"
+      }
+    ],
+    "stance": "neutral",
+    "stanceBasis": {
+      "quote": "roughly $5.4 million per eight-rack cluster",
+      "sourceUrl": "https://x.com/pequityresearch/status/2137579337843167595",
+      "quoteZh": "每八個機櫃組成的叢集約 540 萬美元",
+      "quoteZhStatus": "translated"
+    },
+    "publicOnly": "公開可見內容",
+    "collectedAt": "2026-12-29T08:30:10+08:00",
+    "sourceType": "X 貼文"
+  },
+  {
+    "id": "2137564237669031957",
+    "expertName": "P Equity Research 📰",
+    "xHandle": "pequityresearch",
+    "publishedAt": "2026-12-28T23:00:00+08:00",
+    "sourceUrl": "https://x.com/pequityresearch/status/2137564237669031957",
+    "summary": "作者轉述 Evercore ISI 的預測：以各年末水準年化的 token 消耗量，將從 2026 日曆年約 159 quadrillion（159 × 10¹⁵）增至 2030 日曆年約 6.9 quintillion（6.9 × 10¹⁸）。該機構預估到 2030 年，AI 運算需求約達 199 GW，整體資料中心容量需求可能接近 250 至 260 GW。",
+    "tickers": [
+      {
+        "code": "NVDA",
+        "name": "NVIDIA"
+      },
+      {
+        "code": "ANT",
+        "name": "Anthropic"
+      },
+      {
+        "code": "GOOGL",
+        "name": "Google"
+      },
+      {
+        "code": "MSFT",
+        "name": "Microsoft"
+      },
+      {
+        "code": "META",
+        "name": "Meta"
+      },
+      {
+        "code": "AMD",
+        "name": "AMD"
+      },
+      {
+        "code": "AMZN",
+        "name": "Amazon"
+      }
+    ],
+    "stance": "neutral",
+    "stanceBasis": {
+      "quote": "total data center capacity demand can approach ~250-260 GW by 2030",
+      "sourceUrl": "https://x.com/pequityresearch/status/2137564237669031957",
+      "quoteZh": "到 2030 年，整體資料中心容量需求可能接近 250 至 260 GW",
+      "quoteZhStatus": "translated"
+    },
+    "publicOnly": "公開可見內容",
+    "collectedAt": "2026-12-29T08:30:10+08:00",
+    "sourceType": "X 貼文"
+  },
+  {
     "id": "2137552436231561722",
     "expertName": "パウロ",
     "xHandle": "paurooteri",
