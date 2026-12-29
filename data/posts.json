@@ -1,5 +1,965 @@
 [
   {
+    "id": "2137849468959723627",
+    "expertName": "SemiVision 🇹🇼",
+    "xHandle": "semivision_tw",
+    "publishedAt": "2026-12-29T17:53:00+08:00",
+    "sourceUrl": "https://x.com/semivision_tw/status/2137849468959723627",
+    "summary": "作者引述去年半導體展上徐秀蘭的看法：台灣半導體材料不能只依賴進口，任何一項關鍵化學品或氣體短缺，都可能成為卡住整個產業的瓶頸，風險不只限於先進製程。",
+    "tickers": [],
+    "stance": "neutral",
+    "stanceBasis": {
+      "quote": "未來只要少任何一項關鍵化學品、氣體，就可能成為半導體產業的Choke point",
+      "sourceUrl": "https://x.com/semivision_tw/status/2137849468959723627",
+      "quoteZh": "未來只要少任何一項關鍵化學品、氣體，就可能成為半導體產業的Choke point",
+      "quoteZhStatus": "alreadyChinese"
+    },
+    "publicOnly": "公開可見內容",
+    "collectedAt": "2026-12-29T18:19:57+08:00",
+    "sourceType": "X 貼文"
+  },
+  {
+    "id": "2137849284691447912",
+    "expertName": "SemiVision 🇹🇼",
+    "xHandle": "semivision_tw",
+    "publishedAt": "2026-12-29T17:52:00+08:00",
+    "sourceUrl": "https://x.com/semivision_tw/status/2137849284691447912",
+    "summary": "作者介紹徐秀蘭麾下的半導體材料布局：環球晶為全球第三大矽晶圓廠，集團旗下台特化生產長期由外商壟斷的無水氟化氫，晶化科技則是台灣唯一自主研發並生產 ABF 載板增層膜的業者。貼文稱日本味之素在 ABF 的全球市占率超過 90%。",
+    "tickers": [
+      {
+        "code": "6488",
+        "name": "環球晶"
+      },
+      {
+        "code": "4772",
+        "name": "台特化"
+      },
+      {
+        "code": "",
+        "name": "晶化科技"
+      },
+      {
+        "code": "",
+        "name": "Ajinomoto"
+      }
+    ],
+    "stance": "neutral",
+    "stanceBasis": {
+      "quote": "台灣唯一自主研發、生產ABF載板增層膜的台廠",
+      "sourceUrl": "https://x.com/semivision_tw/status/2137849284691447912",
+      "quoteZh": "台灣唯一自主研發、生產ABF載板增層膜的台廠",
+      "quoteZhStatus": "alreadyChinese"
+    },
+    "publicOnly": "公開可見內容",
+    "collectedAt": "2026-12-29T18:19:57+08:00",
+    "sourceType": "X 貼文"
+  },
+  {
+    "id": "https://note.com/paul1211/n/nf8925b4ca920",
+    "expertName": "パウロ",
+    "xHandle": "paurooteri",
+    "publishedAt": "2026-12-29T17:42:00+08:00",
+    "sourceUrl": "https://note.com/paul1211/n/nf8925b4ca920",
+    "summary": "這篇 note 文章為會員限定，公開頁面與 RSS 只能看到標題，內文無公開資料。標題以問句提出，無法使用 EUV 的中國是否會成為 HOYA 的利多，並提到光罩基板（mask blanks）相關產品的出口額已達台灣的 99.2%；作者的分析與結論無從得知。",
+    "tickers": [
+      {
+        "code": "",
+        "name": "HOYA"
+      }
+    ],
+    "stance": "neutral",
+    "stanceBasis": {
+      "quote": "EUVを使えない中国がHOYAの追い風に？",
+      "sourceUrl": "https://note.com/paul1211/n/nf8925b4ca920",
+      "quoteZh": "無法使用 EUV 的中國會成為 HOYA 的利多嗎？",
+      "quoteZhStatus": "translated"
+    },
+    "publicOnly": true,
+    "collectedAt": "2026-12-29T18:19:57+08:00",
+    "sourceType": "長文平台",
+    "paywallNote": "付費牆：note 會員限定文章，公開頁面與 RSS 只可見標題，未取得任何內文，此處只依標題整理。"
+  },
+  {
+    "id": "2137845895953842530",
+    "expertName": "SemiVision 🇹🇼",
+    "xHandle": "semivision_tw",
+    "publishedAt": "2026-12-29T17:39:00+08:00",
+    "sourceUrl": "https://x.com/semivision_tw/status/2137845895953842530",
+    "summary": "作者轉載行政院訊息：台灣今年經濟成長率預估達 13.28%，創 48 年新高。政府規劃明年發放 0 至 18 歲兒少成長津貼，每人每月 5,000 元，仍待立法院通過預算；產業方面將推動五大信賴產業與 AI 新十大建設等政策，並規劃 8 年投入 1,000 億元協助中小微企業轉型。",
+    "tickers": [],
+    "stance": "neutral",
+    "stanceBasis": {
+      "quote": "台灣今年經濟成長率預估達 13.28%，創48年來新高",
+      "sourceUrl": "https://x.com/semivision_tw/status/2137845895953842530",
+      "quoteZh": "台灣今年經濟成長率預估達 13.28%，創48年來新高",
+      "quoteZhStatus": "alreadyChinese"
+    },
+    "publicOnly": "公開可見內容",
+    "collectedAt": "2026-12-29T18:19:57+08:00",
+    "sourceType": "X 貼文"
+  },
+  {
+    "id": "2137845567283953749",
+    "expertName": "SemiVision 🇹🇼",
+    "xHandle": "semivision_tw",
+    "publishedAt": "2026-12-29T17:37:00+08:00",
+    "sourceUrl": "https://x.com/semivision_tw/status/2137845567283953749",
+    "summary": "SpaceX 已向美國聯邦通訊委員會（FCC）申請 Lunarlink，規劃部署 288 顆繞月衛星及 317 顆地月空間衛星。作者提到，申請書除了月球通訊，還設想以月球電磁彈射器部署運算設施，並將太空船送往其他行星與恆星。",
+    "tickers": [
+      {
+        "code": "",
+        "name": "SpaceX"
+      }
+    ],
+    "stance": "neutral",
+    "stanceBasis": {
+      "quote": "這項計畫將建立一個由 288 顆繞月衛星及 317 顆位於地月空間衛星組成的網路",
+      "sourceUrl": "https://x.com/semivision_tw/status/2137845567283953749",
+      "quoteZh": "這項計畫將建立一個由 288 顆繞月衛星及 317 顆位於地月空間衛星組成的網路",
+      "quoteZhStatus": "alreadyChinese"
+    },
+    "publicOnly": "公開可見內容",
+    "collectedAt": "2026-12-29T18:19:57+08:00",
+    "sourceType": "X 貼文"
+  },
+  {
+    "id": "2137844607530709368",
+    "expertName": "パウロ",
+    "xHandle": "paurooteri",
+    "publishedAt": "2026-12-29T17:34:00+08:00",
+    "sourceUrl": "https://x.com/paurooteri/status/2137844607530709368",
+    "summary": "作者整理聯電各製程的季度營收：2022 年第三季以前受益於疫情需求，之後急遽下滑；2026 年起受惠於台積電逐步淘汰 8 吋製程，營收有挑戰歷史新高的態勢。作者認為，如果明年真的漲價 20%，聯電將大幅成長。",
+    "tickers": [
+      {
+        "code": "2303",
+        "name": "聯電"
+      },
+      {
+        "code": "2330",
+        "name": "台積電"
+      }
+    ],
+    "stance": "bullish",
+    "stanceBasis": {
+      "quote": "来年が本当に20％値上げならば、大きな成長に",
+      "sourceUrl": "https://x.com/paurooteri/status/2137844607530709368",
+      "quoteZh": "如果明年真的漲價 20%，將迎來大幅成長",
+      "quoteZhStatus": "translated"
+    },
+    "publicOnly": "公開可見內容",
+    "collectedAt": "2026-12-29T18:19:57+08:00",
+    "sourceType": "X 貼文"
+  },
+  {
+    "id": "2137843281254080682",
+    "expertName": "パウロ",
+    "xHandle": "paurooteri",
+    "publishedAt": "2026-12-29T17:28:00+08:00",
+    "sourceUrl": "https://x.com/paurooteri/status/2137843281254080682",
+    "summary": "作者指出，國際客戶因擔心美國出口管制而把成熟製程訂單從中國轉往台灣，加上預計明年第一季部分成熟製程漲價 20%，對力積電與聯電是訂單轉移和漲價的雙重利多。貼文也引用 TrendForce，稱全球前十大業者的 8 吋廠平均產能利用率由去年約八成升至今年約九成，並提到美國加強半導體設備及其維修服務的管制。",
+    "tickers": [
+      {
+        "code": "6770",
+        "name": "力積電"
+      },
+      {
+        "code": "2303",
+        "name": "聯電"
+      },
+      {
+        "code": "2330",
+        "name": "台積電"
+      },
+      {
+        "code": "",
+        "name": "三星電子 Samsung Electronics"
+      }
+    ],
+    "stance": "bullish",
+    "stanceBasis": {
+      "quote": "力積電（PSMC）や聯電（UMC）にとって、受注シフトと値上げの二重の追い風。",
+      "sourceUrl": "https://x.com/paurooteri/status/2137843281254080682",
+      "quoteZh": "對力積電（PSMC）和聯電（UMC）而言，訂單轉移與漲價是雙重利多。",
+      "quoteZhStatus": "translated"
+    },
+    "publicOnly": "公開可見內容",
+    "collectedAt": "2026-12-29T18:19:57+08:00",
+    "sourceType": "X 貼文"
+  },
+  {
+    "id": "2137840062742270416",
+    "expertName": "SemiVision 🇹🇼",
+    "xHandle": "semivision_tw",
+    "publishedAt": "2026-12-29T17:16:00+08:00",
+    "sourceUrl": "https://x.com/semivision_tw/status/2137840062742270416",
+    "summary": "作者轉述供應鏈消息，800G 光模組現貨上漲 10%，1.6T 上漲 25% 至 30%，瓶頸是全年短缺的數位訊號處理器（DSP）。Marvell 與 Broadcom 幾乎壟斷這類 DSP，其中 Marvell 約占六至七成；3 奈米與 5 奈米產能吃緊，Google 和 NVIDIA 仍指定只使用這兩家的 DSP。",
+    "tickers": [
+      {
+        "code": "",
+        "name": "Marvell"
+      },
+      {
+        "code": "",
+        "name": "Broadcom"
+      },
+      {
+        "code": "",
+        "name": "Google"
+      },
+      {
+        "code": "",
+        "name": "NVIDIA"
+      }
+    ],
+    "stance": "neutral",
+    "stanceBasis": {
+      "quote": "卡在DSP，從年頭缺到年尾",
+      "sourceUrl": "https://x.com/semivision_tw/status/2137840062742270416",
+      "quoteZh": "卡在DSP，從年頭缺到年尾",
+      "quoteZhStatus": "alreadyChinese"
+    },
+    "publicOnly": "公開可見內容",
+    "collectedAt": "2026-12-29T18:19:57+08:00",
+    "sourceType": "X 貼文"
+  },
+  {
+    "id": "2137840116249120805",
+    "expertName": "Leonard",
+    "xHandle": "Leoskie_L",
+    "publishedAt": "2026-12-29T17:16:00+08:00",
+    "sourceUrl": "https://x.com/Leoskie_L/status/2137840116249120805",
+    "summary": "作者分享自己的 X 長文，指出大家都看到 Intel 中國 AI 晶片 160 億至 220 億美元的新聞，卻幾乎沒人檢算交貨量，並表示文章比較 ASML、Intel 與 NVIDIA 面對新一波晶片管制的反應。文章標題提到已承諾 200 萬顆、年產能為 100 萬顆；本次只取得貼文與文章標題、簡短預覽，未能讀取全文。",
+    "tickers": [
+      {
+        "code": "ASML",
+        "name": "ASML"
+      },
+      {
+        "code": "INTC",
+        "name": "Intel"
+      },
+      {
+        "code": "NVDA",
+        "name": "NVIDIA"
+      }
+    ],
+    "stance": "neutral",
+    "stanceBasis": {
+      "quote": "Almost nobody checked the delivery math.",
+      "sourceUrl": "https://x.com/Leoskie_L/status/2137840116249120805",
+      "quoteZh": "幾乎沒有人檢算過交貨量的數字。",
+      "quoteZhStatus": "translated"
+    },
+    "publicOnly": "公開可見內容",
+    "collectedAt": "2026-12-29T18:19:57+08:00",
+    "sourceType": "X 貼文"
+  },
+  {
+    "id": "2137836299805761947",
+    "expertName": "SemiVision 🇹🇼",
+    "xHandle": "semivision_tw",
+    "publishedAt": "2026-12-29T17:01:00+08:00",
+    "sourceUrl": "https://x.com/semivision_tw/status/2137836299805761947",
+    "summary": "作者分享日圓對新台幣近一個月的匯率走勢圖。附圖顯示 100 日圓約合 20.3144 元新台幣，期間整體震盪走低；作者未另外說明原因或預測後續方向。",
+    "tickers": [],
+    "stance": "neutral",
+    "stanceBasis": {
+      "quote": "這一個月的走勢",
+      "sourceUrl": "https://x.com/semivision_tw/status/2137836299805761947",
+      "quoteZh": "這一個月的走勢",
+      "quoteZhStatus": "alreadyChinese"
+    },
+    "publicOnly": "公開可見內容",
+    "collectedAt": "2026-12-29T18:19:57+08:00",
+    "sourceType": "X 貼文"
+  },
+  {
+    "id": "2137833455501320701",
+    "expertName": "パウロ",
+    "xHandle": "paurooteri",
+    "publishedAt": "2026-12-29T16:49:00+08:00",
+    "sourceUrl": "https://x.com/paurooteri/status/2137833455501320701",
+    "summary": "作者轉述韓國矽橡膠半導體測試座大廠 ISC 的財務預估，並評論測試領域熱絡。受惠於北美大型科技公司與韓國記憶體大廠的 HBM4E 量產測試座訂單，ISC 將 2026 年第四季營收預估上調至 1,070 億韓元，全年上調至 3,200 億韓元，全年營業利益預估維持 1,000 億韓元；另計畫投資共 1,000 億韓元，於 2029 年前把年產能由約 200 萬個最多擴至 500 萬個。",
+    "tickers": [
+      {
+        "code": "",
+        "name": "ISC"
+      }
+    ],
+    "stance": "neutral",
+    "stanceBasis": {
+      "quote": "HBM4E向け需要増により創業初の四半期売上高1,000億ウォン突破の見通し",
+      "sourceUrl": "https://x.com/paurooteri/status/2137833455501320701",
+      "quoteZh": "因 HBM4E 需求增加，預計單季營收將創公司成立以來首次突破 1,000 億韓元",
+      "quoteZhStatus": "translated"
+    },
+    "publicOnly": "公開可見內容",
+    "collectedAt": "2026-12-29T18:19:57+08:00",
+    "sourceType": "X 貼文"
+  },
+  {
+    "id": "2137811169348030663",
+    "expertName": "パウロ",
+    "xHandle": "paurooteri",
+    "publishedAt": "2026-12-29T15:21:00+08:00",
+    "sourceUrl": "https://x.com/paurooteri/status/2137811169348030663",
+    "summary": "作者認為 2027 年個人電腦與智慧型手機市場會非常慘澹，而且產品價格恐怕不會下降。繼記憶體之後，基板、電子零件與成熟製程半導體也將迎來漲價潮，帶來的成本增幅不小。",
+    "tickers": [],
+    "stance": "bearish",
+    "stanceBasis": {
+      "quote": "PCとスマホが2027年悲惨すぎるけど、PCとスマホは安くならないでしょうね",
+      "sourceUrl": "https://x.com/paurooteri/status/2137811169348030663",
+      "quoteZh": "2027 年的個人電腦和智慧型手機實在太慘了，但個人電腦和智慧型手機應該也不會變便宜吧",
+      "quoteZhStatus": "translated"
+    },
+    "publicOnly": "公開可見內容",
+    "collectedAt": "2026-12-29T18:19:57+08:00",
+    "sourceType": "X 貼文"
+  },
+  {
+    "id": "2137810096474214595",
+    "expertName": "Leonard",
+    "xHandle": "Leoskie_L",
+    "publishedAt": "2026-12-29T15:17:00+08:00",
+    "sourceUrl": "https://x.com/Leoskie_L/status/2137810096474214595",
+    "summary": "作者談 NVIDIA 產品流入中國的情況：韓國有人花 1,600 萬韓元購買 RTX 5090，拆除散熱器後只帶電路板過海關前往中國；新加坡檢方則起訴當地雲端業者 Megaspeed，指控其與 Aperia International 共謀轉移價值 1.618 億美元的 NVIDIA 伺服器。作者認為標準版禁售、特供版斷貨使需求外溢到鄰近國家，並提到 1 月 1 日 Blackwell 禁令即將生效。",
+    "tickers": [
+      {
+        "code": "",
+        "name": "NVIDIA"
+      },
+      {
+        "code": "",
+        "name": "Megaspeed"
+      }
+    ],
+    "stance": "neutral",
+    "stanceBasis": {
+      "quote": "標準版禁賣、特供版斷貨，算力饑荒就開始往隔壁國家溢出。",
+      "sourceUrl": "https://x.com/Leoskie_L/status/2137810096474214595",
+      "quoteZh": "標準版禁賣、特供版斷貨，算力饑荒就開始往隔壁國家溢出。",
+      "quoteZhStatus": "alreadyChinese"
+    },
+    "publicOnly": "公開可見內容",
+    "collectedAt": "2026-12-29T18:19:57+08:00",
+    "sourceType": "X 貼文"
+  },
+  {
+    "id": "2137809635348517220",
+    "expertName": "パウロ",
+    "xHandle": "paurooteri",
+    "publishedAt": "2026-12-29T15:15:00+08:00",
+    "sourceUrl": "https://x.com/paurooteri/status/2137809635348517220",
+    "summary": "作者表示，自己一個月前在 note 的會員限定文章中，已談過 TrendForce 與 NAND 的關係，以及 NAND 可能加速跌價。該篇會員文章的內容未公開，無法得知具體論點。",
+    "tickers": [],
+    "stance": "neutral",
+    "stanceBasis": {
+      "quote": "TrendforceとNANDの関係、そして値下がりの加速の可能性",
+      "sourceUrl": "https://x.com/paurooteri/status/2137809635348517220",
+      "quoteZh": "TrendForce 與 NAND 的關係，以及跌價加速的可能性",
+      "quoteZhStatus": "translated"
+    },
+    "publicOnly": "公開可見內容",
+    "collectedAt": "2026-12-29T18:19:57+08:00",
+    "sourceType": "X 貼文",
+    "paywallNote": "付費牆：相關 note 文章僅限會員閱讀，此處只整理作者在 X 公開的內容。"
+  },
+  {
+    "id": "2137809593904644469",
+    "expertName": "Leonard",
+    "xHandle": "Leoskie_L",
+    "publishedAt": "2026-12-29T15:15:00+08:00",
+    "sourceUrl": "https://x.com/Leoskie_L/status/2137809593904644469",
+    "summary": "作者不看重經濟部提出、要在 2031 年將台灣矽光子全球市占率由三成提高到五成的口號，較關注以獨立可插拔外部雷射源（ELS）因應共同封裝光學（CPO）良率問題的做法。貼文提到聯發科、穩懋、波若威、上詮及台積電等廠商的進展，作者並懷疑面板級封裝、外部雷射與垂直堆疊 HBM 三項技術集中在 2028 年量產時，可能互相牽制。",
+    "tickers": [
+      {
+        "code": "2454",
+        "name": "聯發科"
+      },
+      {
+        "code": "3105",
+        "name": "穩懋"
+      },
+      {
+        "code": "3163",
+        "name": "波若威"
+      },
+      {
+        "code": "3363",
+        "name": "上詮"
+      },
+      {
+        "code": "2330",
+        "name": "台積電"
+      },
+      {
+        "code": "",
+        "name": "三星電子 Samsung Electronics"
+      },
+      {
+        "code": "",
+        "name": "SK hynix"
+      },
+      {
+        "code": "",
+        "name": "美光 Micron"
+      },
+      {
+        "code": "",
+        "name": "Lam Research"
+      }
+    ],
+    "stance": "neutral",
+    "stanceBasis": {
+      "quote": "我倒是很懷疑，到時候真量產爬坡，這三個會不會互相絆倒。",
+      "sourceUrl": "https://x.com/Leoskie_L/status/2137809593904644469",
+      "quoteZh": "我倒是很懷疑，到時候真量產爬坡，這三個會不會互相絆倒。",
+      "quoteZhStatus": "alreadyChinese"
+    },
+    "publicOnly": "公開可見內容",
+    "collectedAt": "2026-12-29T18:19:57+08:00",
+    "sourceType": "X 貼文"
+  },
+  {
+    "id": "2137808990264537537",
+    "expertName": "パウロ",
+    "xHandle": "paurooteri",
+    "publishedAt": "2026-12-29T15:12:00+08:00",
+    "sourceUrl": "https://x.com/paurooteri/status/2137808990264537537",
+    "summary": "作者轉述 TrendForce 對 2027 年第一季記憶體合約價的預測：一般 DRAM 季增 3% 至 8%，漲幅縮小；NAND Flash 季減 3% 至 8%，預計 2027 年供過於求，僅企業級 SSD 維持持平。原因包括美國加強對中出口管制、全球消費需求低迷，以及中國雲端業者大幅放慢伺服器採購。",
+    "tickers": [],
+    "stance": "neutral",
+    "stanceBasis": {
+      "quote": "NAND Flashは下落に転じると予測",
+      "sourceUrl": "https://x.com/paurooteri/status/2137808990264537537",
+      "quoteZh": "預測 NAND Flash 將轉為下跌",
+      "quoteZhStatus": "translated"
+    },
+    "publicOnly": "公開可見內容",
+    "collectedAt": "2026-12-29T18:19:57+08:00",
+    "sourceType": "X 貼文"
+  },
+  {
+    "id": "2137805593436192940",
+    "expertName": "Dan Nystedt",
+    "xHandle": "dnystedt",
+    "publishedAt": "2026-12-29T14:59:00+08:00",
+    "sourceUrl": "https://x.com/dnystedt/status/2137805593436192940",
+    "summary": "作者轉述媒體引述證券分析師的報導：NVIDIA 為遏止走私，計畫向部分客戶出租算力，而非出售 GPU。若由 NVIDIA 供應整個機櫃，每座 Rubin 機櫃的先期成本將由 1,000 萬美元降至 300 萬美元；技嘉、華碩與和碩的營收可能下降，鴻海與緯創則可能受惠。",
+    "tickers": [
+      {
+        "code": "NVDA",
+        "name": "NVIDIA"
+      },
+      {
+        "code": "2376",
+        "name": "技嘉"
+      },
+      {
+        "code": "2357",
+        "name": "華碩"
+      },
+      {
+        "code": "4938",
+        "name": "和碩"
+      },
+      {
+        "code": "2317",
+        "name": "鴻海"
+      },
+      {
+        "code": "3231",
+        "name": "緯創"
+      }
+    ],
+    "stance": "neutral",
+    "stanceBasis": {
+      "quote": "Nvidia’s plan to rent compute rather than sell GPUs to some clients",
+      "sourceUrl": "https://x.com/dnystedt/status/2137805593436192940",
+      "quoteZh": "Nvidia 計畫向部分客戶出租算力，而非出售 GPU",
+      "quoteZhStatus": "translated"
+    },
+    "publicOnly": "公開可見內容",
+    "collectedAt": "2026-12-29T18:19:57+08:00",
+    "sourceType": "X 貼文"
+  },
+  {
+    "id": "2137805541028352222",
+    "expertName": "Dan Nystedt",
+    "xHandle": "dnystedt",
+    "publishedAt": "2026-12-29T14:58:00+08:00",
+    "sourceUrl": "https://x.com/dnystedt/status/2137805541028352222",
+    "summary": "作者轉述中央社報導，台積電、聯電等晶圓代工廠通知調漲製造價格後，台灣 IC 設計公司準備明年跟進漲價。台積電當天表示不評論價格，強調定價以策略而非機會為導向。",
+    "tickers": [
+      {
+        "code": "2330",
+        "name": "台積電"
+      },
+      {
+        "code": "2303",
+        "name": "聯電"
+      }
+    ],
+    "stance": "neutral",
+    "stanceBasis": {
+      "quote": "Taiwan chip design houses are preparing to raise prices next year",
+      "sourceUrl": "https://x.com/dnystedt/status/2137805541028352222",
+      "quoteZh": "台灣 IC 設計公司準備明年漲價",
+      "quoteZhStatus": "translated"
+    },
+    "publicOnly": "公開可見內容",
+    "collectedAt": "2026-12-29T18:19:57+08:00",
+    "sourceType": "X 貼文"
+  },
+  {
+    "id": "2137802798360039474",
+    "expertName": "P Equity Research 📰",
+    "xHandle": "pequityresearch",
+    "publishedAt": "2026-12-29T14:48:00+08:00",
+    "sourceUrl": "https://x.com/pequityresearch/status/2137802798360039474",
+    "summary": "作者轉述 Meritz Securities：12 月 28 日伺服器用 32GB DDR5 RDIMM 現貨均價週減 2.8%，至 1,200 美元，12 月 21 日起跌幅明顯縮小。該券商指出當週低點維持在 1,100 美元，認為這顯示跌勢結束；現貨均價仍比 985 美元的固定合約價高約 22%。",
+    "tickers": [
+      {
+        "code": "MU",
+        "name": "美光 Micron"
+      },
+      {
+        "code": "",
+        "name": "DRAM"
+      },
+      {
+        "code": "",
+        "name": "EWY"
+      },
+      {
+        "code": "SKHY",
+        "name": "SK hynix"
+      }
+    ],
+    "stance": "neutral",
+    "stanceBasis": {
+      "quote": "the pace of decline slowed sharply from December 21",
+      "sourceUrl": "https://x.com/pequityresearch/status/2137802798360039474",
+      "quoteZh": "自 12 月 21 日起跌勢明顯放緩",
+      "quoteZhStatus": "translated"
+    },
+    "publicOnly": "公開可見內容",
+    "collectedAt": "2026-12-29T18:19:57+08:00",
+    "sourceType": "X 貼文"
+  },
+  {
+    "id": "2137802212856549693",
+    "expertName": "パウロ",
+    "xHandle": "paurooteri",
+    "publishedAt": "2026-12-29T14:45:00+08:00",
+    "sourceUrl": "https://x.com/paurooteri/status/2137802212856549693",
+    "summary": "作者轉述 NVIDIA 研究人員 George Grigorev 的說法：NVIDIA 明年將推出 2 兆參數的旗艦 Nemotron 模型，啟用參數為 100 億。作者指出其參數量少於其他開放模型，並期待了解實際效能。",
+    "tickers": [
+      {
+        "code": "",
+        "name": "NVIDIA"
+      }
+    ],
+    "stance": "neutral",
+    "stanceBasis": {
+      "quote": "どの程度の性能になるか、楽しみですね。",
+      "sourceUrl": "https://x.com/paurooteri/status/2137802212856549693",
+      "quoteZh": "很期待看看它會有什麼程度的效能。",
+      "quoteZhStatus": "translated"
+    },
+    "publicOnly": "公開可見內容",
+    "collectedAt": "2026-12-29T18:19:57+08:00",
+    "sourceType": "X 貼文"
+  },
+  {
+    "id": "2137797463209865598",
+    "expertName": "パウロ",
+    "xHandle": "paurooteri",
+    "publishedAt": "2026-12-29T14:26:00+08:00",
+    "sourceUrl": "https://x.com/paurooteri/status/2137797463209865598",
+    "summary": "作者引用一則討論日本企業招募資安人才與薪資問題的貼文，認為企業要等到實際遭受損失才會投入，但這需要時間，因此明年到後年左右會是攻擊者最有利的時期。",
+    "tickers": [],
+    "stance": "neutral",
+    "stanceBasis": {
+      "quote": "来年、再来年あたりが攻撃側のスイートスポット",
+      "sourceUrl": "https://x.com/paurooteri/status/2137797463209865598",
+      "quoteZh": "明年、後年左右會是攻擊方最有利的時期",
+      "quoteZhStatus": "translated"
+    },
+    "publicOnly": "公開可見內容",
+    "collectedAt": "2026-12-29T18:19:57+08:00",
+    "sourceType": "X 貼文"
+  },
+  {
+    "id": "2137788214111076406",
+    "expertName": "パウロ",
+    "xHandle": "paurooteri",
+    "publishedAt": "2026-12-29T13:50:00+08:00",
+    "sourceUrl": "https://x.com/paurooteri/status/2137788214111076406",
+    "summary": "作者討論太空資料中心的 NVIDIA 採購價格，推測共同開發的 Starmind 部分應有友情優惠價。作者指出，叢集部分已明確表示沒有折扣，認為這對 NVIDIA 很重要。",
+    "tickers": [
+      {
+        "code": "NVDA",
+        "name": "NVIDIA"
+      },
+      {
+        "code": "SPCX",
+        "name": "SpaceX"
+      }
+    ],
+    "stance": "bullish",
+    "stanceBasis": {
+      "quote": "クラスター分は割引無しが明言されたので Nvidiaにとっては大きいですね",
+      "sourceUrl": "https://x.com/paurooteri/status/2137788214111076406",
+      "quoteZh": "由於已明確表示叢集部分沒有折扣，對 Nvidia 來說意義重大",
+      "quoteZhStatus": "translated"
+    },
+    "publicOnly": "公開可見內容",
+    "collectedAt": "2026-12-29T18:19:57+08:00",
+    "sourceType": "X 貼文"
+  },
+  {
+    "id": "2137787730733961515",
+    "expertName": "P Equity Research 📰",
+    "xHandle": "pequityresearch",
+    "publishedAt": "2026-12-29T13:48:00+08:00",
+    "sourceUrl": "https://x.com/pequityresearch/status/2137787730733961515",
+    "summary": "作者轉述馬斯克表示，SpaceX 向 NVIDIA 採購算力並未獲得折扣，付的價格與其他客戶相同，也強調 NVIDIA 嚴格維持一致的定價。這則貼文回應了先前《紐約時報》的相關報導。",
+    "tickers": [
+      {
+        "code": "SPCX",
+        "name": "SpaceX"
+      },
+      {
+        "code": "NVDA",
+        "name": "NVIDIA"
+      }
+    ],
+    "stance": "neutral",
+    "stanceBasis": {
+      "quote": "Nvidia is rigorous about consistent pricing.",
+      "sourceUrl": "https://x.com/pequityresearch/status/2137787730733961515",
+      "quoteZh": "Nvidia 嚴格維持一致的定價。",
+      "quoteZhStatus": "translated"
+    },
+    "publicOnly": "公開可見內容",
+    "collectedAt": "2026-12-29T18:19:57+08:00",
+    "sourceType": "X 貼文"
+  },
+  {
+    "id": "2137786979291123920",
+    "expertName": "Leonard",
+    "xHandle": "Leoskie_L",
+    "publishedAt": "2026-12-29T13:45:00+08:00",
+    "sourceUrl": "https://x.com/Leoskie_L/status/2137786979291123920",
+    "summary": "作者認為光模組漲價背後真正的瓶頸是 CPO 使用的 400mW 超高功率雷射，供應幾乎由 Coherent 與 Lumentum 掌握；Broadcom 與 Marvell 的高階 DSP 短缺則會在明年上半年逐漸緩解。作者列舉華新科、台達電、穩懋等公司的擴產計畫，擔心缺少雷射會造成產能閒置，對這波資本支出的看法不如市場樂觀。",
+    "tickers": [
+      {
+        "code": "",
+        "name": "Broadcom"
+      },
+      {
+        "code": "",
+        "name": "Marvell"
+      },
+      {
+        "code": "",
+        "name": "Coherent"
+      },
+      {
+        "code": "",
+        "name": "Lumentum"
+      },
+      {
+        "code": "2492",
+        "name": "華新科"
+      },
+      {
+        "code": "2308",
+        "name": "台達電"
+      },
+      {
+        "code": "3105",
+        "name": "穩懋"
+      },
+      {
+        "code": "",
+        "name": "LS ELECTRIC"
+      },
+      {
+        "code": "",
+        "name": "Bloom Energy"
+      }
+    ],
+    "stance": "bearish",
+    "stanceBasis": {
+      "quote": "我現在看著這串資本支出，其實沒有市場那麼樂觀。",
+      "sourceUrl": "https://x.com/Leoskie_L/status/2137786979291123920",
+      "quoteZh": "我現在看著這串資本支出，其實沒有市場那麼樂觀。",
+      "quoteZhStatus": "alreadyChinese"
+    },
+    "publicOnly": "公開可見內容",
+    "collectedAt": "2026-12-29T18:19:57+08:00",
+    "sourceType": "X 貼文"
+  },
+  {
+    "id": "2137786669952798984",
+    "expertName": "パウロ",
+    "xHandle": "paurooteri",
+    "publishedAt": "2026-12-29T13:43:00+08:00",
+    "sourceUrl": "https://x.com/paurooteri/status/2137786669952798984",
+    "summary": "作者轉述馬斯克表示，採購 Vera Rubin 的價格與其他客戶相同，並未如先前傳聞獲得折扣。馬斯克另稱正在與 NVIDIA 共同開發 Starmind 版本。",
+    "tickers": [
+      {
+        "code": "",
+        "name": "NVIDIA"
+      }
+    ],
+    "stance": "neutral",
+    "stanceBasis": {
+      "quote": "Vera Rubinを他と同じ価格（噂があった値引き無し）で購入",
+      "sourceUrl": "https://x.com/paurooteri/status/2137786669952798984",
+      "quoteZh": "以與其他人相同的價格購買 Vera Rubin（沒有先前傳聞的折扣）",
+      "quoteZhStatus": "translated"
+    },
+    "publicOnly": "公開可見內容",
+    "collectedAt": "2026-12-29T18:19:57+08:00",
+    "sourceType": "X 貼文"
+  },
+  {
+    "id": "2137783475487080492",
+    "expertName": "Damnang",
+    "xHandle": "damnang2",
+    "publishedAt": "2026-12-29T13:31:00+08:00",
+    "sourceUrl": "https://x.com/damnang2/status/2137783475487080492",
+    "summary": "作者介紹自己的 AI 晶片設計公司文章，回應讀者提問：NVIDIA、Broadcom、Marvell 與 AMD 各有哪些觀察重點，以及從投資角度如何看待這四家公司。文章估計四家公司到 2028 年的營收與成長率，主要從技術面整理 2027 年的觀察重點；這則貼文未揭露對四家公司的個別結論。",
+    "tickers": [
+      {
+        "code": "",
+        "name": "NVIDIA"
+      },
+      {
+        "code": "",
+        "name": "Broadcom"
+      },
+      {
+        "code": "",
+        "name": "Marvell"
+      },
+      {
+        "code": "",
+        "name": "AMD"
+      }
+    ],
+    "stance": "neutral",
+    "stanceBasis": {
+      "quote": "the parts to be watched for each company in 2027",
+      "sourceUrl": "https://x.com/damnang2/status/2137783475487080492",
+      "quoteZh": "2027 年各家公司應關注的重點",
+      "quoteZhStatus": "translated"
+    },
+    "publicOnly": "公開可見內容",
+    "collectedAt": "2026-12-29T18:19:57+08:00",
+    "sourceType": "X 貼文"
+  },
+  {
+    "id": "https://www.damnang.com/p/which-ai-chip-company-do-we-have",
+    "expertName": "Damnang",
+    "xHandle": "damnang2",
+    "publishedAt": "2026-12-29T13:26:00+08:00",
+    "sourceUrl": "https://www.damnang.com/p/which-ai-chip-company-do-we-have",
+    "summary": "Damnang 的付費長文公開前段，引述 11 月發布的 MLPerf Training 6.1：在生成程式碼的大型語言模型測試中，NVIDIA 與 Google 都把 75% 至 80% 的加速器配置給推論工作。作者估計，幾家大型 AI 業者 2028 年新增加速器中，ASIC 為 27.7 GW、GPU 為 17.2 GW，新增功耗有 78% 來自 ASIC，主因是推論占比較高時，客製化晶片能降低每 token 成本。公開部分未揭露四家 AI 晶片公司的個別比較結論。",
+    "tickers": [
+      {
+        "code": "",
+        "name": "NVIDIA"
+      },
+      {
+        "code": "",
+        "name": "Google"
+      },
+      {
+        "code": "",
+        "name": "AMD"
+      },
+      {
+        "code": "",
+        "name": "Broadcom"
+      },
+      {
+        "code": "",
+        "name": "Marvell"
+      },
+      {
+        "code": "",
+        "name": "Anthropic"
+      },
+      {
+        "code": "",
+        "name": "OpenAI"
+      },
+      {
+        "code": "",
+        "name": "Meta"
+      }
+    ],
+    "stance": "neutral",
+    "stanceBasis": {
+      "quote": "The reason for the increase of ASIC is the cost per token",
+      "sourceUrl": "https://www.damnang.com/p/which-ai-chip-company-do-we-have",
+      "quoteZh": "ASIC 增加的原因是每個 token 的成本",
+      "quoteZhStatus": "translated"
+    },
+    "publicOnly": true,
+    "collectedAt": "2026-12-29T18:19:57+08:00",
+    "sourceType": "長文平台",
+    "paywallNote": "付費牆：Substack 僅公開前段內容，其餘需訂閱，此處只整理公開部分。"
+  },
+  {
+    "id": "2137780653005389855",
+    "expertName": "P Equity Research 📰",
+    "xHandle": "pequityresearch",
+    "publishedAt": "2026-12-29T13:20:00+08:00",
+    "sourceUrl": "https://x.com/pequityresearch/status/2137780653005389855",
+    "summary": "作者整理 PCB 產業展望：玻纖布與銅箔供應趨緊，AI 伺服器等需求可望支撐 2027 年高階銅箔基板漲價，台光電、台燿、聯茂將擴產。原文預估高階 ABF 載板供需缺口由 2026 年的 3% 擴大至 2027 年的 25%、2028 年的 36%；下游則點名欣興、華通、健鼎與定穎投控等受惠或具優勢的業者。",
+    "tickers": [
+      {
+        "code": "2383",
+        "name": "台光電"
+      },
+      {
+        "code": "6274",
+        "name": "台燿"
+      },
+      {
+        "code": "6213",
+        "name": "聯茂"
+      },
+      {
+        "code": "1303",
+        "name": "南亞"
+      },
+      {
+        "code": "3037",
+        "name": "欣興"
+      },
+      {
+        "code": "2313",
+        "name": "華通"
+      },
+      {
+        "code": "3044",
+        "name": "健鼎"
+      },
+      {
+        "code": "3715",
+        "name": "定穎投控"
+      },
+      {
+        "code": "2330",
+        "name": "台積電"
+      },
+      {
+        "code": "NVDA",
+        "name": "NVIDIA"
+      },
+      {
+        "code": "SPCX",
+        "name": "SpaceX"
+      },
+      {
+        "code": "AMD",
+        "name": "AMD"
+      }
+    ],
+    "stance": "neutral",
+    "stanceBasis": {
+      "quote": "making capacity—not demand—the primary bottleneck",
+      "sourceUrl": "https://x.com/pequityresearch/status/2137780653005389855",
+      "quoteZh": "使產能而非需求成為主要瓶頸",
+      "quoteZhStatus": "translated"
+    },
+    "publicOnly": "公開可見內容",
+    "collectedAt": "2026-12-29T18:19:57+08:00",
+    "sourceType": "X 貼文"
+  },
+  {
+    "id": "2137778508306710721",
+    "expertName": "パウロ",
+    "xHandle": "paurooteri",
+    "publishedAt": "2026-12-29T13:11:00+08:00",
+    "sourceUrl": "https://x.com/paurooteri/status/2137778508306710721",
+    "summary": "作者介紹 Kimi K3.2 Flash 的價格：一般輸入每 100 萬 token 為 0.30 美元，輸出為 1.20 美元，快取輸入僅 0.006 美元，是一般輸入的五十分之一。該模型最多可讀取 100 萬 token，並直接處理影像與影片；作者稱讚其長上下文的 KV 快取壓縮能力。",
+    "tickers": [
+      {
+        "code": "",
+        "name": "月之暗面"
+      }
+    ],
+    "stance": "neutral",
+    "stanceBasis": {
+      "quote": "長文でのKVキャッシュの圧縮が極まっている",
+      "sourceUrl": "https://x.com/paurooteri/status/2137778508306710721",
+      "quoteZh": "長文本的 KV 快取壓縮已做到極致",
+      "quoteZhStatus": "translated"
+    },
+    "publicOnly": "公開可見內容",
+    "collectedAt": "2026-12-29T18:19:57+08:00",
+    "sourceType": "X 貼文"
+  },
+  {
+    "id": "2137773861135421787",
+    "expertName": "SemiVision 🇹🇼",
+    "xHandle": "semivision_tw",
+    "publishedAt": "2026-12-29T12:53:00+08:00",
+    "sourceUrl": "https://x.com/semivision_tw/status/2137773861135421787",
+    "summary": "作者解讀黃仁勳 12 月 22 日接受 No Priors 的訪談，指出黃仁勳承認 NVIDIA 在通用語言模型上仍落後領先者。據作者的理解，NVIDIA 期望模型做到足夠接近，讓擁有更好資料與專業知識的合作夥伴能在特定任務領先，並押注企業若能掌握模型中最具商業特色的部分，就會增加 AI 基礎設施投資。",
+    "tickers": [
+      {
+        "code": "",
+        "name": "NVIDIA"
+      }
+    ],
+    "stance": "neutral",
+    "stanceBasis": {
+      "quote": "NVIDIA still trails the leaders in general-purpose language models",
+      "sourceUrl": "https://x.com/semivision_tw/status/2137773861135421787",
+      "quoteZh": "NVIDIA 在通用語言模型上仍落後領先者",
+      "quoteZhStatus": "translated"
+    },
+    "publicOnly": "公開可見內容",
+    "collectedAt": "2026-12-29T18:19:57+08:00",
+    "sourceType": "X 貼文"
+  },
+  {
+    "id": "2137765552848269762",
+    "expertName": "P Equity Research 📰",
+    "xHandle": "pequityresearch",
+    "publishedAt": "2026-12-29T12:20:00+08:00",
+    "sourceUrl": "https://x.com/pequityresearch/status/2137765552848269762",
+    "summary": "作者轉述 Evercore ISI 分析師 Kutgun Maral 的估計：到 2027 年，SpaceX 對地面運算基礎設施的投資可能達約 3,360 億美元，債務規模可能接近 4,000 億美元。",
+    "tickers": [
+      {
+        "code": "SPCX",
+        "name": "SpaceX"
+      },
+      {
+        "code": "NVDA",
+        "name": "NVIDIA"
+      }
+    ],
+    "stance": "neutral",
+    "stanceBasis": {
+      "quote": "with debt levels potentially approaching $400 billion",
+      "sourceUrl": "https://x.com/pequityresearch/status/2137765552848269762",
+      "quoteZh": "債務規模可能接近 4,000 億美元",
+      "quoteZhStatus": "translated"
+    },
+    "publicOnly": "公開可見內容",
+    "collectedAt": "2026-12-29T18:19:57+08:00",
+    "sourceType": "X 貼文"
+  },
+  {
     "id": "2137765050978865342",
     "expertName": "SemiVision 🇹🇼",
     "xHandle": "semivision_tw",
