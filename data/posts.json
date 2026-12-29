@@ -1,5 +1,642 @@
 [
   {
+    "id": "2137765050978865342",
+    "expertName": "SemiVision 🇹🇼",
+    "xHandle": "semivision_tw",
+    "publishedAt": "2026-12-29T12:18:00+08:00",
+    "sourceUrl": "https://x.com/semivision_tw/status/2137765050978865342",
+    "summary": "作者指出，三星修訂了 2 奈米製程設計套件（PDK），讓設計需求更早納入製程開發。作者認為，改善設計與技術之間的協作，重要性可能不亞於對外強調的製程世代名稱。",
+    "tickers": [
+      {
+        "code": "",
+        "name": "三星電子 Samsung Electronics"
+      }
+    ],
+    "stance": "neutral",
+    "stanceBasis": {
+      "quote": "Better design–technology collaboration",
+      "sourceUrl": "https://x.com/semivision_tw/status/2137765050978865342",
+      "quoteZh": "更好的設計與技術協作",
+      "quoteZhStatus": "translated"
+    },
+    "publicOnly": "公開可見內容",
+    "collectedAt": "2026-12-29T12:21:49+08:00",
+    "sourceType": "X 貼文"
+  },
+  {
+    "id": "2137764473205354551",
+    "expertName": "パウロ",
+    "xHandle": "paurooteri",
+    "publishedAt": "2026-12-29T12:15:00+08:00",
+    "sourceUrl": "https://x.com/paurooteri/status/2137764473205354551",
+    "summary": "作者指出，美國政府已將長鑫存儲（CXMT）移出中國軍事企業清單，但 CXMT 未來的增產與良率仍會受到半導體出口管制法案限制。作者並介紹自己的 note 文章，說明禁止銷售 ASML 浸潤式曝光設備及停止相關服務的影響。",
+    "tickers": [
+      {
+        "code": "",
+        "name": "CXMT"
+      },
+      {
+        "code": "",
+        "name": "ASML"
+      }
+    ],
+    "stance": "bearish",
+    "stanceBasis": {
+      "quote": "CXMTの今後の増産と歩留まりは半導体輸出規制法案に縛られます",
+      "sourceUrl": "https://x.com/paurooteri/status/2137764473205354551",
+      "quoteZh": "CXMT 未來的增產與良率將受到半導體出口管制法案限制",
+      "quoteZhStatus": "translated"
+    },
+    "publicOnly": "公開可見內容",
+    "collectedAt": "2026-12-29T12:21:49+08:00",
+    "sourceType": "X 貼文"
+  },
+  {
+    "id": "2137759265339195856",
+    "expertName": "SemiVision 🇹🇼",
+    "xHandle": "semivision_tw",
+    "publishedAt": "2026-12-29T11:55:00+08:00",
+    "sourceUrl": "https://x.com/semivision_tw/status/2137759265339195856",
+    "summary": "作者提到，日本財政年度 2027 年的預算案編列近 2 兆日圓用於 AI 與半導體。作者認為資金能加速產業生態系發展，但人才、客戶與執行力才會決定投資回報。",
+    "tickers": [],
+    "stance": "neutral",
+    "stanceBasis": {
+      "quote": "talent, customers, and execution will decide the returns",
+      "sourceUrl": "https://x.com/semivision_tw/status/2137759265339195856",
+      "quoteZh": "人才、客戶與執行力將決定回報",
+      "quoteZhStatus": "translated"
+    },
+    "publicOnly": "公開可見內容",
+    "collectedAt": "2026-12-29T12:21:49+08:00",
+    "sourceType": "X 貼文"
+  },
+  {
+    "id": "2137753233175241124",
+    "expertName": "P Equity Research 📰",
+    "xHandle": "pequityresearch",
+    "publishedAt": "2026-12-29T11:31:00+08:00",
+    "sourceUrl": "https://x.com/pequityresearch/status/2137753233175241124",
+    "summary": "作者回覆有關 16 層堆疊（16-Hi）HBM 能否在 2027 至 2028 年達到可觀量產規模的疑問，認為這不會發生，並提到 Damnang 也告訴他記憶體廠不喜歡這種做法。",
+    "tickers": [],
+    "stance": "neutral",
+    "stanceBasis": {
+      "quote": "I don't think it will happen.",
+      "sourceUrl": "https://x.com/pequityresearch/status/2137753233175241124",
+      "quoteZh": "我不認為這會發生。",
+      "quoteZhStatus": "translated"
+    },
+    "publicOnly": "公開可見內容",
+    "collectedAt": "2026-12-29T12:21:49+08:00",
+    "sourceType": "X 貼文"
+  },
+  {
+    "id": "2137751999424991267",
+    "expertName": "パウロ",
+    "xHandle": "paurooteri",
+    "publishedAt": "2026-12-29T11:26:00+08:00",
+    "sourceUrl": "https://x.com/paurooteri/status/2137751999424991267",
+    "summary": "作者指出台積電明年先進製程還要漲價 5% 至 10%，認為 AI 與高效能運算需求超乎預期，凸顯台積電非常強的定價能力。貼文提到 2026 至 2029 年連續四年漲價已與客戶談妥，含 A16 的 2 奈米產能已滿到 2028 年之後；2026 年資本支出預估 600 億至 640 億美元，2030 年以後可能每年超過 1,000 億美元。",
+    "tickers": [
+      {
+        "code": "2330",
+        "name": "台積電"
+      },
+      {
+        "code": "",
+        "name": "NVIDIA"
+      },
+      {
+        "code": "",
+        "name": "Meta"
+      }
+    ],
+    "stance": "bullish",
+    "stanceBasis": {
+      "quote": "TSMCの圧倒的な価格決定力が非常に強い",
+      "sourceUrl": "https://x.com/paurooteri/status/2137751999424991267",
+      "quoteZh": "台積電壓倒性的定價能力非常強",
+      "quoteZhStatus": "translated"
+    },
+    "publicOnly": "公開可見內容",
+    "collectedAt": "2026-12-29T12:21:49+08:00",
+    "sourceType": "X 貼文"
+  },
+  {
+    "id": "2137750208872333522",
+    "expertName": "P Equity Research 📰",
+    "xHandle": "pequityresearch",
+    "publishedAt": "2026-12-29T11:19:00+08:00",
+    "sourceUrl": "https://x.com/pequityresearch/status/2137750208872333522",
+    "summary": "作者轉述 Damnang 的說法：部分客戶已向記憶體廠提出考慮採用 16 層堆疊（16-Hi）HBM，但作者認為目前這項方案付諸實現的機率可能仍然偏低。",
+    "tickers": [
+      {
+        "code": "MU",
+        "name": "美光 Micron"
+      },
+      {
+        "code": "",
+        "name": "DRAM"
+      },
+      {
+        "code": "",
+        "name": "EWY"
+      },
+      {
+        "code": "SKHY",
+        "name": "SK hynix"
+      }
+    ],
+    "stance": "neutral",
+    "stanceBasis": {
+      "quote": "probability of it going through likely remains low for now",
+      "sourceUrl": "https://x.com/pequityresearch/status/2137750208872333522",
+      "quoteZh": "目前付諸實現的機率可能仍然偏低",
+      "quoteZhStatus": "translated"
+    },
+    "publicOnly": "公開可見內容",
+    "collectedAt": "2026-12-29T12:21:49+08:00",
+    "sourceType": "X 貼文"
+  },
+  {
+    "id": "2137737544423067989",
+    "expertName": "SemiVision 🇹🇼",
+    "xHandle": "semivision_tw",
+    "publishedAt": "2026-12-29T10:28:00+08:00",
+    "sourceUrl": "https://x.com/semivision_tw/status/2137737544423067989",
+    "summary": "作者認為載板產能擴張可能快於材料供應。主要載板製造商正於 2027 至 2029 年間積極擴產，而味之素（Ajinomoto）下一座主要樹脂塗料（varnish）生產設施預計於 2030 會計年度啟用，新的岐阜工廠則在 2032 年。",
+    "tickers": [
+      {
+        "code": "",
+        "name": "Ajinomoto"
+      }
+    ],
+    "stance": "neutral",
+    "stanceBasis": {
+      "quote": "Substrate capacity expansion could outpace material supply.",
+      "sourceUrl": "https://x.com/semivision_tw/status/2137737544423067989",
+      "quoteZh": "載板產能擴張可能超過材料供應。",
+      "quoteZhStatus": "translated"
+    },
+    "publicOnly": "公開可見內容",
+    "collectedAt": "2026-12-29T12:21:49+08:00",
+    "sourceType": "X 貼文"
+  },
+  {
+    "id": "2137735450877989113",
+    "expertName": "P Equity Research 📰",
+    "xHandle": "pequityresearch",
+    "publishedAt": "2026-12-29T10:20:00+08:00",
+    "sourceUrl": "https://x.com/pequityresearch/status/2137735450877989113",
+    "summary": "作者回覆有關 Intel 與台積電的討論，表示一段時間以來客戶因良率問題而不考慮 Intel，因為台積電較優。作者也認為雙方差距正在縮小，Intel 18A 將會非常出色。",
+    "tickers": [
+      {
+        "code": "",
+        "name": "Intel"
+      },
+      {
+        "code": "2330",
+        "name": "台積電"
+      }
+    ],
+    "stance": "neutral",
+    "stanceBasis": {
+      "quote": "I think the gap is closing too, and 18A will be great",
+      "sourceUrl": "https://x.com/pequityresearch/status/2137735450877989113",
+      "quoteZh": "我也認為差距正在縮小，而且 18A 將會非常出色",
+      "quoteZhStatus": "translated"
+    },
+    "publicOnly": "公開可見內容",
+    "collectedAt": "2026-12-29T12:21:49+08:00",
+    "sourceType": "X 貼文"
+  },
+  {
+    "id": "2137735354274971658",
+    "expertName": "P Equity Research 📰",
+    "xHandle": "pequityresearch",
+    "publishedAt": "2026-12-29T10:20:00+08:00",
+    "sourceUrl": "https://x.com/pequityresearch/status/2137735354274971658",
+    "summary": "作者轉述 Cantor Fitzgerald 的預估：到 2030 曆年，客製化晶片將占約 50% 的出貨量，相關廠商包括 Broadcom、Marvell、MTEK（原文寫法）等。Cantor 也預期，前沿 AI 模型的部署數量將在 2027 曆年明顯增加。",
+    "tickers": [
+      {
+        "code": "NVDA",
+        "name": "NVIDIA"
+      },
+      {
+        "code": "ANT",
+        "name": "Anthropic"
+      },
+      {
+        "code": "AVGO",
+        "name": "Broadcom"
+      },
+      {
+        "code": "AMD",
+        "name": "AMD"
+      },
+      {
+        "code": "MRVL",
+        "name": "Marvell"
+      },
+      {
+        "code": "AMZN",
+        "name": "Amazon"
+      },
+      {
+        "code": "GOOGL",
+        "name": "Google"
+      },
+      {
+        "code": "",
+        "name": "MTEK"
+      }
+    ],
+    "stance": "neutral",
+    "stanceBasis": {
+      "quote": "custom silicon grows to ~50 % of units by CY30",
+      "sourceUrl": "https://x.com/pequityresearch/status/2137735354274971658",
+      "quoteZh": "客製化晶片到 2030 曆年將成長至約占出貨量的 50%",
+      "quoteZhStatus": "translated"
+    },
+    "publicOnly": "公開可見內容",
+    "collectedAt": "2026-12-29T12:21:49+08:00",
+    "sourceType": "X 貼文"
+  },
+  {
+    "id": "2137732654858727657",
+    "expertName": "Damnang",
+    "xHandle": "damnang2",
+    "publishedAt": "2026-12-29T10:09:00+08:00",
+    "sourceUrl": "https://x.com/damnang2/status/2137732654858727657",
+    "summary": "作者重新分享自己在 7 月寫的文章，並列出 zHBM、sHBM 與 vHBM，預期明年會有更多關於 3D 堆疊 DRAM 的討論。",
+    "tickers": [],
+    "stance": "neutral",
+    "stanceBasis": {
+      "quote": "I expect to see a lot more discussion around 3D stacked DRAM next year!",
+      "sourceUrl": "https://x.com/damnang2/status/2137732654858727657",
+      "quoteZh": "我預期明年會看到更多關於 3D 堆疊 DRAM 的討論！",
+      "quoteZhStatus": "translated"
+    },
+    "publicOnly": "公開可見內容",
+    "collectedAt": "2026-12-29T12:21:49+08:00",
+    "sourceType": "X 貼文"
+  },
+  {
+    "id": "2137731860772147449",
+    "expertName": "SemiVision 🇹🇼",
+    "xHandle": "semivision_tw",
+    "publishedAt": "2026-12-29T10:06:00+08:00",
+    "sourceUrl": "https://x.com/semivision_tw/status/2137731860772147449",
+    "summary": "作者轉述，欣興計畫將全球 PCB 生產據點從 13 處整併為 6 處，同時把 2027 年資本預算提高至 891 億元，並集中布局新竹、楊梅及湖口三大生產基地，爭取 AI 載板商機。欣興在全球 IC 載板市場以 27% 市占率居首，但日本揖斐電（Ibiden）在 AI 伺服器用載板市場以超過三成市占率領先。",
+    "tickers": [
+      {
+        "code": "3037",
+        "name": "欣興"
+      },
+      {
+        "code": "",
+        "name": "Ibiden"
+      }
+    ],
+    "stance": "neutral",
+    "stanceBasis": {
+      "quote": "欣興計畫將全球PCB生產據點從13處整併為6處",
+      "sourceUrl": "https://x.com/semivision_tw/status/2137731860772147449",
+      "quoteZh": "欣興計畫將全球PCB生產據點從13處整併為6處",
+      "quoteZhStatus": "alreadyChinese"
+    },
+    "publicOnly": "公開可見內容",
+    "collectedAt": "2026-12-29T12:21:49+08:00",
+    "sourceType": "X 貼文"
+  },
+  {
+    "id": "2137730267532206513",
+    "expertName": "Dan Nystedt",
+    "xHandle": "dnystedt",
+    "publishedAt": "2026-12-29T09:59:00+08:00",
+    "sourceUrl": "https://x.com/dnystedt/status/2137730267532206513",
+    "summary": "作者轉述《南華早報》引述燧原科技（Enflame Technology）的文件：騰訊在 1 月至 11 月向燧原科技採購了 21.6 億人民幣（3.221 億美元）的晶片與服務，占燧原科技營收的 86%。",
+    "tickers": [
+      {
+        "code": "TCEHY",
+        "name": "騰訊"
+      },
+      {
+        "code": "",
+        "name": "燧原科技 Enflame Technology"
+      },
+      {
+        "code": "NVDA",
+        "name": "NVIDIA"
+      }
+    ],
+    "stance": "neutral",
+    "stanceBasis": {
+      "quote": "or 86% of Enflame's revenue",
+      "sourceUrl": "https://x.com/dnystedt/status/2137730267532206513",
+      "quoteZh": "即占燧原科技營收的 86%",
+      "quoteZhStatus": "translated"
+    },
+    "publicOnly": "公開可見內容",
+    "collectedAt": "2026-12-29T12:21:49+08:00",
+    "sourceType": "X 貼文"
+  },
+  {
+    "id": "2137730163374981571",
+    "expertName": "Dan Nystedt",
+    "xHandle": "dnystedt",
+    "publishedAt": "2026-12-29T09:59:00+08:00",
+    "sourceUrl": "https://x.com/dnystedt/status/2137730163374981571",
+    "summary": "作者轉述路透社報導：台達電獲准在泰國投資 136 億泰銖（4 億美元），擴充 AI 伺服器與資料中心用的印刷電路板（PCB）及電源設備產能，預計 2027 年 10 月開始生產。",
+    "tickers": [
+      {
+        "code": "2308",
+        "name": "台達電"
+      }
+    ],
+    "stance": "neutral",
+    "stanceBasis": {
+      "quote": "with production starting in October 2027",
+      "sourceUrl": "https://x.com/dnystedt/status/2137730163374981571",
+      "quoteZh": "並於 2027 年 10 月開始生產",
+      "quoteZhStatus": "translated"
+    },
+    "publicOnly": "公開可見內容",
+    "collectedAt": "2026-12-29T12:21:49+08:00",
+    "sourceType": "X 貼文"
+  },
+  {
+    "id": "2137729628521513266",
+    "expertName": "Dan Nystedt",
+    "xHandle": "dnystedt",
+    "publishedAt": "2026-12-29T09:57:00+08:00",
+    "sourceUrl": "https://x.com/dnystedt/status/2137729628521513266",
+    "summary": "作者轉述媒體報導：台灣以 20 家供應鏈業者組成矽光子「國家隊」，包括聯發科、聯電、鴻海與日月光，目標是在 2031 年前將全球市占率從 30% 提高至 50%，取得領先地位。另一項目標是在 2029 年前完成 12.8 Tbps 光收發模組。",
+    "tickers": [
+      {
+        "code": "2454",
+        "name": "聯發科"
+      },
+      {
+        "code": "2303",
+        "name": "聯電"
+      },
+      {
+        "code": "2317",
+        "name": "鴻海"
+      },
+      {
+        "code": "3711",
+        "name": "日月光投控"
+      }
+    ],
+    "stance": "neutral",
+    "stanceBasis": {
+      "quote": "raise its global share to 50% from 30% by 2031",
+      "sourceUrl": "https://x.com/dnystedt/status/2137729628521513266",
+      "quoteZh": "在 2031 年前將全球市占率從 30% 提高至 50%",
+      "quoteZhStatus": "translated"
+    },
+    "publicOnly": "公開可見內容",
+    "collectedAt": "2026-12-29T12:21:49+08:00",
+    "sourceType": "X 貼文"
+  },
+  {
+    "id": "2137729321779462466",
+    "expertName": "P Equity Research 📰",
+    "xHandle": "pequityresearch",
+    "publishedAt": "2026-12-29T09:56:00+08:00",
+    "sourceUrl": "https://x.com/pequityresearch/status/2137729321779462466",
+    "summary": "作者在有關 Intel 與台積電良率的討論中回覆，認為 Intel 的良率正在大幅改善，但在 N3 方面仍有相當大的差距。",
+    "tickers": [
+      {
+        "code": "",
+        "name": "Intel"
+      },
+      {
+        "code": "2330",
+        "name": "台積電"
+      }
+    ],
+    "stance": "neutral",
+    "stanceBasis": {
+      "quote": "Intel's yields are getting much much better, but regarding N3, sizable gap.",
+      "sourceUrl": "https://x.com/pequityresearch/status/2137729321779462466",
+      "quoteZh": "Intel 的良率正在大幅改善，但在 N3 方面仍有相當大的差距。",
+      "quoteZhStatus": "translated"
+    },
+    "publicOnly": "公開可見內容",
+    "collectedAt": "2026-12-29T12:21:49+08:00",
+    "sourceType": "X 貼文"
+  },
+  {
+    "id": "2137726898893701510",
+    "expertName": "パウロ",
+    "xHandle": "paurooteri",
+    "publishedAt": "2026-12-29T09:46:00+08:00",
+    "sourceUrl": "https://x.com/paurooteri/status/2137726898893701510",
+    "summary": "作者指出，因上游零組件短缺與需求增加，800G 光模組漲價 10%，部分 1.6T 光模組漲價 25% 至 30%。主要由 Marvell 與 Broadcom 供應的高速數位訊號處理器（DSP）全年缺貨，且光學 DSP 需要 5 奈米或 3 奈米先進製程，中國企業不易替代。作者認為，未來向上擴展（scale-up）的互連若改用光連接，可能形成重大瓶頸。",
+    "tickers": [
+      {
+        "code": "",
+        "name": "Marvell"
+      },
+      {
+        "code": "",
+        "name": "Broadcom"
+      }
+    ],
+    "stance": "neutral",
+    "stanceBasis": {
+      "quote": "大きなボトルネックになりそうですね",
+      "sourceUrl": "https://x.com/paurooteri/status/2137726898893701510",
+      "quoteZh": "似乎會成為重大的瓶頸呢",
+      "quoteZhStatus": "translated"
+    },
+    "publicOnly": "公開可見內容",
+    "collectedAt": "2026-12-29T12:21:49+08:00",
+    "sourceType": "X 貼文"
+  },
+  {
+    "id": "2137725717731500034",
+    "expertName": "Dan Nystedt",
+    "xHandle": "dnystedt",
+    "publishedAt": "2026-12-29T09:41:00+08:00",
+    "sourceUrl": "https://x.com/dnystedt/status/2137725717731500034",
+    "summary": "作者轉述《經濟日報》引述匿名供應鏈人士：台積電包含 A16 在內的 2 奈米製程家族產能非常吃緊，NVIDIA 因此調整下一代 Feynman GPU 的設計，可能更改支援用小晶片（chiplet）的製程。據稱 Meta 也加入排隊等候台積電 2 奈米產能，等待時間已延至 2028 年之後。",
+    "tickers": [
+      {
+        "code": "2330",
+        "name": "台積電"
+      },
+      {
+        "code": "NVDA",
+        "name": "NVIDIA"
+      },
+      {
+        "code": "",
+        "name": "Meta"
+      }
+    ],
+    "stance": "neutral",
+    "stanceBasis": {
+      "quote": "is so tight that Nvidia had to adjust the design",
+      "sourceUrl": "https://x.com/dnystedt/status/2137725717731500034",
+      "quoteZh": "產能吃緊到 NVIDIA 必須調整設計",
+      "quoteZhStatus": "translated"
+    },
+    "publicOnly": "公開可見內容",
+    "collectedAt": "2026-12-29T12:21:49+08:00",
+    "sourceType": "X 貼文"
+  },
+  {
+    "id": "2137725219741864217",
+    "expertName": "Dan Nystedt",
+    "xHandle": "dnystedt",
+    "publishedAt": "2026-12-29T09:39:00+08:00",
+    "sourceUrl": "https://x.com/dnystedt/status/2137725219741864217",
+    "summary": "作者轉述《經濟日報》引述匿名供應鏈人士：部分成熟製程晶圓代工價格預計在 2027 年第一季上漲約 20%，主要動力是 AI 伺服器對電源管理晶片（PMIC）的需求激增。力積電表示訂單已開始從中國轉向台灣，報導也將聯電列為受惠者。",
+    "tickers": [
+      {
+        "code": "6770",
+        "name": "力積電"
+      },
+      {
+        "code": "2303",
+        "name": "聯電"
+      }
+    ],
+    "stance": "neutral",
+    "stanceBasis": {
+      "quote": "some mature-node chip foundry prices are set to rise about 20% in Q1 2027",
+      "sourceUrl": "https://x.com/dnystedt/status/2137725219741864217",
+      "quoteZh": "部分成熟製程晶圓代工價格預計在 2027 年第一季上漲約 20%",
+      "quoteZhStatus": "translated"
+    },
+    "publicOnly": "公開可見內容",
+    "collectedAt": "2026-12-29T12:21:49+08:00",
+    "sourceType": "X 貼文"
+  },
+  {
+    "id": "2137725049339777157",
+    "expertName": "Dan Nystedt",
+    "xHandle": "dnystedt",
+    "publishedAt": "2026-12-29T09:39:00+08:00",
+    "sourceUrl": "https://x.com/dnystedt/status/2137725049339777157",
+    "summary": "作者轉述媒體報導：因成本上升與需求強勁，台積電計畫在 2027 年第一季將先進製程價格提高 5% 至 10%，並計畫對 NVIDIA、AMD、Broadcom 等高效能運算客戶超出承諾數量的訂單加收附加費。台積電表示不評論定價；先前報導稱附加費為額外 10% 至 15%。",
+    "tickers": [
+      {
+        "code": "2330",
+        "name": "台積電"
+      },
+      {
+        "code": "NVDA",
+        "name": "NVIDIA"
+      },
+      {
+        "code": "AMD",
+        "name": "AMD"
+      },
+      {
+        "code": "AVGO",
+        "name": "Broadcom"
+      },
+      {
+        "code": "META",
+        "name": "Meta"
+      }
+    ],
+    "stance": "neutral",
+    "stanceBasis": {
+      "quote": "TSMC plans to raise prices 5% - 10% for advanced chip production in Q1 2027",
+      "sourceUrl": "https://x.com/dnystedt/status/2137725049339777157",
+      "quoteZh": "台積電計畫在 2027 年第一季將先進製程價格提高 5% 至 10%",
+      "quoteZhStatus": "translated"
+    },
+    "publicOnly": "公開可見內容",
+    "collectedAt": "2026-12-29T12:21:49+08:00",
+    "sourceType": "X 貼文"
+  },
+  {
+    "id": "2137722836487946640",
+    "expertName": "パウロ",
+    "xHandle": "paurooteri",
+    "publishedAt": "2026-12-29T09:30:00+08:00",
+    "sourceUrl": "https://x.com/paurooteri/status/2137722836487946640",
+    "summary": "作者引用一則談員工獎金的貼文，表示股利與買回自家股票的金額也大得驚人。這則貼文本身未點名公司或列出金額；該段討論追溯至作者先前分享的三星半導體部門員工獎金報導。",
+    "tickers": [
+      {
+        "code": "",
+        "name": "三星電子 Samsung Electronics"
+      }
+    ],
+    "stance": "neutral",
+    "stanceBasis": {
+      "quote": "配当も自社株買いとんでもない額なのが恐ろしいです",
+      "sourceUrl": "https://x.com/paurooteri/status/2137722836487946640",
+      "quoteZh": "股利和買回自家股票的金額也大得驚人",
+      "quoteZhStatus": "translated"
+    },
+    "publicOnly": "公開可見內容",
+    "collectedAt": "2026-12-29T12:21:49+08:00",
+    "sourceType": "X 貼文"
+  },
+  {
+    "id": "2137720485496385736",
+    "expertName": "P Equity Research 📰",
+    "xHandle": "pequityresearch",
+    "publishedAt": "2026-12-29T09:20:00+08:00",
+    "sourceUrl": "https://x.com/pequityresearch/status/2137720485496385736",
+    "summary": "作者分享專家訪談內容：共同封裝光學（CPO）2026 年產量預估約 5,000 套，2027 年需求預估約 10 萬套，主要來自 NVIDIA，其中 2 萬套為第一代、8 萬套為第二代產品。近封裝光學（NPO）仍在送樣階段，預計 2027 年 6 月前後量產；最新預估 2027 年需求為 500 萬至 800 萬套，低於市場原先預期的約 1,000 萬套，主要由 NVIDIA 與 Google 帶動。",
+    "tickers": [
+      {
+        "code": "GOOGL",
+        "name": "Google"
+      },
+      {
+        "code": "NVDA",
+        "name": "NVIDIA"
+      },
+      {
+        "code": "",
+        "name": "天孚通信 TFC Optical"
+      },
+      {
+        "code": "3363",
+        "name": "上詮"
+      },
+      {
+        "code": "3163",
+        "name": "波若威"
+      },
+      {
+        "code": "",
+        "name": "矽品 SPIL"
+      },
+      {
+        "code": "",
+        "name": "中際旭創"
+      },
+      {
+        "code": "",
+        "name": "新易盛 Eoptolink"
+      },
+      {
+        "code": "",
+        "name": "Mellanox"
+      }
+    ],
+    "stance": "neutral",
+    "stanceBasis": {
+      "quote": "2027 demand is expected to be about 100,000 sets",
+      "sourceUrl": "https://x.com/pequityresearch/status/2137720485496385736",
+      "quoteZh": "預估 2027 年需求約為 10 萬套",
+      "quoteZhStatus": "translated"
+    },
+    "publicOnly": "公開可見內容",
+    "collectedAt": "2026-12-29T12:21:49+08:00",
+    "sourceType": "X 貼文"
+  },
+  {
     "id": "2137705155583746094",
     "expertName": "P Equity Research 📰",
     "xHandle": "pequityresearch",
