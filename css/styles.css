@@ -535,6 +535,37 @@ blockquote {
   white-space: nowrap;
 }
 
+.trump-home-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.6rem;
+  justify-content: flex-end;
+}
+
+.trump-home-actions .btn {
+  white-space: nowrap;
+}
+
+.trump-home.is-collapsed {
+  padding: 0.75rem 1.1rem;
+}
+
+.trump-home.is-collapsed .trump-home-head {
+  margin-bottom: 0;
+  align-items: center;
+}
+
+.trump-home.is-collapsed .trump-kicker,
+.trump-home.is-collapsed .trump-home-details,
+.trump-home.is-collapsed .trump-home-link,
+.trump-home.is-collapsed #trump-home-body {
+  display: none;
+}
+
+.trump-home.is-collapsed .trump-home-actions {
+  justify-content: flex-start;
+}
+
 .trump-home .notice {
   margin-bottom: 0.9rem;
 }
@@ -592,6 +623,25 @@ blockquote {
   .trump-home-head {
     flex-direction: column;
     align-items: stretch;
+  }
+
+  .trump-home-actions {
+    justify-content: stretch;
+  }
+
+  .trump-home-actions .btn,
+  .trump-home-link {
+    width: 100%;
+  }
+
+  .trump-home.is-collapsed .trump-home-head {
+    flex-direction: row;
+    align-items: center;
+  }
+
+  .trump-home.is-collapsed .trump-home-actions,
+  .trump-home.is-collapsed .trump-home-actions .btn {
+    width: auto;
   }
 
   .filters,
