@@ -1,5 +1,933 @@
 [
   {
+    "id": "2138068481757397358",
+    "expertName": "Dan Nystedt",
+    "xHandle": "dnystedt",
+    "publishedAt": "2026-12-30T08:23:00+08:00",
+    "sourceUrl": "https://x.com/dnystedt/status/2138068481757397358",
+    "summary": "作者轉述路透引述匿名人士的報導：買家尋求替代方案，Google 預期 2027 年在台積電的 TPU 產量將大致與 NVIDIA 相當。NVIDIA 的大客戶 Meta 也同意向 Google 與 Blackstone 支持的 Crux AI 租用其 2027 年大部分 TPU 產能。",
+    "tickers": [
+      {
+        "code": "GOOGL",
+        "name": "Google"
+      },
+      {
+        "code": "2330",
+        "name": "台積電"
+      },
+      {
+        "code": "NVDA",
+        "name": "NVIDIA"
+      },
+      {
+        "code": "META",
+        "name": "Meta"
+      },
+      {
+        "code": "",
+        "name": "Crux AI"
+      },
+      {
+        "code": "",
+        "name": "Blackstone"
+      }
+    ],
+    "stance": "neutral",
+    "stanceBasis": {
+      "quote": "Google expects its 2027 TPU chip production at TSMC to roughly match Nvidia's",
+      "sourceUrl": "https://x.com/dnystedt/status/2138068481757397358",
+      "quoteZh": "Google 預期 2027 年在台積電的 TPU 晶片產量將大致與 NVIDIA 相當",
+      "quoteZhStatus": "translated"
+    },
+    "publicOnly": "公開可見內容",
+    "collectedAt": "2026-12-30T08:28:15+08:00",
+    "sourceType": "X 貼文"
+  },
+  {
+    "id": "2138061577781965015",
+    "expertName": "パウロ",
+    "xHandle": "paurooteri",
+    "publishedAt": "2026-12-30T07:56:00+08:00",
+    "sourceUrl": "https://x.com/paurooteri/status/2138061577781965015",
+    "summary": "作者分享路透報導，表示內容並非特別新，但他認為 Meta 使用 TPU 似乎已成定局。報導稱 2027 年 NVIDIA 與 Google 的 AI 晶片產量將大致相當；NVIDIA 在 AI 推論領域面臨激烈競爭，市場擔心其在供應與價格上的優勢減弱。",
+    "tickers": [
+      {
+        "code": "",
+        "name": "NVIDIA"
+      },
+      {
+        "code": "",
+        "name": "Google"
+      },
+      {
+        "code": "",
+        "name": "Meta"
+      },
+      {
+        "code": "",
+        "name": "AMD"
+      }
+    ],
+    "stance": "neutral",
+    "stanceBasis": {
+      "quote": "MetaのTPU使用は確定したようです。",
+      "sourceUrl": "https://x.com/paurooteri/status/2138061577781965015",
+      "quoteZh": "Meta 使用 TPU 似乎已經確定了。",
+      "quoteZhStatus": "translated"
+    },
+    "publicOnly": "公開可見內容",
+    "collectedAt": "2026-12-30T08:28:15+08:00",
+    "sourceType": "X 貼文"
+  },
+  {
+    "id": "2138054678311206946",
+    "expertName": "パウロ",
+    "xHandle": "paurooteri",
+    "publishedAt": "2026-12-30T07:28:00+08:00",
+    "sourceUrl": "https://x.com/paurooteri/status/2138054678311206946",
+    "summary": "作者引用自己稍早分享的 Google 資安事件，表示如果連模型本體都外洩，問題將非常嚴重：網路犯罪的水準會大幅提高，防守方恐怕難以應付。",
+    "tickers": [
+      {
+        "code": "",
+        "name": "Google"
+      }
+    ],
+    "stance": "neutral",
+    "stanceBasis": {
+      "quote": "これモデル本体が漏れていたら、大変なことになりますね。",
+      "sourceUrl": "https://x.com/paurooteri/status/2138054678311206946",
+      "quoteZh": "如果這次連模型本身都外洩了，事情可就嚴重了。",
+      "quoteZhStatus": "translated"
+    },
+    "publicOnly": "公開可見內容",
+    "collectedAt": "2026-12-30T08:28:15+08:00",
+    "sourceType": "X 貼文"
+  },
+  {
+    "id": "2138054478226178288",
+    "expertName": "SemiVision 🇹🇼",
+    "xHandle": "semivision_tw",
+    "publishedAt": "2026-12-30T07:28:00+08:00",
+    "sourceUrl": "https://x.com/semivision_tw/status/2138054478226178288",
+    "summary": "作者引用彭博社報導，僅留言「2027🙏🙏🙏」。報導稱，川普附和中國對台灣的領土主張，以及攻擊古巴，令台北官員不安，擔心美國對台政策轉向。",
+    "tickers": [],
+    "stance": "neutral",
+    "stanceBasis": {
+      "quote": "2027🙏🙏🙏",
+      "sourceUrl": "https://x.com/semivision_tw/status/2138054478226178288",
+      "quoteZh": "2027🙏🙏🙏",
+      "quoteZhStatus": "alreadyChinese"
+    },
+    "publicOnly": "公開可見內容",
+    "collectedAt": "2026-12-30T08:28:15+08:00",
+    "sourceType": "X 貼文"
+  },
+  {
+    "id": "2138054349003849752",
+    "expertName": "SemiVision 🇹🇼",
+    "xHandle": "semivision_tw",
+    "publishedAt": "2026-12-30T07:27:00+08:00",
+    "sourceUrl": "https://x.com/semivision_tw/status/2138054349003849752",
+    "summary": "作者引用一則據稱 NVIDIA 開放權重模型 Nemotron 4 在所有內部測試中勝過 Claude Fable 5.2 的消息，留言「Open wins」（開放勝出）。",
+    "tickers": [
+      {
+        "code": "",
+        "name": "NVIDIA"
+      }
+    ],
+    "stance": "neutral",
+    "stanceBasis": {
+      "quote": "Open wins",
+      "sourceUrl": "https://x.com/semivision_tw/status/2138054349003849752",
+      "quoteZh": "開放勝出",
+      "quoteZhStatus": "translated"
+    },
+    "publicOnly": "公開可見內容",
+    "collectedAt": "2026-12-30T08:28:15+08:00",
+    "sourceType": "X 貼文"
+  },
+  {
+    "id": "2138054102005473515",
+    "expertName": "SemiVision 🇹🇼",
+    "xHandle": "semivision_tw",
+    "publishedAt": "2026-12-30T07:26:00+08:00",
+    "sourceUrl": "https://x.com/semivision_tw/status/2138054102005473515",
+    "summary": "作者引用《紐約時報》報導並留言「付了錢也沒交貨」。被引用的報導稱，川普凍結了價值 140 億美元的對台軍售，近期兩度稱台灣是中國的一部分，可能在考慮改變美國長期的台海政策。",
+    "tickers": [],
+    "stance": "neutral",
+    "stanceBasis": {
+      "quote": "付了錢也沒交貨",
+      "sourceUrl": "https://x.com/semivision_tw/status/2138054102005473515",
+      "quoteZh": "付了錢也沒交貨",
+      "quoteZhStatus": "alreadyChinese"
+    },
+    "publicOnly": "公開可見內容",
+    "collectedAt": "2026-12-30T08:28:15+08:00",
+    "sourceType": "X 貼文"
+  },
+  {
+    "id": "2138051942785876116",
+    "expertName": "🌿 lithos",
+    "xHandle": "lithos_graphein",
+    "publishedAt": "2026-12-30T07:18:00+08:00",
+    "sourceUrl": "https://x.com/lithos_graphein/status/2138051942785876116",
+    "summary": "作者認為近期出現一波波 AI 恐慌，未經驗證的消息被誇大成國家安全新聞，但後續證據往往相反。他列舉 NVIDIA 高層、RSA-2048 傳聞、出口管制法案、走私報導、華為晶片消息，以及 Google Gemini 資安事件等例子。",
+    "tickers": [
+      {
+        "code": "",
+        "name": "NVIDIA"
+      },
+      {
+        "code": "",
+        "name": "華為 Huawei"
+      },
+      {
+        "code": "",
+        "name": "Google"
+      }
+    ],
+    "stance": "neutral",
+    "stanceBasis": {
+      "quote": "unverified facts get inflated into national security headlines",
+      "sourceUrl": "https://x.com/lithos_graphein/status/2138051942785876116",
+      "quoteZh": "未經驗證的消息被誇大成國家安全新聞",
+      "quoteZhStatus": "translated"
+    },
+    "publicOnly": "公開可見內容",
+    "collectedAt": "2026-12-30T08:28:15+08:00",
+    "sourceType": "X 貼文"
+  },
+  {
+    "id": "2138044426954092891",
+    "expertName": "パウロ",
+    "xHandle": "paurooteri",
+    "publishedAt": "2026-12-30T06:48:00+08:00",
+    "sourceUrl": "https://x.com/paurooteri/status/2138044426954092891",
+    "summary": "作者驚訝地表示 Google 的先進模型外洩了。其下方引用的內容稱，12 月 24 日與 25 日，Google 託管 Gemini 模型的獨立雲端測試環境遭駭，攻擊者取得兩個模型 Gemini 4 Hydrogen 與 Gemini 4 Carbon 的程式碼副本。",
+    "tickers": [
+      {
+        "code": "",
+        "name": "Google"
+      }
+    ],
+    "stance": "neutral",
+    "stanceBasis": {
+      "quote": "いやいや、Googleから先端モデルが漏れてるじゃん",
+      "sourceUrl": "https://x.com/paurooteri/status/2138044426954092891",
+      "quoteZh": "等等，Google 的先進模型不是外洩了嗎",
+      "quoteZhStatus": "translated"
+    },
+    "publicOnly": "公開可見內容",
+    "collectedAt": "2026-12-30T08:28:15+08:00",
+    "sourceType": "X 貼文"
+  },
+  {
+    "id": "2138037181385974018",
+    "expertName": "P Equity Research 📰",
+    "xHandle": "pequityresearch",
+    "publishedAt": "2026-12-30T06:19:00+08:00",
+    "sourceUrl": "https://x.com/pequityresearch/status/2138037181385974018",
+    "summary": "作者轉述 Needham 的 John Todaro 在 CNBC 的說法：資料中心業者未來幾個月需要舉債約 230 億美元，才能達成 2027 年及 2028 年初的交付目標。即使已有租約的業者也需籌資，市場須先消化這些債券，IPO 浪潮才可能開始。",
+    "tickers": [
+      {
+        "code": "NBIS",
+        "name": "Nebius"
+      },
+      {
+        "code": "CRWV",
+        "name": "CoreWeave"
+      },
+      {
+        "code": "IREN",
+        "name": "IREN"
+      },
+      {
+        "code": "NVDA",
+        "name": "NVIDIA"
+      }
+    ],
+    "stance": "neutral",
+    "stanceBasis": {
+      "quote": "data center operators need to raise about $23 billion in debt",
+      "sourceUrl": "https://x.com/pequityresearch/status/2138037181385974018",
+      "quoteZh": "資料中心業者需要舉債約 230 億美元",
+      "quoteZhStatus": "translated"
+    },
+    "publicOnly": "公開可見內容",
+    "collectedAt": "2026-12-30T08:28:15+08:00",
+    "sourceType": "X 貼文"
+  },
+  {
+    "id": "2138029794180866278",
+    "expertName": "P Equity Research 📰",
+    "xHandle": "pequityresearch",
+    "publishedAt": "2026-12-30T05:50:00+08:00",
+    "sourceUrl": "https://x.com/pequityresearch/status/2138029794180866278",
+    "summary": "摩根士丹利預估 2027 年 EUV 訂單翻倍，台積電 2 奈米產能在 2026 至 2028 年的年複合成長率達 70% 以上。Intel 將伺服器 CPU 外包給台積電的進度快於預期。台積電也預計先進製程再漲價 5%–10%，以維持長期毛利率高於 56%。",
+    "tickers": [
+      {
+        "code": "2330",
+        "name": "台積電"
+      },
+      {
+        "code": "2454",
+        "name": "聯發科"
+      },
+      {
+        "code": "ASML",
+        "name": "ASML"
+      },
+      {
+        "code": "AVGO",
+        "name": "Broadcom"
+      },
+      {
+        "code": "INTC",
+        "name": "Intel"
+      },
+      {
+        "code": "NVDA",
+        "name": "NVIDIA"
+      },
+      {
+        "code": "AMD",
+        "name": "AMD"
+      },
+      {
+        "code": "AAPL",
+        "name": "Apple"
+      },
+      {
+        "code": "",
+        "name": "高通 Qualcomm"
+      }
+    ],
+    "stance": "neutral",
+    "stanceBasis": {
+      "quote": "TSMC’s 2nm capacity is guided to grow at a 70%+ CAGR from 2026 to 2028.",
+      "sourceUrl": "https://x.com/pequityresearch/status/2138029794180866278",
+      "quoteZh": "台積電 2 奈米產能預估在 2026 至 2028 年以 70% 以上的年複合成長率成長。",
+      "quoteZhStatus": "translated"
+    },
+    "publicOnly": "公開可見內容",
+    "collectedAt": "2026-12-30T08:28:15+08:00",
+    "sourceType": "X 貼文"
+  },
+  {
+    "id": "2138021639015248250",
+    "expertName": "P Equity Research 📰",
+    "xHandle": "pequityresearch",
+    "publishedAt": "2026-12-30T05:17:00+08:00",
+    "sourceUrl": "https://x.com/pequityresearch/status/2138021639015248250",
+    "summary": "作者指出權杖價格再度轉跌，過去 5 天下跌 14.37%。貼文附圖顯示，這是 Silicon Data 大型語言模型權杖價格指數。",
+    "tickers": [],
+    "stance": "neutral",
+    "stanceBasis": {
+      "quote": "Token pricing back to moving lower, down 14.37% in the past 5 days.",
+      "sourceUrl": "https://x.com/pequityresearch/status/2138021639015248250",
+      "quoteZh": "權杖價格再度轉跌，過去 5 天下跌 14.37%。",
+      "quoteZhStatus": "translated"
+    },
+    "publicOnly": "公開可見內容",
+    "collectedAt": "2026-12-30T08:28:15+08:00",
+    "sourceType": "X 貼文"
+  },
+  {
+    "id": "2138014695009235004",
+    "expertName": "P Equity Research 📰",
+    "xHandle": "pequityresearch",
+    "publishedAt": "2026-12-30T04:50:00+08:00",
+    "sourceUrl": "https://x.com/pequityresearch/status/2138014695009235004",
+    "summary": "作者轉述前 NVIDIA 員工的說法：NVIDIA 是機器人訓練的預設選擇，更換晶片或開發工具的成本很高。AI 輔助遷移工具可能讓替代方案對小型公司更有吸引力；隨著模型變大，機器人運算也逐漸從邊緣裝置轉向雲端或混合架構。",
+    "tickers": [
+      {
+        "code": "NVDA",
+        "name": "NVIDIA"
+      },
+      {
+        "code": "TSLA",
+        "name": "Tesla"
+      },
+      {
+        "code": "",
+        "name": "1X"
+      },
+      {
+        "code": "",
+        "name": "Physical Intelligence"
+      }
+    ],
+    "stance": "neutral",
+    "stanceBasis": {
+      "quote": "NVIDIA is the market default for training",
+      "sourceUrl": "https://x.com/pequityresearch/status/2138014695009235004",
+      "quoteZh": "NVIDIA 是市場上訓練用的預設選擇",
+      "quoteZhStatus": "translated"
+    },
+    "publicOnly": "公開可見內容",
+    "collectedAt": "2026-12-30T08:28:15+08:00",
+    "sourceType": "X 貼文"
+  },
+  {
+    "id": "2137999595258921438",
+    "expertName": "P Equity Research 📰",
+    "xHandle": "pequityresearch",
+    "publishedAt": "2026-12-30T03:50:00+08:00",
+    "sourceUrl": "https://x.com/pequityresearch/status/2137999595258921438",
+    "summary": "作者轉述分析師看法：NVIDIA 據報計畫出租 Rubin 機櫃，可降低客戶前期支出，但投資報酬率取決於營收分成，2027 年毛利也將遠低於直接銷售。若 GPU 與 HBM 改採寄售，可能影響技嘉、華碩、和碩的營收；鴻海與緯創則可能受惠於 NVIDIA 直接採購。",
+    "tickers": [
+      {
+        "code": "NVDA",
+        "name": "NVIDIA"
+      },
+      {
+        "code": "2376",
+        "name": "技嘉"
+      },
+      {
+        "code": "2357",
+        "name": "華碩"
+      },
+      {
+        "code": "4938",
+        "name": "和碩"
+      },
+      {
+        "code": "2317",
+        "name": "鴻海"
+      },
+      {
+        "code": "3231",
+        "name": "緯創"
+      },
+      {
+        "code": "SPCX",
+        "name": "SpaceX"
+      },
+      {
+        "code": "CRWV",
+        "name": "CoreWeave"
+      },
+      {
+        "code": "ORCL",
+        "name": "Oracle"
+      },
+      {
+        "code": "GOOGL",
+        "name": "Google"
+      },
+      {
+        "code": "MSFT",
+        "name": "Microsoft"
+      }
+    ],
+    "stance": "neutral",
+    "stanceBasis": {
+      "quote": "could hurt Gigabyte, Asus, and Pegatron revenue",
+      "sourceUrl": "https://x.com/pequityresearch/status/2137999595258921438",
+      "quoteZh": "可能影響技嘉、華碩與和碩的營收",
+      "quoteZhStatus": "translated"
+    },
+    "publicOnly": "公開可見內容",
+    "collectedAt": "2026-12-30T08:28:15+08:00",
+    "sourceType": "X 貼文"
+  },
+  {
+    "id": "2137984496100114577",
+    "expertName": "P Equity Research 📰",
+    "xHandle": "pequityresearch",
+    "publishedAt": "2026-12-30T02:50:00+08:00",
+    "sourceUrl": "https://x.com/pequityresearch/status/2137984496100114577",
+    "summary": "作者整理專家訪談：特斯拉的商用 Optimus 產線每週約生產 700 台，2027 年目標為每季增產 10–15%。晶片供應是最大瓶頸，公司也要求關鍵零件供應商到海外建立產能。作者提醒，專家提供的資訊不一定全部正確。",
+    "tickers": [
+      {
+        "code": "TSLA",
+        "name": "Tesla"
+      },
+      {
+        "code": "SPCX",
+        "name": "SpaceX"
+      },
+      {
+        "code": "",
+        "name": "NVIDIA"
+      },
+      {
+        "code": "",
+        "name": "Intel"
+      },
+      {
+        "code": "",
+        "name": "xAI"
+      },
+      {
+        "code": "",
+        "name": "Schaeffler"
+      }
+    ],
+    "stance": "neutral",
+    "stanceBasis": {
+      "quote": "Chip supply represents the biggest bottleneck",
+      "sourceUrl": "https://x.com/pequityresearch/status/2137984496100114577",
+      "quoteZh": "晶片供應是最大的瓶頸",
+      "quoteZhStatus": "translated"
+    },
+    "publicOnly": "公開可見內容",
+    "collectedAt": "2026-12-30T08:28:15+08:00",
+    "sourceType": "X 貼文"
+  },
+  {
+    "id": "2137981757236605036",
+    "expertName": "Stephen Nellis",
+    "xHandle": "StephenNellis",
+    "publishedAt": "2026-12-30T02:39:00+08:00",
+    "sourceUrl": "https://x.com/StephenNellis/status/2137981757236605036",
+    "summary": "作者指出路透一篇報導中值得注意的細節：Google 預期明年在台積電的生產量將與 NVIDIA 相當。",
+    "tickers": [
+      {
+        "code": "",
+        "name": "Google"
+      },
+      {
+        "code": "2330",
+        "name": "台積電"
+      },
+      {
+        "code": "",
+        "name": "NVIDIA"
+      }
+    ],
+    "stance": "neutral",
+    "stanceBasis": {
+      "quote": "Google expects to run as much volume at TSMC next year as Nvidia",
+      "sourceUrl": "https://x.com/StephenNellis/status/2137981757236605036",
+      "quoteZh": "Google 預期明年在台積電的生產量將與 NVIDIA 相當",
+      "quoteZhStatus": "translated"
+    },
+    "publicOnly": "公開可見內容",
+    "collectedAt": "2026-12-30T08:28:15+08:00",
+    "sourceType": "X 貼文"
+  },
+  {
+    "id": "2137971741607538836",
+    "expertName": "P Equity Research 📰",
+    "xHandle": "pequityresearch",
+    "publishedAt": "2026-12-30T01:59:00+08:00",
+    "sourceUrl": "https://x.com/pequityresearch/status/2137971741607538836",
+    "summary": "作者轉述路透報導：據兩名知情人士表示，Google 預期明年 AI 晶片的產量將追上 NVIDIA。",
+    "tickers": [
+      {
+        "code": "GOOGL",
+        "name": "Google"
+      },
+      {
+        "code": "NVDA",
+        "name": "NVIDIA"
+      },
+      {
+        "code": "2330",
+        "name": "台積電"
+      }
+    ],
+    "stance": "neutral",
+    "stanceBasis": {
+      "quote": "Google expects its production volumes for AI chips to match that of Nvidia's",
+      "sourceUrl": "https://x.com/pequityresearch/status/2137971741607538836",
+      "quoteZh": "Google 預期其 AI 晶片產量將與 NVIDIA 相當",
+      "quoteZhStatus": "translated"
+    },
+    "publicOnly": "公開可見內容",
+    "collectedAt": "2026-12-30T08:28:15+08:00",
+    "sourceType": "X 貼文"
+  },
+  {
+    "id": "2137969579863236934",
+    "expertName": "P Equity Research 📰",
+    "xHandle": "pequityresearch",
+    "publishedAt": "2026-12-30T01:50:00+08:00",
+    "sourceUrl": "https://x.com/pequityresearch/status/2137969579863236934",
+    "summary": "TrendForce 預估 2027 年第一季一般 DRAM 合約價季增 3–8%，整體 NAND Flash 則季減 3–8%，企業級 SSD 可能是唯一價格持穩的 NAND 類別。美國新出口管制影響中國雲端業者採購伺服器，增加需求前景的不確定性。",
+    "tickers": [
+      {
+        "code": "MU",
+        "name": "美光 Micron"
+      },
+      {
+        "code": "",
+        "name": "DRAM"
+      },
+      {
+        "code": "",
+        "name": "EWY"
+      },
+      {
+        "code": "SKHY",
+        "name": "SK hynix"
+      },
+      {
+        "code": "SNDK",
+        "name": "SanDisk"
+      }
+    ],
+    "stance": "neutral",
+    "stanceBasis": {
+      "quote": "Conventional DRAM contract prices are projected to rise by 3–8% QoQ in 1Q27",
+      "sourceUrl": "https://x.com/pequityresearch/status/2137969579863236934",
+      "quoteZh": "預估 2027 年第一季一般 DRAM 合約價季增 3–8%",
+      "quoteZhStatus": "translated"
+    },
+    "publicOnly": "公開可見內容",
+    "collectedAt": "2026-12-30T08:28:15+08:00",
+    "sourceType": "X 貼文"
+  },
+  {
+    "id": "2137950743634284856",
+    "expertName": "Damnang",
+    "xHandle": "damnang2",
+    "publishedAt": "2026-12-30T00:35:00+08:00",
+    "sourceUrl": "https://x.com/damnang2/status/2137950743634284856",
+    "summary": "作者引用一則談中國科技經理人對 AI 硬體與半導體極度悲觀的貼文，表示這個觀點很有意思，也是最大的潛在風險之一。被引用者提到，一些中國境內投資人預期半導體股還會再跌 30–50%。",
+    "tickers": [
+      {
+        "code": "",
+        "name": "NVIDIA"
+      }
+    ],
+    "stance": "neutral",
+    "stanceBasis": {
+      "quote": "It’s also one of the biggest potential risks.",
+      "sourceUrl": "https://x.com/damnang2/status/2137950743634284856",
+      "quoteZh": "這也是最大的潛在風險之一。",
+      "quoteZhStatus": "translated"
+    },
+    "publicOnly": "公開可見內容",
+    "collectedAt": "2026-12-30T08:28:15+08:00",
+    "sourceType": "X 貼文"
+  },
+  {
+    "id": "2137941722944696718",
+    "expertName": "P Equity Research 📰",
+    "xHandle": "pequityresearch",
+    "publishedAt": "2026-12-30T00:00:00+08:00",
+    "sourceUrl": "https://x.com/pequityresearch/status/2137941722944696718",
+    "summary": "作者分享德意志銀行預估 AI 資料中心業者容量的附圖。依附圖，2028 年微軟與 Amazon 預估均為 20 GW，Meta 與 Google 均為 19 GW，整體容量預估逐年增加。",
+    "tickers": [
+      {
+        "code": "MSFT",
+        "name": "Microsoft"
+      },
+      {
+        "code": "AMZN",
+        "name": "Amazon"
+      },
+      {
+        "code": "ORCL",
+        "name": "Oracle"
+      },
+      {
+        "code": "META",
+        "name": "Meta"
+      },
+      {
+        "code": "SPCX",
+        "name": "SpaceX"
+      },
+      {
+        "code": "GOOGL",
+        "name": "Google"
+      }
+    ],
+    "stance": "neutral",
+    "stanceBasis": {
+      "quote": "Deutsche Bank: AI data center operators by GW",
+      "sourceUrl": "https://x.com/pequityresearch/status/2137941722944696718",
+      "quoteZh": "德意志銀行：AI 資料中心業者容量（GW）",
+      "quoteZhStatus": "translated"
+    },
+    "publicOnly": "公開可見內容",
+    "collectedAt": "2026-12-30T08:28:15+08:00",
+    "sourceType": "X 貼文"
+  },
+  {
+    "id": "2137934303505903816",
+    "expertName": "Vikram Sekar",
+    "xHandle": "vikramskr",
+    "publishedAt": "2026-12-29T23:30:00+08:00",
+    "sourceUrl": "https://x.com/vikramskr/status/2137934303505903816",
+    "summary": "作者表示，對於 Synopsys 與 Cadence，他更大的擔憂是前沿 AI 實驗室自行打造速度大幅提升、同樣可信的驗證工具，並與自家推理模型緊密整合。",
+    "tickers": [
+      {
+        "code": "",
+        "name": "Synopsys"
+      },
+      {
+        "code": "",
+        "name": "Cadence"
+      }
+    ],
+    "stance": "bearish",
+    "stanceBasis": {
+      "quote": "For Synopsys and Cadence, my bigger worry is specific",
+      "sourceUrl": "https://x.com/vikramskr/status/2137934303505903816",
+      "quoteZh": "對於 Synopsys 與 Cadence，我更大的擔憂很具體",
+      "quoteZhStatus": "translated"
+    },
+    "publicOnly": "公開可見內容",
+    "collectedAt": "2026-12-30T08:28:15+08:00",
+    "sourceType": "X 貼文"
+  },
+  {
+    "id": "2137930241569861678",
+    "expertName": "Fabricated Knowledge",
+    "xHandle": "fabknowledge",
+    "publishedAt": "2026-12-29T23:14:00+08:00",
+    "sourceUrl": "https://x.com/fabknowledge/status/2137930241569861678",
+    "summary": "作者推測外洩的是模型權重，認為如果只是「程式碼」，不會因此提交 8-K 重大事件報告。這則貼文本身沒有點名公司。",
+    "tickers": [],
+    "stance": "neutral",
+    "stanceBasis": {
+      "quote": "feels like the weights just got leaked",
+      "sourceUrl": "https://x.com/fabknowledge/status/2137930241569861678",
+      "quoteZh": "感覺像是模型權重外洩了",
+      "quoteZhStatus": "translated"
+    },
+    "publicOnly": "公開可見內容",
+    "collectedAt": "2026-12-30T08:28:15+08:00",
+    "sourceType": "X 貼文"
+  },
+  {
+    "id": "2137926637102498055",
+    "expertName": "P Equity Research 📰",
+    "xHandle": "pequityresearch",
+    "publishedAt": "2026-12-29T23:00:00+08:00",
+    "sourceUrl": "https://x.com/pequityresearch/status/2137926637102498055",
+    "summary": "作者轉述花旗分析：Anthropic 的 9,000 億美元固定算力承諾分為合作雲端業者、新興雲端業者、短期過渡算力及直接採購四類，供應方包括 AWS、Google TPU、Azure、SpaceX、Broadcom 與 AMD。其中 SpaceX 的過渡算力每月成本 31 億美元，將於 2027 年中之前逐步結束。",
+    "tickers": [
+      {
+        "code": "ANT",
+        "name": "Anthropic"
+      },
+      {
+        "code": "NVDA",
+        "name": "NVIDIA"
+      },
+      {
+        "code": "AMD",
+        "name": "AMD"
+      },
+      {
+        "code": "AMZN",
+        "name": "Amazon"
+      },
+      {
+        "code": "SPCX",
+        "name": "SpaceX"
+      },
+      {
+        "code": "GOOGL",
+        "name": "Google"
+      },
+      {
+        "code": "MSFT",
+        "name": "Microsoft"
+      },
+      {
+        "code": "",
+        "name": "Broadcom"
+      },
+      {
+        "code": "",
+        "name": "CoreWeave"
+      }
+    ],
+    "stance": "neutral",
+    "stanceBasis": {
+      "quote": "Anthropic's compute runs through four channels",
+      "sourceUrl": "https://x.com/pequityresearch/status/2137926637102498055",
+      "quoteZh": "Anthropic 的算力來自四種管道",
+      "quoteZhStatus": "translated"
+    },
+    "publicOnly": "公開可見內容",
+    "collectedAt": "2026-12-30T08:28:15+08:00",
+    "sourceType": "X 貼文"
+  },
+  {
+    "id": "2137919316477833243",
+    "expertName": "Sravan Kundojjala",
+    "xHandle": "SKundojjala",
+    "publishedAt": "2026-12-29T22:31:00+08:00",
+    "sourceUrl": "https://x.com/SKundojjala/status/2137919316477833243",
+    "summary": "作者指出高通手機晶片業務 2026 年面臨雙重打擊，Android 手機處理器營收將減少 24%，Apple 晶片業務將減少 21%。由於記憶體壓力、高階市場競爭加劇及 Apple 轉換數據機，作者認為 2027 年還會進一步惡化。",
+    "tickers": [
+      {
+        "code": "",
+        "name": "高通 Qualcomm"
+      },
+      {
+        "code": "",
+        "name": "Apple"
+      }
+    ],
+    "stance": "bearish",
+    "stanceBasis": {
+      "quote": "further deterioration will happen in 2027.",
+      "sourceUrl": "https://x.com/SKundojjala/status/2137919316477833243",
+      "quoteZh": "2027 年還會進一步惡化。",
+      "quoteZhStatus": "translated"
+    },
+    "publicOnly": "公開可見內容",
+    "collectedAt": "2026-12-30T08:28:15+08:00",
+    "sourceType": "X 貼文"
+  },
+  {
+    "id": "2137911527084826654",
+    "expertName": "P Equity Research 📰",
+    "xHandle": "pequityresearch",
+    "publishedAt": "2026-12-29T22:00:00+08:00",
+    "sourceUrl": "https://x.com/pequityresearch/status/2137911527084826654",
+    "summary": "Wells Fargo 表示，其估算僅涵蓋 GPU 與 AI 加速器，未計入代理式 AI 執行程式、呼叫工具及擷取資料所需、且快速成長的 CPU 運算。該機構估計 GPU 與 CPU 的比例在訓練時為 8:1、推論時為 4:1，代理式工作負載則接近 1:1。",
+    "tickers": [
+      {
+        "code": "NVDA",
+        "name": "NVIDIA"
+      },
+      {
+        "code": "INTC",
+        "name": "Intel"
+      },
+      {
+        "code": "AMD",
+        "name": "AMD"
+      }
+    ],
+    "stance": "neutral",
+    "stanceBasis": {
+      "quote": "almost 1:1 for agentic workloads.",
+      "sourceUrl": "https://x.com/pequityresearch/status/2137911527084826654",
+      "quoteZh": "代理式工作負載則接近 1:1。",
+      "quoteZhStatus": "translated"
+    },
+    "publicOnly": "公開可見內容",
+    "collectedAt": "2026-12-30T08:28:15+08:00",
+    "sourceType": "X 貼文"
+  },
+  {
+    "id": "2137905124785955194",
+    "expertName": "パウロ",
+    "xHandle": "paurooteri",
+    "publishedAt": "2026-12-29T21:34:00+08:00",
+    "sourceUrl": "https://x.com/paurooteri/status/2137905124785955194",
+    "summary": "作者引用一則以村田製作所為日本製造業典範的貼文，表示村田很早就重視價格競爭，中島社長是其中的主要人物；作者稱讚其低溫共燒陶瓷（LTCC）與模組事業表現出色，並鼓勵員工勇於跳脫既有框架。",
+    "tickers": [
+      {
+        "code": "",
+        "name": "村田 Murata"
+      }
+    ],
+    "stance": "neutral",
+    "stanceBasis": {
+      "quote": "セラミックス（LTCC）とモジュール事業はお見事でした",
+      "sourceUrl": "https://x.com/paurooteri/status/2137905124785955194",
+      "quoteZh": "陶瓷（LTCC）與模組事業表現得很出色",
+      "quoteZhStatus": "translated"
+    },
+    "publicOnly": "公開可見內容",
+    "collectedAt": "2026-12-30T08:28:15+08:00",
+    "sourceType": "X 貼文"
+  },
+  {
+    "id": "2137895984185086191",
+    "expertName": "SemiVision 🇹🇼",
+    "xHandle": "semivision_tw",
+    "publishedAt": "2026-12-29T20:58:00+08:00",
+    "sourceUrl": "https://x.com/semivision_tw/status/2137895984185086191",
+    "summary": "AI 發展吸引投資人關注台灣三大 IC 載板廠，也使日本味之素長期主導的 ABF 材料供應吃緊。為降低對外國材料的依賴，中美晶子公司晶化科技成為首家自主開發晶圓級封裝翹曲控制膜的台灣公司，客戶包括台灣與中國排名前三的封測業者。",
+    "tickers": [
+      {
+        "code": "5483",
+        "name": "中美晶"
+      },
+      {
+        "code": "",
+        "name": "晶化科技"
+      },
+      {
+        "code": "",
+        "name": "Ajinomoto"
+      }
+    ],
+    "stance": "neutral",
+    "stanceBasis": {
+      "quote": "tightened supply of a key material used in their substrates",
+      "sourceUrl": "https://x.com/semivision_tw/status/2137895984185086191",
+      "quoteZh": "使其載板所用的關鍵材料供應吃緊",
+      "quoteZhStatus": "translated"
+    },
+    "publicOnly": "公開可見內容",
+    "collectedAt": "2026-12-30T08:28:15+08:00",
+    "sourceType": "X 貼文"
+  },
+  {
+    "id": "2137893302632591526",
+    "expertName": "パウロ",
+    "xHandle": "paurooteri",
+    "publishedAt": "2026-12-29T20:47:00+08:00",
+    "sourceUrl": "https://x.com/paurooteri/status/2137893302632591526",
+    "summary": "作者整理村田製作所中島社長的訪談。中島表示公司低估 AI 需求、供應給客戶造成困擾，預計 2030 年前由資料中心帶動成長。村田計畫到 2030 年投資 1 兆日圓，MLCC 市占目標為 43%，並將供應鏈分成中國與其他地區，以降低風險。",
+    "tickers": [
+      {
+        "code": "",
+        "name": "村田 Murata"
+      },
+      {
+        "code": "",
+        "name": "NVIDIA"
+      },
+      {
+        "code": "",
+        "name": "Sumitomo Electric"
+      }
+    ],
+    "stance": "neutral",
+    "stanceBasis": {
+      "quote": "MLCCのシェア目標は43%",
+      "sourceUrl": "https://x.com/paurooteri/status/2137893302632591526",
+      "quoteZh": "MLCC 的市占率目標為 43%",
+      "quoteZhStatus": "translated"
+    },
+    "publicOnly": "公開可見內容",
+    "collectedAt": "2026-12-30T08:28:15+08:00",
+    "sourceType": "X 貼文"
+  },
+  {
+    "id": "2137874438339387893",
+    "expertName": "SemiVision 🇹🇼",
+    "xHandle": "semivision_tw",
+    "publishedAt": "2026-12-29T19:32:00+08:00",
+    "sourceUrl": "https://x.com/semivision_tw/status/2137874438339387893",
+    "summary": "作者引用一則摩爾線程在開發者大會展示新 AI 晶片與系統的貼文，留言「Interesting」（有意思）。被引用的內容稱，摩爾線程將搭載 16 顆 S6000 的 SGX6000H 與 NVIDIA 的 B300 系統相比，並宣布全中國國產化的「廬山」工程。",
+    "tickers": [
+      {
+        "code": "",
+        "name": "摩爾線程"
+      },
+      {
+        "code": "",
+        "name": "NVIDIA"
+      }
+    ],
+    "stance": "neutral",
+    "stanceBasis": {
+      "quote": "Interesting",
+      "sourceUrl": "https://x.com/semivision_tw/status/2137874438339387893",
+      "quoteZh": "有意思",
+      "quoteZhStatus": "translated"
+    },
+    "publicOnly": "公開可見內容",
+    "collectedAt": "2026-12-30T08:28:15+08:00",
+    "sourceType": "X 貼文"
+  },
+  {
     "id": "2137849468959723627",
     "expertName": "SemiVision 🇹🇼",
     "xHandle": "semivision_tw",
