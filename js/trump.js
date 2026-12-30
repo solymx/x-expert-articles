@@ -5,9 +5,13 @@
     retruth: "轉發"
   };
 
+  const homeSection = document.getElementById("trump-home");
+  const homeBody = document.getElementById("trump-home-body");
+  const homeToggle = document.getElementById("trump-home-toggle");
   const homeList = document.getElementById("trump-home-list");
   const homeCount = document.getElementById("trump-home-count");
   const homeBanner = document.getElementById("trump-home-banner");
+  const HOME_HIDDEN_KEY = "x-expert-articles.trumpHomeHidden";
   const form = document.getElementById("trump-filters");
   const list = document.getElementById("trump-list");
   const count = document.getElementById("trump-result-count");
@@ -127,6 +131,36 @@
     return Site.loadJson("data/trump-posts.json");
   }
 
+  function homeItemCount() {
+    return posts.filter(isMarketRelated).length;
+  }
+
+  function readHomeHidden() {
+    try {
+      return window.localStorage.getItem(HOME_HIDDEN_KEY) === "1";
+    } catch (error) {
+      return false;
+    }
+  }
+
+  function writeHomeHidden(hidden) {
+    try {
+      window.localStorage.setItem(HOME_HIDDEN_KEY, hidden ? "1" : "0");
+    } catch (error) {
+      // Keep the in-page toggle even if storage is unavailable.
+    }
+  }
+
+  function applyHomeVisibility(hidden) {
+    if (!homeSection || !homeToggle) return;
+    homeSection.classList.toggle("is-collapsed", hidden);
+    if (homeBody) homeBody.hidden = hidden;
+    homeToggle.setAttribute("aria-expanded", hidden ? "false" : "true");
+    homeToggle.textContent = hidden
+      ? (posts.length ? "顯示川普文章（" + homeItemCount() + " 則）" : "顯示川普文章")
+      : "隱藏川普文章";
+  }
+
   function renderHome(allPosts) {
     if (!homeList) return;
     const marketPosts = sortPosts(allPosts.filter(isMarketRelated), "newest");
@@ -136,6 +170,7 @@
         ? "市場相關 " + marketPosts.length + " 則，顯示最新 " + preview.length + " 則"
         : "目前沒有市場相關貼文";
     }
+    applyHomeVisibility(readHomeHidden());
     if (!preview.length) {
       renderEmpty(homeList, "尚無市場相關貼文", "目前收錄的川普 Truth Social 貼文中，沒有標為市場相關的項目。");
       return;
@@ -266,6 +301,15 @@
       if (!button || !stanceSelect) return;
       stanceSelect.value = button.getAttribute("data-stance") || "";
       refresh();
+    });
+  }
+
+  if (homeToggle) {
+    applyHomeVisibility(readHomeHidden());
+    homeToggle.addEventListener("click", function () {
+      const hidden = homeToggle.getAttribute("aria-expanded") === "true";
+      writeHomeHidden(hidden);
+      applyHomeVisibility(hidden);
     });
   }
 

@@ -28,19 +28,42 @@
   <main id="main" class="wrap">
     <section class="notice" id="status-banner" hidden></section>
 
-    <section class="panel trump-home" aria-labelledby="trump-home-heading">
+    <section class="panel trump-home" id="trump-home" aria-labelledby="trump-home-heading">
       <div class="trump-home-head">
         <div>
           <p class="trump-kicker">最優先來源</p>
           <h2 id="trump-home-heading">川普 Truth Social</h2>
-          <p>市場相關貼文，依台北時間由新到舊。每則顯示摘要、立場、判斷說明、原文短引與中文翻譯。完整內容請看 Truth Social 原文。</p>
-          <p id="trump-home-count" class="muted"></p>
+          <div class="trump-home-details">
+            <p>市場相關貼文，依台北時間由新到舊。每則顯示摘要、立場、判斷說明、原文短引與中文翻譯。完整內容請看 Truth Social 原文。</p>
+            <p id="trump-home-count" class="muted"></p>
+          </div>
         </div>
-        <a class="btn primary trump-home-link" href="trump.html">查看全部</a>
+        <div class="trump-home-actions">
+          <button type="button" class="btn" id="trump-home-toggle" aria-expanded="true" aria-controls="trump-home-body">隱藏川普文章</button>
+          <a class="btn primary trump-home-link" href="trump.html">查看全部</a>
+        </div>
       </div>
-      <section class="notice" id="trump-home-banner" hidden></section>
-      <div id="trump-home-list" class="post-list" aria-live="polite"></div>
+      <div id="trump-home-body">
+        <section class="notice" id="trump-home-banner" hidden></section>
+        <div id="trump-home-list" class="post-list" aria-live="polite"></div>
+      </div>
     </section>
+    <script>
+      (function () {
+        try {
+          if (window.localStorage.getItem("x-expert-articles.trumpHomeHidden") !== "1") return;
+          var section = document.getElementById("trump-home");
+          var button = document.getElementById("trump-home-toggle");
+          var body = document.getElementById("trump-home-body");
+          if (section) section.classList.add("is-collapsed");
+          if (body) body.hidden = true;
+          if (button) {
+            button.setAttribute("aria-expanded", "false");
+            button.textContent = "顯示川普文章";
+          }
+        } catch (error) {}
+      })();
+    </script>
 
     <section class="panel" aria-labelledby="filter-heading">
       <div class="panel-head">
